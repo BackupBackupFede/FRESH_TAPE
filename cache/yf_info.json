@@ -478,5 +478,15 @@
   "sector": "Technology",
   "industry": "Software - Infrastructure",
   "longName": "SailPoint, Inc."
+ },
+ "MOBI": {
+  "sector": "Healthcare",
+  "industry": "Medical Devices",
+  "longName": "Mobia Medical, Inc."
+ },
+ "AKTS": {
+  "sector": "Healthcare",
+  "industry": "Biotechnology",
+  "longName": "Aktis Oncology, Inc."
  }
 }

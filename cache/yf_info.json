@@ -488,5 +488,10 @@
   "sector": "Healthcare",
   "industry": "Biotechnology",
   "longName": "Aktis Oncology, Inc."
+ },
+ "BGIN": {
+  "sector": "Technology",
+  "industry": "Computer Hardware",
+  "longName": "Bgin Blockchain Limited"
  }
 }

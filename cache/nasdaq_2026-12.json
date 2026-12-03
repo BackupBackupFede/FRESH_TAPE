@@ -1,1 +1,13 @@
-[]
+[
+ {
+  "dealID": "1409384-119879",
+  "proposedTickerSymbol": "RACV",
+  "companyName": "Research Alliance Corp V",
+  "proposedExchange": "NASDAQ Capital",
+  "proposedSharePrice": "10.00",
+  "sharesOffered": "6,200,000",
+  "pricedDate": "12/02/2026",
+  "dollarValueOfSharesOffered": "$62,000,000",
+  "dealStatus": "Priced"
+ }
+]

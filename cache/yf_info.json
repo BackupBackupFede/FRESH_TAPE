@@ -493,5 +493,15 @@
   "sector": "Technology",
   "industry": "Computer Hardware",
   "longName": "Bgin Blockchain Limited"
+ },
+ "SSMR": {
+  "sector": "Basic Materials",
+  "industry": "Other Industrial Metals & Mining",
+  "longName": "Sunshine Silver Mining & Refining Company"
+ },
+ "LFTO": {
+  "sector": "Communication Services",
+  "industry": "Advertising Agencies",
+  "longName": "Liftoff Mobile, Inc."
  }
 }

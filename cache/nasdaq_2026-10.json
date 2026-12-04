@@ -1,16 +1,5 @@
 [
  {
-  "dealID": "1320589-119617",
-  "proposedTickerSymbol": "BBTX",
-  "companyName": "Bambusa Therapeutics, Inc.",
-  "proposedExchange": "NASDAQ Global Select",
-  "proposedSharePrice": "16.00",
-  "sharesOffered": "10,555,555",
-  "pricedDate": "10/30/2026",
-  "dollarValueOfSharesOffered": "$168,888,880",
-  "dealStatus": "Priced"
- },
- {
   "dealID": "1405733-119610",
   "proposedTickerSymbol": "ASPE",
   "companyName": "Aspen Neuroscience, Inc.",
@@ -22,14 +11,14 @@
   "dealStatus": "Priced"
  },
  {
-  "dealID": "165535-119563",
-  "proposedTickerSymbol": "GBC",
-  "companyName": "GEORGIA BANKING CO INC",
-  "proposedExchange": "NASDAQ Capital",
-  "proposedSharePrice": null,
-  "sharesOffered": "7,074,016",
-  "pricedDate": "10/29/2026",
-  "dollarValueOfSharesOffered": "",
+  "dealID": "1320589-119617",
+  "proposedTickerSymbol": "BBTX",
+  "companyName": "Bambusa Therapeutics, Inc.",
+  "proposedExchange": "NASDAQ Global Select",
+  "proposedSharePrice": "16.00",
+  "sharesOffered": "10,555,555",
+  "pricedDate": "10/30/2026",
+  "dollarValueOfSharesOffered": "$168,888,880",
   "dealStatus": "Priced"
  },
  {
@@ -41,6 +30,17 @@
   "sharesOffered": "10,000,000",
   "pricedDate": "10/29/2026",
   "dollarValueOfSharesOffered": "$100,000,000",
+  "dealStatus": "Priced"
+ },
+ {
+  "dealID": "165535-119563",
+  "proposedTickerSymbol": "GBC",
+  "companyName": "GEORGIA BANKING CO INC",
+  "proposedExchange": "NASDAQ Capital",
+  "proposedSharePrice": null,
+  "sharesOffered": "7,074,016",
+  "pricedDate": "10/29/2026",
+  "dollarValueOfSharesOffered": "",
   "dealStatus": "Priced"
  },
  {
@@ -99,17 +99,6 @@
   "dealStatus": "Priced"
  },
  {
-  "dealID": "1400157-119190",
-  "proposedTickerSymbol": "AMRO",
-  "companyName": "Amaero Inc.",
-  "proposedExchange": "NASDAQ Capital",
-  "proposedSharePrice": "4.25",
-  "sharesOffered": "4,705,883",
-  "pricedDate": "10/15/2026",
-  "dollarValueOfSharesOffered": "$20,000,003",
-  "dealStatus": "Priced"
- },
- {
   "dealID": "1273626-119431",
   "proposedTickerSymbol": "IAM",
   "companyName": "Iambic Therapeutics, Inc.",
@@ -118,6 +107,17 @@
   "sharesOffered": "9,375,000",
   "pricedDate": "10/15/2026",
   "dollarValueOfSharesOffered": "$150,000,000",
+  "dealStatus": "Priced"
+ },
+ {
+  "dealID": "1400157-119190",
+  "proposedTickerSymbol": "AMRO",
+  "companyName": "Amaero Inc.",
+  "proposedExchange": "NASDAQ Capital",
+  "proposedSharePrice": "4.25",
+  "sharesOffered": "4,705,883",
+  "pricedDate": "10/15/2026",
+  "dollarValueOfSharesOffered": "$20,000,003",
   "dealStatus": "Priced"
  },
  {
@@ -132,17 +132,6 @@
   "dealStatus": "Priced"
  },
  {
-  "dealID": "1278671-119418",
-  "proposedTickerSymbol": "RTSN",
-  "companyName": "Retension Pharmaceuticals, Inc.",
-  "proposedExchange": "NASDAQ Capital",
-  "proposedSharePrice": "12.00",
-  "sharesOffered": "3,750,000",
-  "pricedDate": "10/09/2026",
-  "dollarValueOfSharesOffered": "$45,000,000",
-  "dealStatus": "Priced"
- },
- {
   "dealID": "1402904-119414",
   "proposedTickerSymbol": "TRXB",
   "companyName": "TRex Bio, Inc.",
@@ -151,6 +140,17 @@
   "sharesOffered": "8,333,334",
   "pricedDate": "10/09/2026",
   "dollarValueOfSharesOffered": "$116,666,676",
+  "dealStatus": "Priced"
+ },
+ {
+  "dealID": "1278671-119418",
+  "proposedTickerSymbol": "RTSN",
+  "companyName": "Retension Pharmaceuticals, Inc.",
+  "proposedExchange": "NASDAQ Capital",
+  "proposedSharePrice": "12.00",
+  "sharesOffered": "3,750,000",
+  "pricedDate": "10/09/2026",
+  "dollarValueOfSharesOffered": "$45,000,000",
   "dealStatus": "Priced"
  },
  {
@@ -165,17 +165,6 @@
   "dealStatus": "Priced"
  },
  {
-  "dealID": "1393582-118650",
-  "proposedTickerSymbol": "CHWM",
-  "companyName": "Chilwa Minerals Ltd",
-  "proposedExchange": "NASDAQ Capital",
-  "proposedSharePrice": "5.60",
-  "sharesOffered": "625,000",
-  "pricedDate": "10/01/2026",
-  "dollarValueOfSharesOffered": "$3,500,000",
-  "dealStatus": "Priced"
- },
- {
   "dealID": "1397449-118968",
   "proposedTickerSymbol": "PORTU",
   "companyName": "Southport Acquisition Corp. II",
@@ -184,6 +173,17 @@
   "sharesOffered": "20,000,000",
   "pricedDate": "10/01/2026",
   "dollarValueOfSharesOffered": "$200,000,000",
+  "dealStatus": "Priced"
+ },
+ {
+  "dealID": "1393582-118650",
+  "proposedTickerSymbol": "CHWM",
+  "companyName": "Chilwa Minerals Ltd",
+  "proposedExchange": "NASDAQ Capital",
+  "proposedSharePrice": "5.60",
+  "sharesOffered": "625,000",
+  "pricedDate": "10/01/2026",
+  "dollarValueOfSharesOffered": "$3,500,000",
   "dealStatus": "Priced"
  }
 ]

@@ -1,5 +1,16 @@
 [
  {
+  "dealID": "1401430-119311",
+  "proposedTickerSymbol": "FBLLU",
+  "companyName": "Football Manager SPAC Inc.",
+  "proposedExchange": "NASDAQ Global",
+  "proposedSharePrice": "10.00",
+  "sharesOffered": "8,000,000",
+  "pricedDate": "12/04/2026",
+  "dollarValueOfSharesOffered": "$80,000,000",
+  "dealStatus": "Priced"
+ },
+ {
   "dealID": "1409384-119879",
   "proposedTickerSymbol": "RACV",
   "companyName": "Research Alliance Corp V",

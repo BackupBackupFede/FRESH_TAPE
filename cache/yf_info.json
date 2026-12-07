@@ -503,5 +503,15 @@
   "sector": "Communication Services",
   "industry": "Advertising Agencies",
   "longName": "Liftoff Mobile, Inc."
+ },
+ "YMAT": {
+  "sector": "Basic Materials",
+  "industry": "Specialty Chemicals",
+  "longName": "J-Star Holding Co., Ltd."
+ },
+ "CIGL": {
+  "sector": "Industrials",
+  "industry": "Security & Protection Services",
+  "longName": "Concorde International Group Ltd."
  }
 }

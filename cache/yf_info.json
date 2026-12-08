@@ -513,5 +513,10 @@
   "sector": "Industrials",
   "industry": "Security & Protection Services",
   "longName": "Concorde International Group Ltd."
+ },
+ "ELOX": {
+  "sector": "Healthcare",
+  "industry": "Biotechnology",
+  "longName": "Eloxx Pharmaceuticals, Inc."
  }
 }

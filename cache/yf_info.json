@@ -518,5 +518,15 @@
   "sector": "Healthcare",
   "industry": "Biotechnology",
   "longName": "Eloxx Pharmaceuticals, Inc."
+ },
+ "PBLS": {
+  "sector": "Healthcare",
+  "industry": "Biotechnology",
+  "longName": "Parabilis Medicines, Inc."
+ },
+ "WHK": {
+  "sector": "Energy",
+  "industry": "Oil & Gas Midstream",
+  "longName": "WhiteHawk Minerals Corp."
  }
 }

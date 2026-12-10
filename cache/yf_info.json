@@ -528,5 +528,10 @@
   "sector": "Energy",
   "industry": "Oil & Gas Midstream",
   "longName": "WhiteHawk Minerals Corp."
+ },
+ "FRBT": {
+  "sector": "Financial Services",
+  "industry": "Banks - Diversified",
+  "longName": "Forbright, Inc."
  }
 }

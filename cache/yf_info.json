@@ -533,5 +533,10 @@
   "sector": "Financial Services",
   "industry": "Banks - Diversified",
   "longName": "Forbright, Inc."
+ },
+ "SPCX": {
+  "sector": "Industrials",
+  "industry": "Aerospace & Defense",
+  "longName": "Space Exploration Technologies Corp."
  }
 }

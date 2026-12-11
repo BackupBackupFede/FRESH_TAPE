@@ -1,440 +1,440 @@
 ﻿ticker;name;kind;candidat;date;age;exch;parent;refPrice;firstClose;price;lastDate;ret;retFirstClose;ret1m;ret3m;fromHigh;aboveMa50;trend;splitSuspect;spac;note;sector;industry;mc;dealSize;status;new
-MGRT;Mega Fortune Co Ltd;IPO;True;2025-07-16;16,8;NASDAQ Capital;;4.0;3,81;140,0;2026-12-09;3400,0;3574,5;18,4;16,0;-10,3;True;oui;False;False;;Technology;Information Technology Services;1788,0;15000000.0;ok;
-SNDK;Sandisk Corp;Spin-off;True;2025-02-24;21,5;Nasdaq;Western Digital;;6,07;89,28;2026-12-10;1369,6;1369,6;-16,9;-56,3;-69,4;False;non;False;False;;Technology;Computer Hardware;101583,0;;ok;avant v1
-MCTA;Charming Medical Ltd;IPO;True;2025-10-21;13,6;NASDAQ Capital;;4.0;29,35;29,35;2026-12-09;633,9;0,0;;;0,0;;non;False;False;;Healthcare;Medical Care Facilities;446,0;6400000.0;ok;
-MANE;VeraDermics, Inc;IPO;True;2026-02-04;10,2;NYSE;;17.0;37,75;124,51;2026-12-10;632,4;229,8;-16,1;25,8;-20,5;False;non;False;False;;Healthcare;Biotechnology;5254,0;256319999.0;ok;
-PHOE;Phoenix Asia Holdings Ltd;IPO;True;2025-04-25;19,5;NASDAQ Capital;;4.0;3,65;18,0;2026-12-09;350,0;393,2;0,0;-5,2;-86,5;True;non;False;False;;Industrials;Engineering & Construction;389,0;6400000.0;ok;avant v1
-EFTY;ETOILES CAPITAL GROUP CO., LTD;IPO;True;2025-08-08;16,1;NASDAQ Capital;;4.0;4,88;15,02;2026-12-09;275,5;207,8;0,0;0,0;-11,5;False;non;False;False;;Industrials;Consulting Services;302,0;5600000.0;ok;
-HNGE;Hinge Health, Inc.;IPO;True;2025-05-22;18,6;NYSE;;32.0;37,56;118,41;2026-12-10;270,0;215,3;-3,9;33,7;-3,9;True;oui;False;False;;Healthcare;Health Information Services;9628,0;437312000.0;ok;avant v1
-RHLD;Resolute Holdings Management, Inc.;Spin-off;True;2025-02-28;21,4;NYSE;Gpgi;;46,82;164,3;2026-12-10;250,9;250,9;2,8;26,2;-27,4;True;oui;False;False;;Industrials;Specialty Business Services;1285,0;;ok;avant v1
+MGRT;Mega Fortune Co Ltd;IPO;True;2025-07-16;16,9;NASDAQ Capital;;4.0;3,81;140,0;2026-12-10;3400,0;3574,5;18,6;16,3;-10,3;True;oui;False;False;;Technology;Information Technology Services;1788,0;15000000.0;ok;
+SNDK;Sandisk Corp;Spin-off;True;2025-02-24;21,5;Nasdaq;Western Digital;;6,07;86,45;2026-12-11;1323,0;1323,0;-29,3;-55,4;-70,4;False;non;False;False;;Technology;Computer Hardware;98487,0;;ok;avant v1
+MANE;VeraDermics, Inc;IPO;True;2026-02-04;10,2;NYSE;;17.0;37,75;126,85;2026-12-11;646,2;236,0;-19,0;24,7;-19,0;False;non;False;False;;Healthcare;Biotechnology;5353,0;256319999.0;ok;
+MCTA;Charming Medical Ltd;IPO;True;2025-10-21;13,7;NASDAQ Capital;;4.0;29,35;29,35;2026-12-10;633,9;0,0;;;0,0;;non;False;False;;Healthcare;Medical Care Facilities;446,0;6400000.0;ok;
+PHOE;Phoenix Asia Holdings Ltd;IPO;True;2025-04-25;19,5;NASDAQ Capital;;4.0;3,65;17,04;2026-12-11;326,0;366,9;6,1;-8,5;-87,2;False;non;False;False;;Industrials;Engineering & Construction;368,0;6400000.0;ok;avant v1
+EFTY;ETOILES CAPITAL GROUP CO., LTD;IPO;True;2025-08-08;16,1;NASDAQ Capital;;4.0;4,88;15,02;2026-12-10;275,5;207,8;0,0;0,0;-11,5;False;non;False;False;;Industrials;Consulting Services;302,0;5600000.0;ok;
+HNGE;Hinge Health, Inc.;IPO;True;2025-05-22;18,7;NYSE;;32.0;37,56;118,1;2026-12-11;269,1;214,4;-3,0;24,6;-4,2;True;oui;False;False;;Healthcare;Health Information Services;9598,0;437312000.0;ok;avant v1
+RHLD;Resolute Holdings Management, Inc.;Spin-off;True;2025-02-28;21,4;NYSE;Gpgi;;46,82;171,37;2026-12-11;266,0;266,0;7,5;34,5;-24,3;True;oui;False;False;;Industrials;Specialty Business Services;1340,0;;ok;avant v1
 MAMK;MaxsMaking Inc.;IPO;True;2025-07-07;17,1;NASDAQ Capital;;4.0;13,16;13,16;2026-10-06;229,0;0,0;;;0,0;;non;False;False;;Industrials;Conglomerates;219,0;6500000.0;ok;
-ANDG;Andersen Group Inc.;IPO;True;2025-12-17;11,8;NYSE;;16.0;23,5;50,7;2026-12-10;216,9;115,7;-22,9;-5,5;-24,8;False;non;False;False;;Consumer Cyclical;Personal Services;1000,0;176000000.0;ok;
-AUGO;Aura Minerals Inc.;IPO;True;2025-07-16;16,8;NASDAQ Global Select;;24.25;24,25;68,14;2026-12-10;181,0;181,0;-16,2;-21,8;-37,6;False;non;False;False;;Basic Materials;Gold;5714,0;196437368.0;ok;absent v1
-LBRX;LB PHARMACEUTICALS INC;IPO;True;2025-09-11;14,9;NASDAQ Global;;15.0;17,3;41,56;2026-12-10;177,1;140,2;-7,5;-6,9;-16,0;True;non;False;False;;Healthcare;Biotechnology;1345,0;285000000.0;ok;
-TRAX;First Tracks Biotherapeutics, Inc.;Spin-off;True;2026-04-20;7,7;Nasdaq;AnaptysBio;;18,6;48,67;2026-12-10;161,7;161,7;-7,0;33,6;-7,0;True;oui;False;False;;Healthcare;Biotechnology;2045,0;;ok;seuil franchi
-JLHL;Julong Holding Ltd;IPO;True;2025-06-26;17,5;NASDAQ Capital;;4.0;4,23;10,28;2026-12-10;156,9;142,9;85,1;68,7;-77,1;True;oui;False;False;;Industrials;Building Products & Equipment;251,0;5000000.0;ok;avant v1
-EGG;ENIGMATIG LTD;IPO;True;2025-06-18;17,7;NYSE MKT;;5.0;6,53;12,0;2026-12-10;140,0;83,8;103,7;319,6;-0,8;True;oui;False;False;;Industrials;Consulting Services;336,0;14226000.0;ok;avant v1
-COAG;Hemab Therapeutics Holdings, Inc.;IPO;True;2026-05-01;7,3;NASDAQ Global Select;;18.0;34,0;43,1;2026-12-10;139,4;26,8;11,2;9,4;-21,6;True;oui;False;False;;Healthcare;Biotechnology;2014,0;301500000.0;ok;seuil franchi
-AGCC;Agencia Comercial Spirits Ltd.;IPO;True;2025-10-22;13,6;NASDAQ Capital;;4.0;6,05;9,41;2026-12-10;135,3;55,5;-35,0;-31,3;-60,7;False;non;False;False;;Consumer Defensive;Beverages - Wineries & Distilleries;403,0;7000000.0;ok;
-HTFL;Heartflow, Inc.;IPO;True;2025-08-08;16,1;NASDAQ Global Select;;19.0;29,99;41,18;2026-12-10;116,7;37,3;-26,2;-17,4;-32,0;False;non;False;False;;Healthcare;Health Information Services;3624,0;316666673.0;ok;
-MAZE;Maze Therapeutics, Inc.;IPO;True;2025-01-31;22,3;NASDAQ Global;;16.0;15,95;32,65;2026-12-10;104,1;104,7;-7,9;32,7;-37,0;True;oui;False;False;;Healthcare;Biotechnology;1785,0;140000000.0;ok;avant v1
-SGP;SpyGlass Pharma, Inc.;IPO;True;2026-02-06;10,1;NASDAQ Global Select;;16.0;26,4;31,0;2026-12-10;93,8;17,4;-9,3;12,6;-19,2;True;oui;False;False;;Healthcare;Biotechnology;1037,0;150000000.0;ok;
-LIFE;Ethos Technologies Inc.;IPO;True;2026-01-29;10,3;NASDAQ Global Select;;19.0;16,85;36,22;2026-12-10;90,6;115,0;0,6;-10,0;-18,1;False;non;False;False;;Financial Services;Insurance Brokers;2355,0;199999985.0;ok;absent v1
-NTSK;Netskope Inc;IPO;True;2025-09-18;14,7;NASDAQ Global Select;;19.0;22,49;35,65;2026-12-10;87,7;58,5;66,3;142,6;-4,2;True;oui;False;False;;Technology;Software - Infrastructure;14834,0;908200000.0;ok;
-ARXS;Arxis, Inc.;IPO;True;2026-04-16;7,8;NASDAQ Global Select;;28.0;38,75;52,43;2026-12-10;87,3;35,3;3,1;-0,0;-12,6;True;non;False;False;;Industrials;Aerospace & Defense;22570,0;1134000000.0;ok;seuil franchi
-AII;American Integrity Insurance Group, Inc.;IPO;True;2025-05-08;19,1;NYSE;;16.0;16,9;29,67;2026-12-10;85,5;75,6;5,5;14,4;-2,9;True;oui;False;False;;Financial Services;Insurance - Property & Casualty;581,0;110000000.0;ok;avant v1
-AMBQ;Ambiq Micro, Inc.;IPO;True;2025-07-30;16,4;NYSE;;24.0;38,53;43,46;2026-12-10;81,1;12,8;-3,9;-31,6;-52,0;False;non;False;False;;Technology;Semiconductors;1081,0;96000000.0;ok;
-AVLN;Avalyn Pharma Inc.;IPO;True;2026-04-30;7,4;NASDAQ Global Select;;18.0;29,49;31,61;2026-12-10;75,6;7,2;1,4;-5,8;-19,5;True;non;False;False;;Healthcare;Biotechnology;1408,0;300000006.0;ok;seuil franchi
-JAN;Janus Living, Inc.;IPO;True;2026-03-20;8,7;NYSE;;20.0;23,6;34,56;2026-12-10;72,8;46,4;5,1;11,8;-2,4;True;oui;False;False;;Real Estate;REIT - Residential;11780,0;840000000.0;ok;
-HYNE;Hoyne Bancorp, Inc.;IPO;True;2025-12-04;12,2;NASDAQ Capital;;10.0;14,0;17,0;2026-12-10;70,0;21,4;-9,7;3,3;-10,9;False;non;False;False;conversion mutualiste;Financial Services;Banks - Regional;127,0;79350000.0;ok;absent v1
-MAGH;Magnitude International Ltd;IPO;True;2025-08-12;15,9;NASDAQ Capital;;4.0;4,06;6,76;2026-12-09;69,0;66,5;0,0;0,0;0,0;False;non;False;False;;Industrials;Engineering & Construction;237,0;8800000.0;ok;
-PBLS;Parabilis Medicines, Inc.;IPO;True;2026-06-10;6,0;NASDAQ Global Select;;20.0;31,6;33,49;2026-12-10;67,5;6,0;11,6;-9,2;-20,0;True;non;False;False;;Healthcare;Biotechnology;4195,0;670000000.0;ok;seuil franchi
-MIAX;MIAMI INTERNATIONAL HOLDINGS, INC.;IPO;True;2025-08-14;15,9;NYSE;;23.0;30,74;37,72;2026-12-10;64,0;22,7;5,6;-9,1;-33,6;True;non;False;False;;Financial Services;Capital Markets;3774,0;345000000.0;ok;
-CARL;CARLSMED, INC.;IPO;True;2025-07-23;16,6;NASDAQ Global Select;;15.0;14,5;24,38;2026-12-10;62,5;68,1;65,7;65,5;-6,2;True;oui;False;False;;Healthcare;Health Information Services;668,0;100500000.0;ok;
-KRMN;Karman Holdings Inc.;IPO;True;2025-02-13;21,8;NYSE;;22.0;30,05;35,47;2026-12-10;61,2;18,0;-19,2;0,5;-69,2;True;oui;False;False;;Industrials;Aerospace & Defense;4701,0;506000000.0;ok;avant v1
-KMTS;KESTRA MEDICAL TECHNOLOGIES, LTD.;IPO;True;2025-03-06;21,2;NASDAQ Global Select;;17.0;21,84;27,22;2026-12-10;60,1;24,6;-7,9;19,1;-13,9;False;non;False;False;;Healthcare;Medical Instruments & Supplies;1621,0;201999984.0;ok;avant v1
-CBC;Central Bancompany, Inc.;IPO;True;2025-11-20;12,6;NASDAQ Global Select;;21.0;23,57;33,52;2026-12-10;59,6;42,2;-13,1;3,4;-13,1;False;non;False;False;;Financial Services;Banks - Regional;8024,0;373338000.0;ok;absent v1
-VGNT;Versigent PLC;Spin-off;True;2026-04-01;8,3;NYSE;Aptiv;;27,85;44,4;2026-12-10;59,4;59,4;5,0;-5,3;-11,6;True;non;False;False;;Consumer Cyclical;Auto Parts;3138,0;;ok;seuil franchi
-SI;SHOULDER INNOVATIONS, INC.;IPO;True;2025-07-31;16,3;NYSE;;15.0;15,05;23,62;2026-12-10;57,5;57,0;7,7;27,5;-11,0;True;oui;False;False;;;;494,0;75000000.0;ok;
-ALMR;Alamar Biosciences, Inc.;IPO;True;2026-04-17;7,8;NASDAQ Global Select;;17.0;22,0;26,49;2026-12-10;55,8;20,4;-15,9;-5,0;-30,5;False;non;False;False;;Healthcare;Medical Devices;1841,0;191250000.0;ok;seuil franchi
-BLLN;BillionToOne, Inc.;IPO;True;2025-11-06;13,1;NASDAQ Global Select;;60.0;108,94;93,04;2026-12-10;55,1;-14,6;-16,9;-5,8;-38,0;False;non;False;False;;Healthcare;Diagnostics & Research;4454,0;273066000.0;ok;
-ASIC;Ategrity Specialty Insurance Co Holdings;IPO;True;2025-06-11;18,0;NYSE;;17.0;24,68;25,76;2026-12-10;51,5;4,4;5,7;-6,2;-10,1;True;non;False;False;;Financial Services;Insurance - Property & Casualty;1232,0;113333339.0;ok;avant v1
-PTRN;Pattern Group Inc.;IPO;True;2025-09-19;14,7;NASDAQ Global Select;;14.0;15,63;21,19;2026-12-10;51,4;35,6;6,9;5,7;-27,9;True;oui;False;False;;Consumer Cyclical;Internet Retail;3744,0;300000008.0;ok;
-CRCL;Circle Internet Group, Inc.;IPO;True;2025-06-05;18,2;NYSE;;31.0;83,23;46,61;2026-12-10;50,4;-44,0;-28,3;-48,6;-82,3;False;non;False;False;;Financial Services;Capital Markets;11957,0;1054000000.0;ok;avant v1
-SLDE;Slide Insurance Holdings, Inc.;IPO;True;2025-06-18;17,7;NASDAQ Global Select;;17.0;20,25;25,02;2026-12-10;47,2;23,6;-5,1;0,7;-14,0;False;non;False;False;;Financial Services;Insurance - Property & Casualty;2934,0;408000000.0;ok;avant v1
-RAL;Ralliant Corp;Spin-off;True;2025-06-30;17,3;NYSE;Fortive;;48,49;71,13;2026-12-10;46,7;46,7;1,7;5,8;-6,7;True;oui;False;False;;Technology;Electronic Components;7893,0;;ok;avant v1
-SOLS;Solstice Advanced Materials Inc.;Spin-off;True;2025-10-30;13,3;Nasdaq;Honeywell;;48,74;70,03;2026-12-10;43,7;43,7;7,7;13,8;-21,0;True;oui;False;False;;Basic Materials;Specialty Chemicals;11009,0;;ok;
-WSBK;Winchester Bancorp, Inc./MD/;IPO;True;2025-05-02;19,3;NASDAQ Capital;;10.0;9,3;14,34;2026-12-10;43,4;54,2;4,8;10,6;-1,6;True;oui;False;False;conversion mutualiste;Financial Services;Banks - Regional;128,0;39970120.0;ok;avant v1
-EHLD;Euroholdings Ltd.;Spin-off;True;2025-03-18;20,8;Nasdaq;Euroseas;;8,0;11,39;2026-12-09;42,4;42,4;0,2;-27,5;-27,5;False;non;False;False;;Industrials;Marine Shipping;32,0;;ok;avant v1
-WBI;WaterBridge Infrastructure LLC;IPO;True;2025-09-17;14,8;NYSE;;20.0;22,83;28,41;2026-12-10;42,0;24,4;8,2;-12,0;-21,6;True;non;False;False;;Energy;Oil & Gas Equipment & Services;3513,0;634000000.0;ok;
-MDLN;Medline Inc.;IPO;True;2025-12-17;11,8;NASDAQ Global Select;;29.0;41,0;40,16;2026-12-10;38,5;-2,0;-1,8;23,5;-19,7;True;oui;False;False;;Healthcare;Medical Instruments & Supplies;52594,0;6264999978.0;ok;
-NP;Neptune Insurance Holdings Inc.;IPO;True;2025-10-01;14,3;NYSE;;20.0;24,8;27,26;2026-12-10;36,3;9,9;-3,4;-13,7;-22,4;False;non;False;False;;Financial Services;Insurance Brokers;3744,0;368421060.0;ok;
-LCLN;Lincoln International, Inc.;IPO;True;2026-05-20;6,7;NYSE;;20.0;22,52;27,18;2026-12-10;35,9;20,7;2,3;2,5;-6,5;True;oui;False;False;;Financial Services;Capital Markets;2901,0;420999760.0;ok;seuil franchi
-MICC;Magnum Ice Cream Co NV;Spin-off;True;2025-12-08;12,1;NYSE;Unilever;;14,92;19,66;2026-12-10;31,8;31,8;-1,2;0,1;-3,7;True;oui;False;False;;Consumer Defensive;Packaged Foods;11866,0;;ok;
-NHP;National Healthcare Properties, Inc.;IPO;True;2026-04-22;7,6;NASDAQ Global;;12.0;12,0;15,77;2026-12-10;31,4;31,4;0,1;0,2;-7,7;True;oui;False;False;;Real Estate;REIT - Healthcare Facilities;1151,0;462000000.0;ok;seuil franchi
-SMA;SmartStop Self Storage REIT, Inc.;IPO;True;2025-04-02;20,3;NYSE;;30.0;32,75;39,41;2026-12-10;31,4;20,3;2,0;22,7;-4,0;True;oui;False;False;;Real Estate;REIT - Industrial;2263,0;810000000.0;ok;avant v1
-NAVN;Navan, Inc.;IPO;True;2025-10-30;13,3;NASDAQ Global Select;;25.0;20,0;32,51;2026-12-10;30,1;62,6;31,7;54,7;-3,9;True;oui;False;False;;Technology;Software - Application;8463,0;923110150.0;ok;
-CBK;Commercial Bancgroup, Inc.;IPO;True;2025-10-02;14,3;NASDAQ Capital;;24.0;24,0;30,88;2026-12-10;28,7;28,7;-6,6;-8,8;-12,9;False;non;False;False;;Financial Services;Banks - Regional;423,0;172154208.0;ok;
-ELMT;Elmet Group Co.;IPO;True;2026-04-23;7,6;NASDAQ Capital;;14.0;17,91;18,0;2026-12-10;28,6;0,5;-7,1;11,2;-25,2;False;non;False;False;;Industrials;Aerospace & Defense;552,0;119999992.0;ok;seuil franchi
-CHYM;Chime Financial, Inc.;IPO;True;2025-06-12;17,9;NASDAQ Global Select;;27.0;37,11;34,69;2026-12-10;28,5;-6,5;6,6;5,1;-6,5;True;oui;False;False;;Technology;Software - Application;13317,0;864000000.0;ok;avant v1
-SWMR;Swarmer, Inc;IPO;True;2026-03-17;8,8;NASDAQ Capital;;5.0;31,0;6,36;2026-12-10;27,2;-79,5;-27,5;-83,9;-91,9;False;non;False;False;;Technology;Software - Infrastructure;123,0;15000000.0;ok;
-CV;CapsoVision, Inc;IPO;True;2025-07-02;17,3;NASDAQ Capital;;5.0;3,5;6,25;2026-12-10;25,0;78,6;-1,9;-5,3;-56,7;False;non;False;False;;Healthcare;Medical Devices;335,0;27500000.0;ok;
-JCAP;Jefferson Capital, Inc. / DE;IPO;True;2025-06-26;17,5;NASDAQ Global Select;;15.0;18,54;18,75;2026-12-10;25,0;1,1;-4,6;-12,3;-21,9;False;non;False;False;;Financial Services;Credit Services;1059,0;150000000.0;ok;avant v1
-COSO;CoastalSouth Bancshares, Inc.;IPO;True;2025-07-02;17,3;NYSE;;21.5;21,5;26,19;2026-12-10;21,8;21,8;-8,1;-4,7;-9,0;False;non;False;False;;Financial Services;Banks - Regional;306,0;43752500.0;ok;absent v1
-PARK;Park Dental Partners, Inc.;IPO;True;2025-12-03;12,2;NASDAQ Capital;;13.0;10,25;15,61;2026-12-10;20,1;52,3;-27,4;-24,2;-32,3;False;non;False;False;;Healthcare;Medical Care Facilities;86,0;19955000.0;ok;
+ANDG;Andersen Group Inc.;IPO;True;2025-12-17;11,8;NYSE;;16.0;23,5;48,69;2026-12-11;204,3;107,2;-26,1;-13,7;-27,8;False;non;False;False;;Consumer Cyclical;Personal Services;961,0;176000000.0;ok;
+AUGO;Aura Minerals Inc.;IPO;True;2025-07-16;16,9;NASDAQ Global Select;;24.25;24,25;70,35;2026-12-11;190,1;190,1;-13,6;-18,5;-35,5;False;non;False;False;;Basic Materials;Gold;5899,0;196437368.0;ok;absent v1
+LBRX;LB PHARMACEUTICALS INC;IPO;True;2025-09-11;15,0;NASDAQ Global;;15.0;17,3;40,76;2026-12-11;171,7;135,6;-8,8;-9,1;-17,6;True;non;False;False;;Healthcare;Biotechnology;1319,0;285000000.0;ok;
+TRAX;First Tracks Biotherapeutics, Inc.;Spin-off;True;2026-04-20;7,7;Nasdaq;AnaptysBio;;18,6;47,48;2026-12-11;155,3;155,3;-6,0;26,4;-9,3;True;oui;False;False;;Healthcare;Biotechnology;1995,0;;ok;seuil franchi
+COAG;Hemab Therapeutics Holdings, Inc.;IPO;True;2026-05-01;7,4;NASDAQ Global Select;;18.0;34,0;42,77;2026-12-11;137,6;25,8;8,7;5,7;-22,2;True;oui;False;False;;Healthcare;Biotechnology;1999,0;301500000.0;ok;seuil franchi
+JLHL;Julong Holding Ltd;IPO;True;2025-06-26;17,5;NASDAQ Capital;;4.0;4,23;9,37;2026-12-11;134,2;121,5;74,2;61,3;-79,1;True;oui;False;False;;Industrials;Building Products & Equipment;229,0;5000000.0;ok;avant v1
+EGG;ENIGMATIG LTD;IPO;True;2025-06-18;17,8;NYSE MKT;;5.0;6,53;11,53;2026-12-11;130,6;76,6;95,4;320,8;-4,7;True;oui;False;False;;Industrials;Consulting Services;323,0;14226000.0;ok;avant v1
+HTFL;Heartflow, Inc.;IPO;True;2025-08-08;16,1;NASDAQ Global Select;;19.0;29,99;42,6;2026-12-11;124,2;42,1;-27,9;-14,0;-29,6;False;non;False;False;;Healthcare;Health Information Services;3744,0;316666673.0;ok;
+AGCC;Agencia Comercial Spirits Ltd.;IPO;True;2025-10-22;13,6;NASDAQ Capital;;4.0;6,05;8,69;2026-12-11;117,2;43,6;-38,1;-37,7;-63,7;False;non;False;False;;Consumer Defensive;Beverages - Wineries & Distilleries;372,0;7000000.0;ok;
+MAZE;Maze Therapeutics, Inc.;IPO;True;2025-01-31;22,3;NASDAQ Global;;16.0;15,95;32,29;2026-12-11;101,8;102,5;-12,1;30,9;-37,7;True;oui;False;False;;Healthcare;Biotechnology;1766,0;140000000.0;ok;avant v1
+SGP;SpyGlass Pharma, Inc.;IPO;True;2026-02-06;10,1;NASDAQ Global Select;;16.0;26,4;31,58;2026-12-11;97,4;19,6;-9,7;10,2;-17,7;True;oui;False;False;;Healthcare;Biotechnology;1057,0;150000000.0;ok;
+ARXS;Arxis, Inc.;IPO;True;2026-04-16;7,9;NASDAQ Global Select;;28.0;38,75;53,56;2026-12-11;91,3;38,2;-1,5;9,1;-10,7;True;oui;False;False;;Industrials;Aerospace & Defense;22851,0;1134000000.0;ok;seuil franchi
+LIFE;Ethos Technologies Inc.;IPO;True;2026-01-29;10,4;NASDAQ Global Select;;19.0;16,85;36,14;2026-12-11;90,2;114,5;-4,0;-8,2;-18,3;False;non;False;False;;Financial Services;Insurance Brokers;2350,0;199999985.0;ok;absent v1
+NTSK;Netskope Inc;IPO;True;2025-09-18;14,8;NASDAQ Global Select;;19.0;22,49;34,37;2026-12-11;80,9;52,8;53,6;102,2;-7,6;True;oui;False;False;;Technology;Software - Infrastructure;14322,0;908200000.0;ok;
+AII;American Integrity Insurance Group, Inc.;IPO;True;2025-05-08;19,1;NYSE;;16.0;16,9;28,94;2026-12-11;80,9;71,2;-1,6;9,2;-5,3;True;oui;False;False;;Financial Services;Insurance - Property & Casualty;567,0;110000000.0;ok;avant v1
+AMBQ;Ambiq Micro, Inc.;IPO;True;2025-07-30;16,4;NYSE;;24.0;38,53;42,44;2026-12-11;76,8;10,1;-15,7;-28,8;-53,1;False;non;False;False;;Technology;Semiconductors;1056,0;96000000.0;ok;
+JAN;Janus Living, Inc.;IPO;True;2026-03-20;8,7;NYSE;;20.0;23,6;34,95;2026-12-11;74,8;48,1;7,4;12,5;-1,3;True;oui;False;False;;Real Estate;REIT - Residential;11913,0;840000000.0;ok;
+PBLS;Parabilis Medicines, Inc.;IPO;True;2026-06-10;6,0;NASDAQ Global Select;;20.0;31,6;33,93;2026-12-11;69,7;7,4;14,4;-6,2;-19,0;True;non;False;False;;Healthcare;Biotechnology;4230,0;670000000.0;ok;seuil franchi
+MAGH;Magnitude International Ltd;IPO;True;2025-08-12;16,0;NASDAQ Capital;;4.0;4,06;6,76;2026-12-10;69,0;66,5;0,0;0,0;0,0;False;non;False;False;;Industrials;Engineering & Construction;237,0;8800000.0;ok;
+AVLN;Avalyn Pharma Inc.;IPO;True;2026-04-30;7,4;NASDAQ Global Select;;18.0;29,49;30,34;2026-12-11;68,6;2,9;-4,0;-13,3;-22,7;True;non;False;False;;Healthcare;Biotechnology;1348,0;300000006.0;ok;seuil franchi
+CARL;CARLSMED, INC.;IPO;True;2025-07-23;16,6;NASDAQ Global Select;;15.0;14,5;24,74;2026-12-11;64,9;70,6;33,0;61,3;-4,8;True;oui;False;False;;Healthcare;Health Information Services;678,0;100500000.0;ok;
+HYNE;Hoyne Bancorp, Inc.;IPO;True;2025-12-04;12,2;NASDAQ Capital;;10.0;14,0;16,48;2026-12-11;64,8;17,7;-12,6;-0,1;-13,6;False;non;False;False;conversion mutualiste;Financial Services;Banks - Regional;123,0;79350000.0;ok;absent v1
+VGNT;Versigent PLC;Spin-off;True;2026-04-01;8,3;NYSE;Aptiv;;27,85;44,99;2026-12-11;61,5;61,5;4,9;-2,4;-10,4;True;non;False;False;;Consumer Cyclical;Auto Parts;3187,0;;ok;seuil franchi
+MIAX;MIAMI INTERNATIONAL HOLDINGS, INC.;IPO;True;2025-08-14;15,9;NYSE;;23.0;30,74;36,61;2026-12-11;59,2;19,1;-0,7;-12,4;-35,6;True;non;False;False;;Financial Services;Capital Markets;3665,0;345000000.0;ok;
+SI;SHOULDER INNOVATIONS, INC.;IPO;True;2025-07-31;16,4;NYSE;;15.0;15,05;23,84;2026-12-11;58,9;58,4;8,8;29,9;-10,2;True;oui;False;False;;;;499,0;75000000.0;ok;
+KMTS;KESTRA MEDICAL TECHNOLOGIES, LTD.;IPO;True;2025-03-06;21,2;NASDAQ Global Select;;17.0;21,84;26,99;2026-12-11;58,8;23,6;-14,7;12,2;-14,7;False;non;False;False;;Healthcare;Medical Instruments & Supplies;1608,0;201999984.0;ok;avant v1
+CBC;Central Bancompany, Inc.;IPO;True;2025-11-20;12,7;NASDAQ Global Select;;21.0;23,57;33,02;2026-12-11;57,2;40,1;-14,1;1,5;-14,4;False;non;False;False;;Financial Services;Banks - Regional;7904,0;373338000.0;ok;absent v1
+KRMN;Karman Holdings Inc.;IPO;True;2025-02-13;21,9;NYSE;;22.0;30,05;34,32;2026-12-11;56,0;14,2;-23,2;-1,2;-70,2;False;non;False;False;;Industrials;Aerospace & Defense;4555,0;506000000.0;ok;avant v1
+ASIC;Ategrity Specialty Insurance Co Holdings;IPO;True;2025-06-11;18,0;NYSE;;17.0;24,68;25,42;2026-12-11;49,5;3,0;4,4;-9,2;-11,3;True;non;False;False;;Financial Services;Insurance - Property & Casualty;1212,0;113333339.0;ok;avant v1
+PTRN;Pattern Group Inc.;IPO;True;2025-09-19;14,7;NASDAQ Global Select;;14.0;15,63;20,64;2026-12-11;47,4;32,0;1,4;3,3;-29,8;True;oui;False;False;;Consumer Cyclical;Internet Retail;3646,0;300000008.0;ok;
+ALMR;Alamar Biosciences, Inc.;IPO;True;2026-04-17;7,8;NASDAQ Global Select;;17.0;22,0;25,05;2026-12-11;47,3;13,8;-20,8;-10,5;-34,3;False;non;False;False;;Healthcare;Medical Devices;1740,0;191250000.0;ok;seuil franchi
+RAL;Ralliant Corp;Spin-off;True;2025-06-30;17,4;NYSE;Fortive;;48,49;71,16;2026-12-11;46,8;46,8;-0,5;9,2;-6,6;True;oui;False;False;;Technology;Electronic Components;7890,0;;ok;avant v1
+BLLN;BillionToOne, Inc.;IPO;True;2025-11-06;13,1;NASDAQ Global Select;;60.0;108,94;87,72;2026-12-11;46,2;-19,5;-20,4;-13,0;-41,5;False;non;False;False;;Healthcare;Diagnostics & Research;4191,0;273066000.0;ok;
+CRCL;Circle Internet Group, Inc.;IPO;True;2025-06-05;18,2;NYSE;;31.0;83,23;45,23;2026-12-11;45,9;-45,7;-32,6;-53,6;-82,8;False;non;False;False;;Financial Services;Capital Markets;11586,0;1054000000.0;ok;avant v1
+SLDE;Slide Insurance Holdings, Inc.;IPO;True;2025-06-18;17,8;NASDAQ Global Select;;17.0;20,25;24,34;2026-12-11;43,2;20,2;-6,5;-7,2;-16,3;False;non;False;False;;Financial Services;Insurance - Property & Casualty;2854,0;408000000.0;ok;avant v1
+WSBK;Winchester Bancorp, Inc./MD/;IPO;True;2025-05-02;19,3;NASDAQ Capital;;10.0;9,3;14,3;2026-12-11;43,0;53,8;3,3;10,4;-1,9;True;oui;False;False;conversion mutualiste;Financial Services;Banks - Regional;128,0;39970120.0;ok;avant v1
+SOLS;Solstice Advanced Materials Inc.;Spin-off;True;2025-10-30;13,4;Nasdaq;Honeywell;;48,74;68,89;2026-12-11;41,4;41,4;2,6;19,2;-22,2;True;oui;False;False;;Basic Materials;Specialty Chemicals;10831,0;;ok;
+MDLN;Medline Inc.;IPO;True;2025-12-17;11,8;NASDAQ Global Select;;29.0;41,0;40,61;2026-12-11;40,0;-1,0;-3,7;24,6;-18,8;True;oui;False;False;;Healthcare;Medical Instruments & Supplies;53242,0;6264999978.0;ok;
+EHLD;Euroholdings Ltd.;Spin-off;True;2025-03-18;20,8;Nasdaq;Euroseas;;8,0;11,1;2026-12-10;38,8;38,8;-4,6;-27,0;-29,3;False;non;False;False;;Industrials;Marine Shipping;31,0;;ok;avant v1
+MICC;Magnum Ice Cream Co NV;Spin-off;True;2025-12-08;12,1;NYSE;Unilever;;14,92;20,57;2026-12-11;37,9;37,9;4,3;3,3;0,0;True;oui;False;False;;Consumer Defensive;Packaged Foods;12421,0;;ok;
+NP;Neptune Insurance Holdings Inc.;IPO;True;2025-10-01;14,3;NYSE;;20.0;24,8;26,83;2026-12-11;34,2;8,2;-5,8;-14,3;-23,6;False;non;False;False;;Financial Services;Insurance Brokers;3691,0;368421060.0;ok;
+WBI;WaterBridge Infrastructure LLC;IPO;True;2025-09-17;14,8;NYSE;;20.0;22,83;26,66;2026-12-11;33,3;16,8;-4,7;-16,2;-26,4;False;non;False;False;;Energy;Oil & Gas Equipment & Services;3297,0;634000000.0;ok;
+SMA;SmartStop Self Storage REIT, Inc.;IPO;True;2025-04-02;20,3;NYSE;;30.0;32,75;39,4;2026-12-11;31,3;20,3;1,3;22,3;-4,0;True;oui;False;False;;Real Estate;REIT - Industrial;2264,0;810000000.0;ok;avant v1
+LCLN;Lincoln International, Inc.;IPO;True;2026-05-20;6,7;NYSE;;20.0;22,52;26,05;2026-12-11;30,2;15,7;-3,8;-2,8;-10,4;True;non;False;False;;Financial Services;Capital Markets;2780,0;420999760.0;ok;seuil franchi
+NHP;National Healthcare Properties, Inc.;IPO;True;2026-04-22;7,7;NASDAQ Global;;12.0;12,0;15,6;2026-12-11;30,0;30,0;-0,3;-3,3;-8,7;True;non;False;False;;Real Estate;REIT - Healthcare Facilities;1138,0;462000000.0;ok;seuil franchi
+ELMT;Elmet Group Co.;IPO;True;2026-04-23;7,6;NASDAQ Capital;;14.0;17,91;17,86;2026-12-11;27,6;-0,3;-15,0;-16,9;-25,8;False;non;False;False;;Industrials;Aerospace & Defense;548,0;119999992.0;ok;seuil franchi
+CHYM;Chime Financial, Inc.;IPO;True;2025-06-12;18,0;NASDAQ Global Select;;27.0;37,11;34,46;2026-12-11;27,6;-7,1;4,2;1,4;-7,1;True;oui;False;False;;Technology;Software - Application;13221,0;864000000.0;ok;avant v1
+NAVN;Navan, Inc.;IPO;True;2025-10-30;13,4;NASDAQ Global Select;;25.0;20,0;31,77;2026-12-11;27,1;58,9;20,4;48,7;-6,1;True;oui;False;False;;Technology;Software - Application;8277,0;923110150.0;ok;
+CBK;Commercial Bancgroup, Inc.;IPO;True;2025-10-02;14,3;NASDAQ Capital;;24.0;24,0;30,39;2026-12-11;26,6;26,6;-7,8;-10,0;-14,3;False;non;False;False;;Financial Services;Banks - Regional;417,0;172154208.0;ok;
+JCAP;Jefferson Capital, Inc. / DE;IPO;True;2025-06-26;17,5;NASDAQ Global Select;;15.0;18,54;18,95;2026-12-11;26,3;2,2;-5,0;-11,9;-21,0;False;non;False;False;;Financial Services;Credit Services;1070,0;150000000.0;ok;avant v1
+CIGL;Concorde International Group Ltd.;IPO;True;2025-04-22;19,6;NASDAQ Capital;;4.0;9,45;4,98;2026-12-11;24,5;-47,3;23,0;-22,8;-47,3;True;non;False;False;;Industrials;Security & Protection Services;82,0;5000000.0;ok;avant v1
+PARK;Park Dental Partners, Inc.;IPO;True;2025-12-03;12,3;NASDAQ Capital;;13.0;10,25;16,0;2026-12-11;23,1;56,1;-27,5;-24,6;-30,6;False;non;False;False;;Healthcare;Medical Care Facilities;89,0;19955000.0;ok;
+CV;CapsoVision, Inc;IPO;True;2025-07-02;17,3;NASDAQ Capital;;5.0;3,5;6,14;2026-12-11;22,9;75,6;-2,0;-5,6;-57,4;False;non;False;False;;Healthcare;Medical Devices;329,0;27500000.0;ok;
+SWMR;Swarmer, Inc;IPO;True;2026-03-17;8,8;NASDAQ Capital;;5.0;31,0;6,02;2026-12-11;20,4;-80,6;-36,2;-81,3;-92,3;False;non;False;False;;Technology;Software - Infrastructure;117,0;15000000.0;ok;
+COSO;CoastalSouth Bancshares, Inc.;IPO;True;2025-07-02;17,3;NYSE;;21.5;21,5;25,81;2026-12-11;20,0;20,0;-10,3;-6,3;-10,4;False;non;False;False;;Financial Services;Banks - Regional;301,0;43752500.0;ok;absent v1
 JFB;JFB Construction Holdings;IPO;True;2025-03-06;21,2;NASDAQ Capital;;4.125;4,95;4,95;2026-09-03;19,9;0,0;;;0,0;;non;False;False;;Real Estate;Real Estate - Development;100,0;5162500.0;ok;avant v1
-LGN;Legence Corp.;IPO;True;2025-09-12;14,9;NASDAQ Global Select;;28.0;30,5;33,54;2026-12-10;19,8;10,0;4,7;-40,8;-67,2;False;non;False;False;;Industrials;Engineering & Construction;5204,0;728000000.0;ok;
-EROK;EagleRock Land, LLC;IPO;True;2026-05-14;6,9;NYSE;;18.5;21,84;21,85;2026-12-10;18,1;0,1;7,4;-13,6;-17,8;True;non;False;False;;Energy;Oil & Gas Equipment & Services;2874,0;320050000.0;ok;seuil franchi
-ALH;Alliance Laundry Holdings Inc.;IPO;True;2025-10-09;14,0;NYSE;;22.0;24,82;25,73;2026-12-10;17,0;3,7;2,6;19,1;-8,1;True;oui;False;False;;Consumer Cyclical;Furnishings, Fixtures & Appliances;5020,0;826341428.0;ok;
-MOBI;Mobia Medical, Inc.;IPO;True;2026-05-08;7,1;NASDAQ Global Select;;15.0;11,75;17,04;2026-12-10;13,6;45,0;39,6;70,2;-6,3;True;oui;False;False;;Healthcare;Medical Devices;568,0;150000000.0;ok;seuil franchi
-LFTO;Liftoff Mobile, Inc.;IPO;True;2026-06-04;6,2;NASDAQ Global Select;;23.0;28,45;26,02;2026-12-10;13,1;-8,5;42,7;41,8;-8,5;True;oui;False;False;;Communication Services;Advertising Agencies;4409,0;437000000.0;ok;seuil franchi
-CRWV;CoreWeave, Inc.;IPO;True;2025-03-28;20,4;NASDAQ Global Select;;40.0;40,0;45,24;2026-12-10;13,1;13,1;-7,2;-49,2;-75,4;False;non;False;False;;Technology;Software - Infrastructure;25126,0;1500000000.0;ok;avant v1
-YSWY;Yesway, Inc.;IPO;True;2026-04-22;7,6;NASDAQ Global Select;;20.0;21,23;22,6;2026-12-10;13,0;6,5;-12,3;-1,5;-19,7;False;non;False;False;;Consumer Defensive;Grocery Stores;705,0;280000000.0;ok;seuil franchi
-ELOX;Eloxx Pharmaceuticals, Inc.;IPO;True;2026-06-09;6,0;NASDAQ Capital;;11.0;11,01;12,4;2026-12-10;12,7;12,6;-3,9;-21,3;-40,9;False;non;False;False;;Healthcare;Biotechnology;51,0;32725000.0;ok;seuil franchi
-BOBS;Bob's Discount Furniture, Inc.;IPO;True;2026-02-05;10,1;NYSE;;17.0;17,02;19,01;2026-12-10;11,9;11,7;-10,5;20,0;-15,6;True;oui;False;False;;Consumer Cyclical;Specialty Retail;2487,0;330650000.0;ok;
-CIGL;Concorde International Group Ltd.;IPO;True;2025-04-22;19,6;NASDAQ Capital;;4.0;9,45;4,47;2026-12-10;11,7;-52,7;29,6;-32,3;-52,7;True;non;False;False;;Industrials;Security & Protection Services;74,0;5000000.0;ok;avant v1
-SPTX;Seaport Therapeutics, Inc.;IPO;True;2026-05-01;7,3;NASDAQ Global Select;;18.0;19,84;19,83;2026-12-10;10,2;-0,0;-9,7;-15,0;-28,8;True;non;False;False;;Healthcare;Biotechnology;1062,0;254880000.0;ok;seuil franchi
-Q;Qnity Electronics, Inc.;Spin-off;True;2025-11-03;13,2;NYSE;DuPont;;97,0;106,83;2026-12-10;10,1;10,1;-13,6;-15,5;-39,2;False;non;False;False;;Technology;Semiconductor Equipment & Materials;22343,0;;ok;
-MWH;SOLV Energy, Inc.;IPO;True;2026-02-11;9,9;NASDAQ Global Select;;25.0;30,91;27,4;2026-12-10;9,6;-11,4;-0,1;5,4;-41,4;True;oui;False;False;;Utilities;Utilities - Renewable;5553,0;512500000.0;ok;
-BBNX;Beta Bionics, Inc.;IPO;True;2025-01-30;22,3;NASDAQ Global;;17.0;23,63;18,38;2026-12-10;8,1;-22,2;11,3;10,9;-42,5;True;oui;False;False;;Healthcare;Medical Devices;999,0;204000000.0;ok;avant v1
-BGIN;BGIN BLOCKCHAIN Ltd;IPO;True;2025-10-21;13,6;NASDAQ Global;;6.0;4,96;6,36;2026-12-10;6,0;28,2;285,5;249,5;0,0;True;oui;False;False;;Technology;Computer Hardware;720,0;30000000.0;ok;
-ODTX;Odyssey Therapeutics, Inc.;IPO;True;2026-05-08;7,1;NASDAQ Capital;;18.0;16,42;19,03;2026-12-10;5,7;15,9;-4,8;-22,7;-33,8;False;non;False;False;;Healthcare;Biotechnology;915,0;279000000.0;ok;seuil franchi
-SAIL;SailPoint, Inc.;IPO;True;2025-02-13;21,8;NASDAQ Global Select;;23.0;22,0;24,02;2026-12-10;4,4;9,2;20,3;39,3;-12,5;True;oui;False;False;;Technology;Software - Infrastructure;13708,0;1380000000.0;ok;avant v1
-FRBT;Forbright, Inc.;IPO;True;2026-06-11;6,0;NASDAQ Global Select;;18.0;18,1;18,41;2026-12-10;2,3;1,7;-1,9;-0,1;-9,0;True;non;False;False;;Financial Services;Banks - Diversified;935,0;142200000.0;ok;seuil franchi
-LYCA;Lycia Therapeutics, Inc.;IPO;False;2026-10-23;1,6;NASDAQ Global Select;;18.0;30,0;39,8;2026-12-10;121,1;32,7;27,1;;-7,4;;non;False;False;;;;;317520000.0;ok;seuil franchi
-IMC;IMC Rare Earths Ltd;IPO;False;2026-07-29;4,4;NYSE MKT;;5.0;5,13;10,47;2026-12-10;109,4;104,1;24,5;53,7;-12,7;True;oui;False;False;;;;;20000000.0;ok;seuil franchi
-CTY;CITY THERAPEUTICS, INC.;IPO;False;2026-10-16;1,8;NASDAQ Global;;18.0;22,4;29,06;2026-12-10;61,4;29,7;48,1;;-2,9;;non;False;False;;;;;199999998.0;ok;seuil franchi
-WWB;WINDWARD BIO GROUP AG;IPO;False;2026-11-13;0,9;NASDAQ Global;;17.0;28,5;27,05;2026-12-10;59,1;-5,1;;;-15,1;;non;False;False;;;;;174999989.0;ok;seuil franchi
-BRVE;Braveheart Bio, Inc.;IPO;False;2026-08-06;4,1;NASDAQ Global;;18.0;29,8;27,6;2026-12-10;53,3;-7,4;40,7;3,6;-8,0;True;oui;False;False;;;;;382500000.0;ok;seuil franchi
-ANT;Anthropic, PBC;IPO;False;2026-11-19;0,7;NASDAQ Global Select;;83.0;97,17;119,68;2026-12-10;44,2;23,2;;;-5,0;;non;False;False;;;;;81340000000.0;ok;seuil franchi
-TRXB;TRex Bio, Inc.;IPO;False;2026-10-09;2,0;NASDAQ Global Select;;14.0;14,0;19,94;2026-12-10;42,4;42,4;51,9;;-1,6;;non;False;False;;;;;116666676.0;ok;seuil franchi
-BSP;Bending Spoons S.p.A.;IPO;False;2026-07-01;5,3;NASDAQ Global Select;;29.0;40,5;39,59;2026-12-10;36,5;-2,2;-4,2;2,1;-29,0;False;non;False;False;;;;;1681159435.0;ok;seuil franchi
-AMRO;Amaero Inc.;IPO;False;2026-10-15;1,8;NASDAQ Capital;;4.25;4,41;5,8;2026-12-10;36,4;31,4;4,4;;-14,1;;non;False;False;;;;;20000003.0;ok;seuil franchi
-MSGR;MSG Rangers Corp.;Spin-off;False;2026-10-21;1,6;NYSE;;;219,3;295,2;2026-12-10;34,6;34,6;28,0;;0,0;;non;False;False;;;;;;ok;seuil franchi
-REF;Reformation Inc.;IPO;False;2026-07-30;4,4;NYSE;;15.0;15,08;17,5;2026-12-10;16,7;16,0;-9,5;24,7;-16,6;True;oui;False;False;;;;;210937500.0;ok;seuil franchi
-MBGL;Mobility Global Inc.;Spin-off;False;2026-07-01;5,3;NYSE;S&P Global;;21,19;24,15;2026-12-10;13,9;13,9;21,1;19,8;-4,2;True;oui;False;False;;;;;;ok;seuil franchi
-CEPO;Cantor Equity Partners I, Inc.;IPO;False;2025-01-07;23,1;NASDAQ Global;;10.0;10,05;10,86;2026-12-10;8,6;8,1;0,4;1,0;-28,7;True;oui;False;True;;Financial Services;Shell Companies;277,0;200000000.0;ok;avant v1
-RACD;Research Alliance Corp IV;IPO;False;2026-07-13;4,9;NASDAQ Capital;;10.0;10,34;10,81;2026-12-10;8,1;4,5;3,5;-7,8;-16,9;True;non;False;False;;;;;75000000.0;ok;seuil franchi
-BBTX;Bambusa Therapeutics, Inc.;IPO;False;2026-10-30;1,3;NASDAQ Global Select;;16.0;14,99;17,21;2026-12-10;7,6;14,8;0,9;;-12,6;;non;False;False;;;;;168888880.0;ok;seuil franchi
-APMD;Apnimed, Inc.;IPO;False;2026-07-31;4,3;NASDAQ Global Select;;16.0;25,0;17,13;2026-12-10;7,1;-31,5;8,0;-34,7;-47,4;False;non;False;False;;;;;192000000.0;ok;seuil franchi
-TP;Ticketplus Ltd.;IPO;False;2026-08-07;4,1;NYSE MKT;;8.0;7,0;8,52;2026-12-10;6,5;21,7;6,4;-0,4;-16,9;True;non;False;False;;;;;15000000.0;ok;seuil franchi
-ASPE;Aspen Neuroscience, Inc.;IPO;False;2026-10-30;1,3;NASDAQ Global Select;;15.0;14,89;15,86;2026-12-10;5,8;6,5;23,8;;0,0;;non;False;False;;;;;140625000.0;ok;seuil franchi
-IAM;Iambic Therapeutics, Inc.;IPO;False;2026-10-15;1,8;NASDAQ Global Select;;16.0;18,91;16,71;2026-12-10;4,4;-11,7;13,0;;-29,8;;non;False;False;;;;;150000000.0;ok;seuil franchi
-RACV;Research Alliance Corp V;IPO;False;2026-12-02;0,3;NASDAQ Capital;;10.0;10,33;10,37;2026-12-10;3,7;0,4;;;-1,1;;non;False;False;;;;;62000000.0;ok;seuil franchi
-CEPF;Cantor Equity Partners IV, Inc.;IPO;False;2025-08-21;15,6;NASDAQ Global;;10.0;10,12;10,36;2026-12-10;3,6;2,4;0,3;0,0;-2,4;True;non;False;True;;Financial Services;Shell Companies;592,0;400000000.0;ok;
-NARA;Narragansett Bancorp, Inc.;IPO;False;2026-11-02;1,2;NASDAQ Capital;;10.0;10,8;10,34;2026-12-10;3,4;-4,3;-3,7;;-5,2;;non;False;False;conversion mutualiste;;;;90988000.0;ok;seuil franchi
-SPCX;SPACE EXPLORATION TECHNOLOGIES CORP;IPO;False;2026-06-12;5,9;NASDAQ Global Select;;135.0;160,95;139,36;2026-12-10;3,2;-13,4;-2,6;-7,8;-34,1;False;non;False;False;;;;;74999999925.0;ok;seuil franchi
-CEPV;Cantor Equity Partners V, Inc.;IPO;False;2025-11-04;13,2;NASDAQ Global;;10.0;10,3;10,24;2026-12-09;2,4;-0,6;0,1;-1,4;-2,0;True;non;False;True;;Financial Services;Shell Companies;326,0;220000000.0;ok;
-VYLR;Vylor Inc.;Spin-off;False;2026-10-01;2,3;NYSE;;;68,26;69,51;2026-12-10;1,8;1,8;-4,2;;-9,7;False;non;False;False;;;;;;ok;seuil franchi
-FCBM;First Carolina Financial Services, Inc.;IPO;False;2026-06-18;5,7;NYSE;;12.5;12,6;12,69;2026-12-10;1,5;0,7;-5,5;-1,9;-6,0;False;non;False;False;;;;;68750000.0;ok;seuil franchi
-CEPS;Cantor Equity Partners VI, Inc.;IPO;False;2026-02-05;10,1;NASDAQ Global;;10.0;10,15;10,11;2026-12-09;1,1;-0,4;-0,8;-2,3;-3,2;False;non;False;True;;Financial Services;Shell Companies;148,0;100000000.0;ok;
-CAES;Cantor Equity Partners VII, Inc.;IPO;False;2026-06-17;5,8;NASDAQ Global;;10.0;10,11;10,05;2026-12-09;0,5;-0,6;0,0;-0,4;-0,6;True;non;False;False;;;;;250000000.0;ok;seuil franchi
-DPC;DPC Holdings PLC;IPO;False;2026-06-25;5,5;NYSE;;33.0;46,88;33,02;2026-12-10;0,1;-29,6;10,5;-21,9;-41,9;True;non;False;False;;;;;919333305.0;ok;seuil franchi
-LUD;Luda Technology Group Ltd;IPO;False;2025-02-27;21,4;NYSE MKT;;4.0;4,0;4,0;2026-12-10;0,0;0,0;1,3;-5,8;-79,7;True;non;False;False;;;;;10000000.0;ok;avant v1
-FIGR;Figure Technology Solutions, Inc.;IPO;False;2025-09-11;14,9;NASDAQ Global Select;;25.0;31,11;24,98;2026-12-10;-0,1;-19,7;7,0;-28,4;-66,2;False;non;False;False;;;;;787500000.0;ok;
-VVVV;vVARDIS Holding AG;IPO;False;2026-11-13;0,9;NYSE;;18.0;16,5;17,94;2026-12-10;-0,3;8,7;;;-1,4;;non;False;False;;;;;175000014.0;ok;seuil franchi
-MSGY;Masonglory Ltd;IPO;False;2025-07-08;17,1;NASDAQ Capital;;4.0;3,12;3,91;2026-12-09;-2,2;25,3;0,8;109,1;-51,5;True;oui;False;False;;;;;6000000.0;ok;
-WHK;WhiteHawk Minerals Corp.;IPO;False;2026-06-09;6,0;NYSE;;26.0;26,0;25,24;2026-12-10;-2,9;-2,9;1,5;-11,3;-11,9;False;non;False;False;;;;;200200000.0;ok;seuil franchi
-VOGX;Vogenx, Inc.;IPO;False;2026-08-12;3,9;NASDAQ Capital;;13.0;13,0;12,54;2026-12-10;-3,5;-3,5;-34,9;-61,7;-63,3;False;non;False;False;;;;;81250000.0;ok;seuil franchi
-MMED;MiniMed Group, Inc.;IPO;False;2026-03-06;9,2;NASDAQ Global Select;;20.0;18,49;19,09;2026-12-10;-4,5;3,3;10,0;-15,1;-19,9;True;non;False;False;;;;;560000000.0;ok;
-ARX;Accelerant Holdings;IPO;False;2025-07-24;16,6;NYSE;;21.0;26,5;20,05;2026-12-10;-4,5;-24,4;0,7;1,0;-33,3;True;oui;False;False;;;;;723684192.0;ok;
-NPB;NORTHPOINTE BANCSHARES INC;IPO;False;2025-02-14;21,8;NYSE;;14.5;14,59;13,78;2026-12-10;-5,0;-5,6;-13,0;-20,0;-28,6;False;non;False;False;;;;;151090000.0;ok;avant v1
-RACC;Research Alliance Corp III;IPO;False;2026-05-20;6,7;NASDAQ Capital;;10.0;10,3;9,43;2026-12-10;-5,7;-8,5;-7,1;-16,6;-67,8;False;non;False;False;;;;;75000000.0;ok;seuil franchi
-VIA;Via Transportation, Inc.;IPO;False;2025-09-12;14,9;NYSE;;46.0;49,51;43,31;2026-12-10;-5,9;-12,5;-3,0;68,1;-19,7;True;oui;False;False;;;;;492857110.0;ok;
-ATTO;Attovia Therapeutics, Inc.;IPO;False;2026-08-05;4,2;NASDAQ Global;;17.0;21,9;15,98;2026-12-10;-6,0;-27,0;-4,0;-29,9;-37,5;True;non;False;False;;;;;289000000.0;ok;seuil franchi
-AAPG;ASCENTAGE PHARMA GROUP INTERNATIONAL;IPO;False;2025-01-24;22,5;NASDAQ Global;;17.25;17,38;16,19;2026-12-10;-6,1;-6,8;4,5;0,6;-66,2;True;oui;False;False;;;;;126356250.0;ok;avant v1
-LAWR;Robot Consulting Co., Ltd.;IPO;False;2025-07-17;16,8;NASDAQ Capital;;4.0;3,52;3,75;2026-12-09;-6,2;6,5;0,0;0,0;0,0;False;non;False;False;;;;;15000000.0;ok;
-MAIR;Madison Air Solutions Corp;IPO;False;2026-04-16;7,8;NYSE;;27.0;31,75;25,17;2026-12-10;-6,8;-20,7;5,2;-0,1;-42,6;True;non;False;False;;;;;2232692316.0;ok;seuil franchi
-BMHL;Bluemount Holdings Ltd;IPO;False;2025-07-11;17,0;NASDAQ Capital;;4.0;4,0;3,7;2026-12-09;-7,5;-7,5;14,1;-36,3;-39,9;True;non;False;False;;;;;5500000.0;ok;
-FLOC;Flowco Holdings Inc.;IPO;False;2025-01-16;22,8;NYSE;;24.0;29,7;22,13;2026-12-10;-7,8;-25,5;7,1;6,9;-26,8;True;oui;False;False;;;;;427200000.0;ok;avant v1
-SFD;SMITHFIELD FOODS INC;IPO;False;2025-01-28;22,4;NASDAQ Global Select;;20.0;19,75;18,28;2026-12-10;-8,6;-7,4;-5,0;-9,8;-38,2;False;non;False;False;;;;;521739160.0;ok;avant v1
-QNT;Quantinuum Inc.;IPO;False;2026-06-04;6,2;NASDAQ Global;;60.0;60,38;54,56;2026-12-10;-9,1;-9,6;26,9;11,3;-34,4;True;oui;False;False;;;;;1680000000.0;ok;seuil franchi
-SSMR;Sunshine Silver Mining & Refining Co;IPO;False;2026-06-04;6,2;NYSE;;13.5;17,15;12,25;2026-12-10;-9,3;-28,6;-12,9;-27,6;-35,3;False;non;False;False;;;;;270000000.0;ok;seuil franchi
-MRP;Millrose Properties Inc.;Spin-off;False;2025-02-07;22,0;NYSE;Lennar;;26,74;24,23;2026-12-10;-9,4;-9,4;-7,2;-18,4;-31,7;False;non;False;False;;;;;;ok;avant v1
-AKTS;Aktis Oncology, Inc.;IPO;False;2026-01-09;11,0;NASDAQ Global Select;;18.0;22,4;16,25;2026-12-10;-9,7;-27,5;-6,9;-30,3;-49,6;False;non;False;False;;;;;317700000.0;ok;absent v1
-VSNT;Versant Media Group, Inc.;Spin-off;False;2026-01-05;11,1;Nasdaq;Comcast;;40,57;36,34;2026-12-10;-10,4;-10,4;4,0;-2,3;-18,2;True;non;False;False;;;;;;ok;
-RTSN;Retension Pharmaceuticals, Inc.;IPO;False;2026-10-09;2,0;NASDAQ Capital;;12.0;10,53;10,64;2026-12-10;-11,3;1,0;-11,5;;-34,8;;non;False;False;;;;;45000000.0;ok;seuil franchi
-BUUU;BUUU Group Ltd;IPO;False;2025-08-14;15,9;NASDAQ Capital;;4.0;0,4;3,55;2026-12-10;-11,3;787,5;-15,7;-10,1;-51,9;False;non;False;False;;;;;6000000.0;ok;
-APC;ARKO Petroleum Corp.;IPO;False;2026-02-12;9,9;NASDAQ Capital;;18.0;17,55;15,86;2026-12-10;-11,9;-9,6;6,4;-16,2;-26,4;True;non;False;False;;;;;199999998.0;ok;
-ADRX;ADARx Pharmaceuticals, Inc.;IPO;False;2026-09-25;2,5;NASDAQ Global Select;;17.0;19,35;14,9;2026-12-10;-12,4;-23,0;9,8;;-27,8;False;non;False;False;;;;;446250000.0;ok;seuil franchi
-AERO;Grupo Aeromexico, S.A.B. de C.V.;IPO;False;2025-11-06;13,1;NYSE;;19.0;20,35;16,54;2026-12-10;-12,9;-18,7;-6,7;10,2;-27,8;True;oui;False;False;;;;;222819175.0;ok;
-APUS;Apimeds Pharmaceuticals US, Inc.;IPO;False;2025-05-09;19,1;NYSE MKT;;4.0;22,0;3,48;2026-12-10;-13,0;-84,2;29,3;65,3;-91,1;True;oui;False;False;;;;;13500000.0;ok;avant v1
-SKHY;SK hynix Inc.;IPO;False;2026-07-10;5,0;NASDAQ Global Select;;149.0;168,01;128,88;2026-12-10;-13,5;-23,3;-0,6;-32,2;-35,1;False;non;False;False;;;;;26507100000.0;ok;seuil franchi
-GLIBK;Liberty Capital Corporation;Spin-off;False;2025-07-15;16,9;Nasdaq;Liberty Broadband;;31,0;26,79;2026-12-10;-13,6;-13,6;-3,0;3,9;-33,1;True;oui;False;False;;;;;;ok;
-SHAZ;SharonAI Holdings Inc.;IPO;False;2026-02-18;9,7;NASDAQ Capital;;30.0;31,7;25,58;2026-12-10;-14,7;-19,3;9,7;-56,9;-72,4;False;non;False;False;;;;;124999980.0;ok;absent v1
-AVEX;AEVEX Corp.;IPO;False;2026-04-17;7,8;NYSE;;20.0;26,93;16,94;2026-12-10;-15,3;-37,1;46,0;5,3;-58,2;True;oui;False;False;;;;;320000000.0;ok;seuil franchi
-YB;Yuanbao Inc.;IPO;False;2025-04-30;19,3;NASDAQ Global;;15.0;15,96;12,68;2026-12-10;-15,5;-20,6;23,9;-8,9;-58,9;True;non;False;False;;;;;30000000.0;ok;avant v1
-KLRA;Kailera Therapeutics, Inc.;IPO;False;2026-04-17;7,8;NASDAQ Global Select;;16.0;26,0;13,51;2026-12-10;-15,6;-48,0;-5,1;-3,1;-48,0;True;non;False;False;;;;;625000000.0;ok;seuil franchi
-NIQ;NIQ Global Intelligence plc;IPO;False;2025-07-23;16,6;NYSE;;21.0;19,01;17,51;2026-12-10;-16,6;-7,9;-16,7;-1,8;-18,3;False;non;False;False;;;;;1050000000.0;ok;
-OIG;Orion180 Insurance Group Inc.;IPO;False;2026-09-18;2,7;NASDAQ Global Select;;12.0;11,66;9,99;2026-12-10;-16,8;-14,3;6,7;;-14,3;True;non;False;False;;;;;240000000.0;ok;seuil franchi
-JMKE;Jersey Mike's Subs Inc.;IPO;False;2026-07-30;4,4;NYSE;;23.0;21,63;19,08;2026-12-10;-17,0;-11,8;-2,7;-12,1;-22,0;True;non;False;False;;;;;1000000003.0;ok;seuil franchi
-AMRZ;Amrize Ltd;Spin-off;False;2025-06-23;17,6;NYSE;Holcim;;51,99;43,09;2026-12-10;-17,1;-17,1;2,7;6,3;-34,6;True;oui;False;False;;;;;;ok;avant v1
-PAYP;PayPay Corp;IPO;False;2026-03-12;9,0;NASDAQ Global Select;;16.0;18,16;13,11;2026-12-10;-18,1;-27,8;-12,5;-28,9;-46,6;False;non;False;False;;;;;879795424.0;ok;
-KARD;Kardigan, Inc.;IPO;False;2026-06-18;5,7;NASDAQ Global;;16.0;22,0;13,06;2026-12-10;-18,4;-40,6;-14,0;-29,5;-49,6;False;non;False;False;;;;;400000000.0;ok;seuil franchi
-BUDA;BUDA JUICE, INC.;IPO;False;2026-01-08;11,0;NYSE MKT;;7.5;8,11;6,08;2026-12-10;-18,9;-25,0;-16,8;-21,6;-44,0;False;non;False;False;;;;;20000003.0;ok;absent v1
-REED;REED'S, INC.;IPO;False;2025-12-05;12,2;NYSE MKT;;4.0;3,07;3,21;2026-12-10;-19,7;4,7;155,0;278,0;-35,2;True;oui;False;False;;;;;10000000.0;ok;absent v1
-FPS;Forgent Power Solutions, Inc.;IPO;False;2026-02-05;10,1;NYSE;;27.0;29,0;21,55;2026-12-10;-20,2;-25,7;0,3;-32,3;-66,6;False;non;False;False;;;;;1512000000.0;ok;
-LYNX;Lyntris Inc.;IPO;False;2026-08-19;3,7;NYSE;;17.5;15,01;13,93;2026-12-10;-20,4;-7,2;-6,9;9,3;-11,4;True;oui;False;False;;;;;297500000.0;ok;seuil franchi
-SCTX;Scribe Therapeutics, Inc.;IPO;False;2026-07-24;4,6;NASDAQ Global;;15.0;18,97;11,94;2026-12-10;-20,4;-37,1;-31,2;-59,9;-67,9;False;non;False;False;;;;;128700000.0;ok;seuil franchi
-PPHC;Public Policy Holding Company, Inc.;IPO;False;2026-01-28;10,4;NASDAQ Global;;12.25;11,28;9,75;2026-12-10;-20,4;-13,6;-11,0;-15,1;-33,3;False;non;False;False;;;;;50837500.0;ok;absent v1
-HCHL;Happy City Holdings Ltd;IPO;False;2025-06-24;17,5;NASDAQ Capital;;5.0;5,0;3,96;2026-12-09;-20,8;-20,8;0,0;0,0;-29,3;False;non;False;False;;;;;5500000.0;ok;avant v1
-MB;MASTERBEEF GROUP;IPO;False;2025-04-10;20,0;NASDAQ Capital;;4.0;4,1;3,16;2026-12-10;-21,0;-22,9;-16,8;-27,0;-79,3;False;non;False;False;;;;;8000000.0;ok;avant v1
-LMRI;Lumexa Imaging Holdings, Inc.;IPO;False;2025-12-11;12,0;NASDAQ Global Select;;18.5;18,52;14,59;2026-12-10;-21,1;-21,2;4,8;27,0;-21,3;True;oui;False;False;;;;;462500000.0;ok;
-CAI;Caris Life Sciences, Inc.;IPO;False;2025-06-18;17,7;NASDAQ Global Select;;21.0;28,0;16,56;2026-12-10;-21,1;-40,9;-32,2;-32,0;-57,9;False;non;False;False;;;;;494117652.0;ok;avant v1
-FDXF;FedEx Freight Holding Company, Inc.;Spin-off;False;2026-06-01;6,3;NYSE;FedEx;;149,53;117,87;2026-12-10;-21,2;-21,2;-9,2;-8,1;-37,5;False;non;False;False;;;;;;ok;seuil franchi
-NNNN;Anbio Biotechnology;IPO;False;2025-02-19;21,6;NASDAQ Global;;5.0;5,77;3,93;2026-12-10;-21,3;-31,8;3,6;-37,9;-92,4;True;non;False;False;;;;;8000000.0;ok;avant v1
-SIND;Sinda Ltd.;IPO;False;2026-06-26;5,5;NYSE;;12.0;12,0;9,35;2026-12-10;-22,1;-22,1;-24,5;-38,6;-47,9;False;non;False;False;;;;;213000000.0;ok;seuil franchi
-BXDC;Blackstone Digital Infrastructure Trust Inc.;IPO;False;2026-05-14;6,9;NYSE;;20.0;19,81;15,23;2026-12-10;-23,9;-23,1;-8,7;-23,5;-31,8;False;non;False;False;;;;;1750000000.0;ok;seuil franchi
-MH;McGraw Hill, Inc.;IPO;False;2025-07-24;16,6;NYSE;;17.0;17,0;12,9;2026-12-10;-24,1;-24,1;19,9;4,7;-28,3;True;oui;False;False;;;;;414630000.0;ok;
-HONA;Honeywell Aerospace Inc.;Spin-off;False;2026-06-29;5,4;Nasdaq;Honeywell;;220,19;166,51;2026-12-10;-24,4;-24,4;0,0;5,2;-32,6;True;oui;False;False;;;;;;ok;seuil franchi
-GMRS;GMR Solutions Inc.;IPO;False;2026-05-13;6,9;NYSE;;15.0;13,98;11,22;2026-12-10;-25,2;-19,7;2,1;-12,2;-28,7;True;non;False;False;;;;;478723395.0;ok;seuil franchi
-FATN;Fatpipe Inc/UT;IPO;False;2025-04-08;20,1;NASDAQ Capital;;5.75;13,0;4,3;2026-12-10;-25,3;-67,0;-5,4;-23,4;-67,0;False;non;False;False;;;;;4000022.0;ok;avant v1
-GENB;Generate Biomedicines, Inc.;IPO;False;2026-02-27;9,4;NASDAQ Global Select;;16.0;12,65;11,81;2026-12-10;-26,2;-6,6;-14,3;-24,9;-42,1;False;non;False;False;;;;;400000000.0;ok;
-CSQR;Csquare, Inc.;IPO;False;2026-07-16;4,8;NYSE;;21.0;20,67;15,43;2026-12-10;-26,5;-25,4;-11,9;-11,4;-32,9;False;non;False;False;;;;;1050000000.0;ok;seuil franchi
-FOIL;Londian Wason New Energy Tech Inc.;IPO;False;2026-08-12;3,9;NYSE;;22.0;24,5;16,03;2026-12-10;-27,1;-34,6;12,4;-22,5;-34,6;True;non;False;False;;;;;94285708.0;ok;seuil franchi
-WLTH;WEALTHFRONT CORP;IPO;False;2025-12-12;11,9;NASDAQ Global Select;;14.0;13,95;10,02;2026-12-10;-28,5;-28,2;-8,4;-3,5;-28,2;False;non;False;False;;;;;484615376.0;ok;
-HAWK;HawkEye 360, Inc.;IPO;False;2026-05-07;7,1;NYSE;;26.0;34,0;18,51;2026-12-10;-28,8;-45,6;23,6;13,6;-46,6;True;oui;False;False;;;;;416000000.0;ok;seuil franchi
-PFAI;Pinnacle Food Group Ltd;IPO;False;2025-04-22;19,6;NASDAQ Capital;;4.0;3,35;2,81;2026-12-10;-29,8;-16,2;4,3;-6,6;-45,0;False;non;False;False;;;;;7200000.0;ok;avant v1
-VOYG;Voyager Technologies, Inc./TX;IPO;False;2025-06-11;18,0;NYSE;;31.0;56,48;21,69;2026-12-10;-30,0;-61,6;-25,2;-35,8;-61,6;False;non;False;False;;;;;382799997.0;ok;avant v1
-XZO;Exzeo Group, Inc.;IPO;False;2025-11-05;13,1;NYSE;;21.0;21,01;14,45;2026-12-10;-31,2;-31,2;-11,5;-9,8;-40,4;False;non;False;False;;;;;168000000.0;ok;
-EQPT;EquipmentShare.com Inc;IPO;False;2026-01-23;10,5;NASDAQ Global Select;;24.5;32,56;16,83;2026-12-10;-31,3;-48,3;24,3;-6,6;-51,4;True;non;False;False;;;;;747250000.0;ok;absent v1
-BLSM;BlossomHill Therapeutics, Inc.;IPO;False;2026-08-07;4,1;NASDAQ Global Select;;16.0;16,0;10,8;2026-12-10;-32,5;-32,5;-24,2;-48,2;-59,7;False;non;False;False;;;;;150000000.0;ok;seuil franchi
-FOFO;Hang Feng Technology Innovation Co., Ltd.;IPO;False;2025-09-12;14,9;NASDAQ Capital;;4.0;12,35;2,69;2026-12-10;-32,7;-78,2;49,4;26,9;-94,0;True;oui;False;False;;;;;5500000.0;ok;
-BLIV;BeLive Holdings;IPO;False;2025-04-04;20,2;NASDAQ Capital;;4.0;3,54;2,61;2026-12-09;-34,8;-26,3;10,1;11,1;-59,2;True;oui;False;False;;;;;9800000.0;ok;avant v1
-PS;PERSHING SQUARE INC.;IPO;False;2026-04-29;7,4;NYSE;;50.0;24,2;32,27;2026-12-10;-35,5;33,3;-27,0;-14,3;-46,0;False;non;False;False;;;;;2025848000.0;ok;seuil franchi
-LIME;Neutron Holdings, Inc.;IPO;False;2026-07-01;5,3;NASDAQ Global Select;;25.0;26,0;15,89;2026-12-10;-36,4;-38,9;-9,3;-49,9;-63,3;False;non;False;False;;;;;173913050.0;ok;seuil franchi
-HMH;HMH Holding Inc;IPO;False;2026-04-01;8,3;NASDAQ Global Select;;20.0;19,28;12,69;2026-12-10;-36,5;-34,2;20,1;-37,2;-47,7;False;non;False;False;;;;;210400000.0;ok;seuil franchi
-ELOG;Eastern International Ltd.;IPO;False;2025-08-28;15,4;NASDAQ Capital;;4.0;2,96;2,54;2026-12-10;-36,5;-14,1;329,3;325,0;-14,4;True;oui;False;False;;;;;6400000.0;ok;
-TTAM;Titan America SA;IPO;False;2025-02-07;22,0;NYSE;;16.0;16,7;10,17;2026-12-10;-36,5;-39,1;-13,0;-30,4;-47,4;False;non;False;False;;;;;384000000.0;ok;avant v1
-PXED;Phoenix Education Partners, Inc.;IPO;False;2025-10-09;14,0;NYSE;;32.0;38,15;20,27;2026-12-10;-36,7;-46,9;5,5;-24,5;-46,9;False;non;False;False;;;;;136000000.0;ok;
-LTGO;Latigo Biotherapeutics, Inc.;IPO;False;2026-08-07;4,1;NASDAQ Global Select;;18.0;18,25;11,32;2026-12-10;-37,1;-38,0;-15,1;-48,9;-54,7;False;non;False;False;;;;;345600000.0;ok;seuil franchi
-OFRM;Once Upon a Farm, PBC;IPO;False;2026-02-06;10,1;NYSE;;18.0;21,05;11,31;2026-12-10;-37,2;-46,3;12,9;-30,1;-56,4;False;non;False;False;;;;;197949762.0;ok;
-OMDA;Omada Health, Inc.;IPO;False;2025-06-06;18,1;NASDAQ Global Select;;19.0;23,0;11,83;2026-12-10;-37,7;-48,6;-21,4;-39,8;-55,8;False;non;False;False;;;;;150100000.0;ok;avant v1
-ETRA;Electra Therapeutics, Inc.;IPO;False;2026-09-18;2,7;NASDAQ Global Select;;15.0;13,25;9,27;2026-12-10;-38,2;-30,0;16,0;;-33,4;True;non;False;False;;;;;350000010.0;ok;seuil franchi
-ACCV;Accelevation Holdings Corp.;IPO;False;2026-09-30;2,3;NASDAQ Global Select;;18.0;16,4;10,92;2026-12-10;-39,3;-33,4;2,2;;-34,7;;non;False;False;;;;;540000000.0;ok;seuil franchi
-INR;INFINITY NATURAL RESOURCES, INC.;IPO;False;2025-01-31;22,3;NYSE;;20.0;21,07;12,05;2026-12-10;-39,7;-42,8;-7,7;-19,2;-45,0;False;non;False;False;;;;;265000000.0;ok;avant v1
-CBRS;Cerebras Systems Inc.;IPO;False;2026-05-14;6,9;NASDAQ Global Select;;185.0;311,07;105,06;2026-12-10;-43,2;-66,2;12,2;-45,3;-66,2;False;non;False;False;;;;;5550000000.0;ok;seuil franchi
-BRCB;Black Rock Coffee Bar, Inc.;IPO;False;2025-09-12;14,9;NASDAQ Global;;20.0;27,53;11,12;2026-12-10;-44,4;-59,6;5,2;31,1;-60,1;True;oui;False;False;;;;;294117640.0;ok;
-BLSH;Bullish;IPO;False;2025-08-13;15,9;NYSE;;37.0;68,0;20,37;2026-12-10;-44,9;-70,0;-8,2;-42,0;-72,7;False;non;False;False;;;;;1110000000.0;ok;
-ACCL;Acco Group Holdings Ltd;IPO;False;2025-10-17;13,8;NASDAQ Capital;;4.0;4,05;2,19;2026-12-10;-45,2;-45,9;-7,2;-17,7;-51,4;False;non;False;False;;;;;5600000.0;ok;
-ROC;Rank One Computing Corp;IPO;False;2026-02-20;9,6;NASDAQ Capital;;6.0;5,3;3,26;2026-12-10;-45,7;-38,5;-3,8;-23,3;-55,4;False;non;False;False;;;;;24000000.0;ok;
-RYOJ;rYojbaba Co., Ltd.;IPO;False;2025-08-14;15,9;NASDAQ Capital;;4.0;2,9;2,15;2026-12-09;-46,2;-25,9;-14,0;-54,3;-76,4;False;non;False;False;;;;;5000000.0;ok;
-EVMN;Evommune, Inc.;IPO;False;2025-11-06;13,1;NYSE;;16.0;20,23;8,59;2026-12-10;-46,3;-57,5;9,6;-18,5;-72,8;True;non;False;False;;;;;150000000.0;ok;
-TOPW;AsiaStrategy;IPO;False;2025-04-02;20,3;NASDAQ Capital;;4.0;51,29;27,24;2026-12-10;-46,9;-46,9;-12,0;-18,7;-51,4;False;non;True;False;;;;;10656000.0;ok;avant v1
-ETS;Elite Express Holding Inc.;IPO;False;2025-08-21;15,6;NASDAQ Capital;;4.0;3,5;2,05;2026-12-10;-48,8;-41,4;37,6;36,7;-41,4;True;oui;False;False;;;;;15200000.0;ok;
-MDRN;Modern Mining Technology Corp.;IPO;False;2026-11-13;0,9;NYSE MKT;;4.25;4,1;2,17;2026-12-10;-48,9;-47,1;;;-47,1;;non;False;False;;;;;39999997.0;ok;seuil franchi
-BETA;BETA Technologies, Inc.;IPO;False;2025-11-04;13,2;NYSE;;34.0;36,0;17,29;2026-12-10;-49,1;-52,0;-38,4;-18,3;-53,0;False;non;False;False;;;;;1014999994.0;ok;
-WYFI;WhiteFiber, Inc.;IPO;False;2025-08-07;16,1;NASDAQ Capital;;17.0;16,22;8,59;2026-12-10;-49,5;-47,0;-6,7;-55,1;-80,8;False;non;False;False;;;;;159375000.0;ok;
-OMSE;OMS Energy Technologies Inc.;IPO;False;2025-05-13;18,9;NASDAQ Capital;;9.0;7,51;4,53;2026-12-10;-49,7;-39,7;19,5;0,7;-50,6;True;oui;False;False;;;;;33333336.0;ok;avant v1
-INIO;INNIO N.V.;IPO;False;2026-06-04;6,2;NASDAQ Global Select;;27.0;33,72;13,48;2026-12-10;-50,1;-60,0;-2,1;-33,7;-67,2;False;non;False;False;;;;;2430000000.0;ok;seuil franchi
-OPTH;Optimi Health Corp.;IPO;False;2026-05-20;6,7;NASDAQ Capital;;6.25;6,08;3,04;2026-12-10;-51,4;-50,0;34,5;-31,2;-50,0;True;non;False;False;;;;;15000000.0;ok;seuil franchi
-FIG;Figma, Inc.;IPO;False;2025-07-31;16,3;NYSE;;33.0;115,5;15,97;2026-12-10;-51,6;-86,2;-14,3;-31,2;-86,9;False;non;False;False;;;;;1218923640.0;ok;
-SBMT;SILVER BOW MINING CORP.;IPO;False;2026-04-30;7,4;NYSE MKT;;11.5;10,75;5,49;2026-12-10;-52,3;-48,9;-11,6;-32,7;-48,9;False;non;False;False;;;;;59800000.0;ok;seuil franchi
-FLY;Firefly Aerospace Inc.;IPO;False;2025-08-07;16,1;NASDAQ Global;;45.0;60,35;20,73;2026-12-10;-53,9;-65,7;-12,6;-1,9;-65,7;True;non;False;False;;;;;868320000.0;ok;
-RNA;Atrium Therapeutics, Inc.;Spin-off;False;2026-02-26;9,4;Nasdaq;Avidity Biosciences;;14,75;6,73;2026-12-10;-54,4;-54,4;-18,2;-35,0;-59,3;False;non;False;False;;;;;;ok;
-CHWM;Chilwa Minerals Ltd;IPO;False;2026-10-01;2,3;NASDAQ Capital;;5.6;6,6;2,55;2026-12-09;-54,5;-61,4;-29,8;;-61,4;;non;False;False;;;;;3500000.0;ok;seuil franchi
-CHA;Chagee Holdings Ltd.;IPO;False;2025-04-17;19,8;NASDAQ Global Select;;28.0;32,44;12,72;2026-12-10;-54,6;-60,8;2,3;3,9;-64,4;True;oui;False;False;;;;;411151748.0;ok;avant v1
-VG;Venture Global, Inc.;IPO;False;2025-01-24;22,5;NYSE;;25.0;24,0;11,35;2026-12-10;-54,6;-52,7;-5,4;-28,2;-52,7;False;non;False;False;;;;;1750000000.0;ok;avant v1
-FRVO;Fervo Energy Co;IPO;False;2026-05-13;6,9;NASDAQ Global Select;;27.0;36,54;12,02;2026-12-10;-55,5;-67,1;5,7;-22,9;-71,7;True;non;False;False;;;;;1890000000.0;ok;seuil franchi
-AADX;Applied Aerospace & Defense, Inc.;IPO;False;2026-06-03;6,2;NYSE;;20.0;19,01;8,74;2026-12-10;-56,3;-54,0;-18,5;-28,4;-63,4;False;non;False;False;;;;;650000000.0;ok;seuil franchi
-STDN;Standard Nuclear, Inc.;IPO;False;2026-07-16;4,8;NYSE;;15.0;12,3;6,45;2026-12-10;-57,0;-47,6;-48,7;-46,5;-61,1;False;non;False;False;;;;;150000000.0;ok;seuil franchi
-AGBK;AGI Inc;IPO;False;2026-02-11;9,9;NYSE;;12.0;10,75;5,1;2026-12-10;-57,5;-52,6;0,0;-23,3;-57,5;False;non;False;False;;;;;240000000.0;ok;
-ADIG;ADI GLOBAL DISTRIBUTION INC.;Spin-off;False;2026-08-04;4,2;NYSE;Resideo;;22,0;9,35;2026-12-10;-57,5;-57,5;-51,0;-54,5;-66,9;False;non;False;False;;;;;;ok;seuil franchi
-ITG;ITG, Inc./DE/;IPO;False;2026-07-01;5,3;NASDAQ Global Select;;16.0;17,71;6,63;2026-12-10;-58,6;-62,6;24,2;-51,6;-62,6;True;non;False;False;;;;;312195136.0;ok;seuil franchi
+ALH;Alliance Laundry Holdings Inc.;IPO;True;2025-10-09;14,1;NYSE;;22.0;24,82;26,17;2026-12-11;19,0;5,4;8,1;23,0;-6,6;True;oui;False;False;;Consumer Cyclical;Furnishings, Fixtures & Appliances;5106,0;826341428.0;ok;
+LFTO;Liftoff Mobile, Inc.;IPO;True;2026-06-04;6,2;NASDAQ Global Select;;23.0;28,45;26,89;2026-12-11;16,9;-5,5;45,0;44,3;-5,5;True;oui;False;False;;Communication Services;Advertising Agencies;4556,0;437000000.0;ok;seuil franchi
+BOBS;Bob's Discount Furniture, Inc.;IPO;True;2026-02-05;10,2;NYSE;;17.0;17,02;19,77;2026-12-11;16,3;16,2;-7,7;22,4;-12,3;True;oui;False;False;;Consumer Cyclical;Specialty Retail;2585,0;330650000.0;ok;
+LGN;Legence Corp.;IPO;True;2025-09-12;14,9;NASDAQ Global Select;;28.0;30,5;32,51;2026-12-11;16,1;6,6;-12,4;-38,4;-68,2;False;non;False;False;;Industrials;Engineering & Construction;5043,0;728000000.0;ok;
+EROK;EagleRock Land, LLC;IPO;True;2026-05-14;6,9;NYSE;;18.5;21,84;21,17;2026-12-11;14,4;-3,1;-3,8;-11,8;-20,4;True;non;False;False;;Energy;Oil & Gas Equipment & Services;2784,0;320050000.0;ok;seuil franchi
+BBNX;Beta Bionics, Inc.;IPO;True;2025-01-30;22,3;NASDAQ Global;;17.0;23,63;19,33;2026-12-11;13,7;-18,2;8,5;15,5;-39,6;True;oui;False;False;;Healthcare;Medical Devices;1051,0;204000000.0;ok;avant v1
+MOBI;Mobia Medical, Inc.;IPO;True;2026-05-08;7,1;NASDAQ Global Select;;15.0;11,75;16,8;2026-12-11;12,0;43,0;24,7;67,5;-7,6;True;oui;False;False;;Healthcare;Medical Devices;560,0;150000000.0;ok;seuil franchi
+ELOX;Eloxx Pharmaceuticals, Inc.;IPO;True;2026-06-09;6,1;NASDAQ Capital;;11.0;11,01;12,26;2026-12-10;11,5;11,4;-5,0;-22,2;-41,6;False;non;False;False;;Healthcare;Biotechnology;50,0;32725000.0;ok;seuil franchi
+MSGY;Masonglory Ltd;IPO;True;2025-07-08;17,1;NASDAQ Capital;;4.0;3,12;4,41;2026-12-10;10,2;41,3;8,9;112,0;-45,4;True;oui;False;False;;Industrials;Engineering & Construction;9,0;6000000.0;ok;
+SPTX;Seaport Therapeutics, Inc.;IPO;True;2026-05-01;7,4;NASDAQ Global Select;;18.0;19,84;19,81;2026-12-11;10,1;-0,2;-7,0;-19,8;-28,8;True;non;False;False;;Healthcare;Biotechnology;1060,0;254880000.0;ok;seuil franchi
+Q;Qnity Electronics, Inc.;Spin-off;True;2025-11-03;13,2;NYSE;DuPont;;97,0;106,57;2026-12-11;9,9;9,9;-15,8;-9,1;-39,3;False;non;False;False;;Technology;Semiconductor Equipment & Materials;22300,0;;ok;
+YSWY;Yesway, Inc.;IPO;True;2026-04-22;7,7;NASDAQ Global Select;;20.0;21,23;21,89;2026-12-11;9,4;3,1;-14,7;-3,7;-22,3;False;non;False;False;;Consumer Defensive;Grocery Stores;683,0;280000000.0;ok;seuil franchi
+MWH;SOLV Energy, Inc.;IPO;True;2026-02-11;10,0;NASDAQ Global Select;;25.0;30,91;26,89;2026-12-11;7,6;-13,0;-2,5;6,5;-42,5;True;oui;False;False;;Utilities;Utilities - Renewable;5451,0;512500000.0;ok;
+SAIL;SailPoint, Inc.;IPO;True;2025-02-13;21,9;NASDAQ Global Select;;23.0;22,0;24,42;2026-12-11;6,2;11,0;17,5;22,8;-11,1;True;oui;False;False;;Technology;Software - Infrastructure;14055,0;1380000000.0;ok;avant v1
+SPCX;SPACE EXPLORATION TECHNOLOGIES CORP;IPO;True;2026-06-12;6,0;NASDAQ Global Select;;135.0;160,95;141,39;2026-12-11;4,7;-12,2;1,2;-4,6;-33,1;False;non;False;False;;Industrials;Aerospace & Defense;1920023,0;74999999925.0;ok;seuil franchi
+CRWV;CoreWeave, Inc.;IPO;True;2025-03-28;20,5;NASDAQ Global Select;;40.0;40,0;41,85;2026-12-11;4,6;4,6;-31,1;-49,6;-77,2;False;non;False;False;;Technology;Software - Infrastructure;23572,0;1500000000.0;ok;avant v1
+FIGR;Figure Technology Solutions, Inc.;IPO;True;2025-09-11;15,0;NASDAQ Global Select;;25.0;31,11;25,52;2026-12-11;2,1;-18,0;5,5;-28,4;-65,5;True;non;False;False;;Financial Services;Capital Markets;5756,0;787500000.0;ok;
+LYCA;Lycia Therapeutics, Inc.;IPO;False;2026-10-23;1,6;NASDAQ Global Select;;18.0;30,0;41,29;2026-12-11;129,4;37,6;31,3;;-3,9;;non;False;False;;;;;317520000.0;ok;seuil franchi
+IMC;IMC Rare Earths Ltd;IPO;False;2026-07-29;4,4;NYSE MKT;;5.0;5,13;9,52;2026-12-11;90,4;85,6;16,1;46,2;-20,7;True;oui;False;False;;;;;20000000.0;ok;seuil franchi
+BRVE;Braveheart Bio, Inc.;IPO;False;2026-08-06;4,2;NASDAQ Global;;18.0;29,8;28,47;2026-12-11;58,2;-4,5;36,2;5,4;-5,1;True;oui;False;False;;;;;382500000.0;ok;seuil franchi
+WWB;WINDWARD BIO GROUP AG;IPO;False;2026-11-13;0,9;NASDAQ Global;;17.0;28,5;26,64;2026-12-11;56,7;-6,5;;;-16,4;;non;False;False;;;;;174999989.0;ok;seuil franchi
+CTY;CITY THERAPEUTICS, INC.;IPO;False;2026-10-16;1,8;NASDAQ Global;;18.0;22,4;26,18;2026-12-11;45,4;16,9;53,9;;-12,5;;non;False;False;;;;;199999998.0;ok;seuil franchi
+ANT;Anthropic, PBC;IPO;False;2026-11-19;0,7;NASDAQ Global Select;;83.0;97,17;119,53;2026-12-11;44,0;23,0;;;-5,1;;non;False;False;;;;;81340000000.0;ok;seuil franchi
+BSP;Bending Spoons S.p.A.;IPO;False;2026-07-01;5,4;NASDAQ Global Select;;29.0;40,5;40,04;2026-12-11;38,1;-1,1;-1,1;-2,5;-28,2;False;non;False;False;;;;;1681159435.0;ok;seuil franchi
+AMRO;Amaero Inc.;IPO;False;2026-10-15;1,9;NASDAQ Capital;;4.25;4,41;5,82;2026-12-11;36,9;32,0;-4,1;;-13,8;;non;False;False;;;;;20000003.0;ok;seuil franchi
+MSGR;MSG Rangers Corp.;Spin-off;False;2026-10-21;1,7;NYSE;;;219,3;293,71;2026-12-11;33,9;33,9;27,7;;0,0;;non;False;False;;;;;;ok;seuil franchi
+TRXB;TRex Bio, Inc.;IPO;False;2026-10-09;2,1;NASDAQ Global Select;;14.0;14,0;18,2;2026-12-11;30,0;30,0;27,7;;-11,1;;non;False;False;;;;;116666676.0;ok;seuil franchi
+REF;Reformation Inc.;IPO;False;2026-07-30;4,4;NYSE;;15.0;15,08;18,11;2026-12-11;20,8;20,1;-3,3;24,8;-13,7;True;oui;False;False;;;;;210937500.0;ok;seuil franchi
+MBGL;Mobility Global Inc.;Spin-off;False;2026-07-01;5,4;NYSE;S&P Global;;21,19;23,96;2026-12-11;13,1;13,1;20,3;18,3;-4,9;True;oui;False;False;;;;;;ok;seuil franchi
+BBTX;Bambusa Therapeutics, Inc.;IPO;False;2026-10-30;1,4;NASDAQ Global Select;;16.0;14,99;17,71;2026-12-11;10,7;18,1;3,2;;-10,1;;non;False;False;;;;;168888880.0;ok;seuil franchi
+CEPO;Cantor Equity Partners I, Inc.;IPO;False;2025-01-07;23,1;NASDAQ Global;;10.0;10,05;10,86;2026-12-11;8,6;8,1;0,5;1,1;-28,7;True;oui;False;True;;Financial Services;Shell Companies;277,0;200000000.0;ok;avant v1
+IAM;Iambic Therapeutics, Inc.;IPO;False;2026-10-15;1,9;NASDAQ Global Select;;16.0;18,91;17,28;2026-12-11;8,0;-8,6;12,3;;-27,4;;non;False;False;;;;;150000000.0;ok;seuil franchi
+TP;Ticketplus Ltd.;IPO;False;2026-08-07;4,1;NYSE MKT;;8.0;7,0;8,55;2026-12-11;6,9;22,1;7,8;5,2;-16,6;True;oui;False;False;;;;;15000000.0;ok;seuil franchi
+RACD;Research Alliance Corp IV;IPO;False;2026-07-13;5,0;NASDAQ Capital;;10.0;10,34;10,64;2026-12-11;6,4;2,9;2,7;-8,2;-18,2;False;non;False;False;;;;;75000000.0;ok;seuil franchi
+CEPF;Cantor Equity Partners IV, Inc.;IPO;False;2025-08-21;15,7;NASDAQ Global;;10.0;10,12;10,36;2026-12-11;3,6;2,4;0,1;-0,0;-2,4;True;non;False;True;;Financial Services;Shell Companies;592,0;400000000.0;ok;
+RACV;Research Alliance Corp V;IPO;False;2026-12-02;0,3;NASDAQ Capital;;10.0;10,33;10,35;2026-12-10;3,5;0,2;;;-1,3;;non;False;False;;;;;62000000.0;ok;seuil franchi
+NARA;Narragansett Bancorp, Inc.;IPO;False;2026-11-02;1,3;NASDAQ Capital;;10.0;10,8;10,33;2026-12-11;3,3;-4,4;-2,5;;-5,3;;non;False;False;conversion mutualiste;;;;90988000.0;ok;seuil franchi
+DPC;DPC Holdings PLC;IPO;False;2026-06-25;5,6;NYSE;;33.0;46,88;33,79;2026-12-11;2,4;-27,9;6,7;-15,4;-40,6;True;non;False;False;;;;;919333305.0;ok;seuil franchi
+CEPV;Cantor Equity Partners V, Inc.;IPO;False;2025-11-04;13,2;NASDAQ Global;;10.0;10,3;10,24;2026-12-10;2,4;-0,6;0,1;-1,4;-2,0;True;non;False;True;;Financial Services;Shell Companies;326,0;220000000.0;ok;
+APMD;Apnimed, Inc.;IPO;False;2026-07-31;4,4;NASDAQ Global Select;;16.0;25,0;16,35;2026-12-11;2,2;-34,6;-2,6;-36,0;-49,8;False;non;False;False;;;;;192000000.0;ok;seuil franchi
+CEPS;Cantor Equity Partners VI, Inc.;IPO;False;2026-02-05;10,2;NASDAQ Global;;10.0;10,15;10,11;2026-12-10;1,1;-0,4;-0,8;-2,3;-3,2;False;non;False;True;;Financial Services;Shell Companies;148,0;100000000.0;ok;
+VYLR;Vylor Inc.;Spin-off;False;2026-10-01;2,3;NYSE;;;68,26;68,91;2026-12-11;1,0;1,0;-4,4;;-10,4;False;non;False;False;;;;;;ok;seuil franchi
+CAES;Cantor Equity Partners VII, Inc.;IPO;False;2026-06-17;5,8;NASDAQ Global;;10.0;10,11;10,04;2026-12-10;0,4;-0,7;-0,1;-0,3;-0,7;True;non;False;False;;;;;250000000.0;ok;seuil franchi
+FRBT;Forbright, Inc.;IPO;False;2026-06-11;6,0;NASDAQ Global Select;;18.0;18,1;17,97;2026-12-11;-0,2;-0,7;-6,7;-4,9;-11,2;False;non;False;False;;;;;142200000.0;ok;seuil franchi
+FCBM;First Carolina Financial Services, Inc.;IPO;False;2026-06-18;5,8;NYSE;;12.5;12,6;12,41;2026-12-11;-0,7;-1,5;-7,8;-4,0;-8,0;False;non;False;False;;;;;68750000.0;ok;seuil franchi
+LUD;Luda Technology Group Ltd;IPO;False;2025-02-27;21,4;NYSE MKT;;4.0;4,0;3,97;2026-12-11;-0,7;-0,7;2,8;-6,5;-79,8;True;non;False;False;;;;;10000000.0;ok;avant v1
+MMED;MiniMed Group, Inc.;IPO;False;2026-03-06;9,2;NASDAQ Global Select;;20.0;18,49;19,7;2026-12-11;-1,5;6,5;7,9;-10,3;-17,4;True;non;False;False;;;;;560000000.0;ok;
+BGIN;BGIN BLOCKCHAIN Ltd;IPO;False;2025-10-21;13,7;NASDAQ Global;;6.0;4,96;5,89;2026-12-11;-1,8;18,9;218,6;225,7;-3,0;True;oui;False;False;;;;;30000000.0;ok;
+VVVV;vVARDIS Holding AG;IPO;False;2026-11-13;0,9;NYSE;;18.0;16,5;17,66;2026-12-11;-1,9;7,0;;;-3,0;;non;False;False;;;;;175000014.0;ok;seuil franchi
+WHK;WhiteHawk Minerals Corp.;IPO;False;2026-06-09;6,1;NYSE;;26.0;26,0;25,15;2026-12-11;-3,3;-3,3;-1,2;-11,4;-12,2;False;non;False;False;;;;;200200000.0;ok;seuil franchi
+BMHL;Bluemount Holdings Ltd;IPO;False;2025-07-11;17,0;NASDAQ Capital;;4.0;4,0;3,85;2026-12-10;-3,8;-3,8;25,0;-24,8;-37,5;True;non;False;False;;;;;5500000.0;ok;
+NPB;NORTHPOINTE BANCSHARES INC;IPO;False;2025-02-14;21,8;NYSE;;14.5;14,59;13,85;2026-12-11;-4,5;-5,1;-12,2;-18,5;-28,3;False;non;False;False;;;;;151090000.0;ok;avant v1
+ARX;Accelerant Holdings;IPO;False;2025-07-24;16,6;NYSE;;21.0;26,5;20,02;2026-12-11;-4,7;-24,5;0,7;0,9;-33,4;True;oui;False;False;;;;;723684192.0;ok;
+MAIR;Madison Air Solutions Corp;IPO;False;2026-04-16;7,9;NYSE;;27.0;31,75;25,57;2026-12-11;-5,3;-19,5;6,3;8,1;-41,7;True;oui;False;False;;;;;2232692316.0;ok;seuil franchi
+LAWR;Robot Consulting Co., Ltd.;IPO;False;2025-07-17;16,8;NASDAQ Capital;;4.0;3,52;3,75;2026-12-10;-6,2;6,5;0,0;0,0;0,0;False;non;False;False;;;;;15000000.0;ok;
+AAPG;ASCENTAGE PHARMA GROUP INTERNATIONAL;IPO;False;2025-01-24;22,5;NASDAQ Global;;17.25;17,38;16,14;2026-12-11;-6,4;-7,1;7,6;-1,6;-66,3;True;non;False;False;;;;;126356250.0;ok;avant v1
+VSNT;Versant Media Group, Inc.;Spin-off;False;2026-01-05;11,2;Nasdaq;Comcast;;40,57;37,89;2026-12-11;-6,6;-6,6;4,9;0,9;-14,7;True;oui;False;False;;;;;;ok;
+AERO;Grupo Aeromexico, S.A.B. de C.V.;IPO;False;2025-11-06;13,1;NYSE;;19.0;20,35;17,71;2026-12-11;-6,8;-13,0;-0,6;14,4;-22,7;True;oui;False;False;;;;;222819175.0;ok;
+ODTX;Odyssey Therapeutics, Inc.;IPO;False;2026-05-08;7,1;NASDAQ Capital;;18.0;16,42;16,74;2026-12-11;-7,0;1,9;-20,2;-31,0;-41,8;False;non;False;False;;;;;279000000.0;ok;seuil franchi
+ASPE;Aspen Neuroscience, Inc.;IPO;False;2026-10-30;1,4;NASDAQ Global Select;;15.0;14,89;13,91;2026-12-11;-7,2;-6,5;0,7;;-8,1;;non;False;False;;;;;140625000.0;ok;seuil franchi
+SFD;SMITHFIELD FOODS INC;IPO;False;2025-01-28;22,4;NASDAQ Global Select;;20.0;19,75;18,53;2026-12-11;-7,3;-6,2;-3,2;-8,8;-37,4;False;non;False;False;;;;;521739160.0;ok;avant v1
+MRP;Millrose Properties Inc.;Spin-off;False;2025-02-07;22,1;NYSE;Lennar;;26,74;24,5;2026-12-11;-8,4;-8,4;-5,9;-16,8;-31,0;False;non;False;False;;;;;;ok;avant v1
+VIA;Via Transportation, Inc.;IPO;False;2025-09-12;14,9;NYSE;;46.0;49,51;42,04;2026-12-11;-8,6;-15,1;-1,8;57,0;-22,0;True;oui;False;False;;;;;492857110.0;ok;
+SSMR;Sunshine Silver Mining & Refining Co;IPO;False;2026-06-04;6,2;NYSE;;13.5;17,15;12,11;2026-12-11;-10,3;-29,4;-14,2;-27,1;-36,1;False;non;False;False;;;;;270000000.0;ok;seuil franchi
+RACC;Research Alliance Corp III;IPO;False;2026-05-20;6,7;NASDAQ Capital;;10.0;10,3;8,93;2026-12-11;-10,7;-13,3;-12,0;-20,9;-69,5;False;non;False;False;;;;;75000000.0;ok;seuil franchi
+GLIBK;Liberty Capital Corporation;Spin-off;False;2025-07-15;16,9;Nasdaq;Liberty Broadband;;31,0;27,25;2026-12-11;-12,1;-12,1;-4,1;5,5;-31,9;True;oui;False;False;;;;;;ok;
+VOGX;Vogenx, Inc.;IPO;False;2026-08-12;4,0;NASDAQ Capital;;13.0;13,0;11,4;2026-12-11;-12,3;-12,3;-45,1;-64,8;-66,6;False;non;False;False;;;;;81250000.0;ok;seuil franchi
+AKTS;Aktis Oncology, Inc.;IPO;False;2026-01-09;11,0;NASDAQ Global Select;;18.0;22,4;15,6;2026-12-11;-13,3;-30,4;-8,5;-32,7;-51,6;False;non;False;False;;;;;317700000.0;ok;absent v1
+KLRA;Kailera Therapeutics, Inc.;IPO;False;2026-04-17;7,8;NASDAQ Global Select;;16.0;26,0;13,8;2026-12-11;-13,8;-46,9;-4,1;0,3;-46,9;True;oui;False;False;;;;;625000000.0;ok;seuil franchi
+ATTO;Attovia Therapeutics, Inc.;IPO;False;2026-08-05;4,2;NASDAQ Global;;17.0;21,9;14,65;2026-12-11;-13,9;-33,1;-12,5;-40,3;-42,7;False;non;False;False;;;;;289000000.0;ok;seuil franchi
+SKHY;SK hynix Inc.;IPO;False;2026-07-10;5,1;NASDAQ Global Select;;149.0;168,01;127,96;2026-12-11;-14,1;-23,8;-10,0;-27,1;-35,6;False;non;False;False;;;;;26507100000.0;ok;seuil franchi
+AVEX;AEVEX Corp.;IPO;False;2026-04-17;7,8;NYSE;;20.0;26,93;17,18;2026-12-11;-14,1;-36,2;41,6;5,7;-57,6;True;oui;False;False;;;;;320000000.0;ok;seuil franchi
+FLOC;Flowco Holdings Inc.;IPO;False;2025-01-16;22,8;NYSE;;24.0;29,7;20,58;2026-12-11;-14,2;-30,7;-1,5;4,4;-32,0;True;oui;False;False;;;;;427200000.0;ok;avant v1
+JMKE;Jersey Mike's Subs Inc.;IPO;False;2026-07-30;4,4;NYSE;;23.0;21,63;19,66;2026-12-11;-14,5;-9,1;-3,8;-9,7;-19,7;True;non;False;False;;;;;1000000003.0;ok;seuil franchi
+BUDA;BUDA JUICE, INC.;IPO;False;2026-01-08;11,1;NYSE MKT;;7.5;8,11;6,41;2026-12-11;-14,5;-21,0;-11,0;-21,6;-41,0;False;non;False;False;;;;;20000003.0;ok;absent v1
+QNT;Quantinuum Inc.;IPO;False;2026-06-04;6,2;NASDAQ Global;;60.0;60,38;51,06;2026-12-11;-14,9;-15,4;25,9;4,0;-38,6;True;oui;False;False;;;;;1680000000.0;ok;seuil franchi
+RTSN;Retension Pharmaceuticals, Inc.;IPO;False;2026-10-09;2,1;NASDAQ Capital;;12.0;10,53;10,2;2026-12-11;-15,0;-3,1;-16,0;;-37,5;;non;False;False;;;;;45000000.0;ok;seuil franchi
+BUUU;BUUU Group Ltd;IPO;False;2025-08-14;15,9;NASDAQ Capital;;4.0;0,4;3,4;2026-12-11;-15,0;750,0;-22,6;-13,9;-53,9;False;non;False;False;;;;;6000000.0;ok;
+SHAZ;SharonAI Holdings Inc.;IPO;False;2026-02-18;9,7;NASDAQ Capital;;30.0;31,7;25,41;2026-12-11;-15,3;-19,8;-3,8;-51,0;-72,6;False;non;False;False;;;;;124999980.0;ok;absent v1
+APC;ARKO Petroleum Corp.;IPO;False;2026-02-12;9,9;NASDAQ Capital;;18.0;17,55;15,23;2026-12-11;-15,4;-13,2;-1,1;-18,4;-29,3;True;non;False;False;;;;;199999998.0;ok;
+APUS;Apimeds Pharmaceuticals US, Inc.;IPO;False;2025-05-09;19,1;NYSE MKT;;4.0;22,0;3,36;2026-12-11;-16,0;-84,7;42,3;60,7;-91,4;True;oui;False;False;;;;;13500000.0;ok;avant v1
+AMRZ;Amrize Ltd;Spin-off;False;2025-06-23;17,6;NYSE;Holcim;;51,99;43,51;2026-12-11;-16,3;-16,3;4,5;10,3;-33,9;True;oui;False;False;;;;;;ok;avant v1
+ADRX;ADARx Pharmaceuticals, Inc.;IPO;False;2026-09-25;2,5;NASDAQ Global Select;;17.0;19,35;13,91;2026-12-11;-18,2;-28,1;4,6;;-32,6;False;non;False;False;;;;;446250000.0;ok;seuil franchi
+PAYP;PayPay Corp;IPO;False;2026-03-12;9,0;NASDAQ Global Select;;16.0;18,16;13,07;2026-12-11;-18,3;-28,0;-12,4;-30,0;-46,8;False;non;False;False;;;;;879795424.0;ok;
+OIG;Orion180 Insurance Group Inc.;IPO;False;2026-09-18;2,8;NASDAQ Global Select;;12.0;11,66;9,78;2026-12-11;-18,5;-16,1;-6,0;;-16,1;True;non;False;False;;;;;240000000.0;ok;seuil franchi
+YB;Yuanbao Inc.;IPO;False;2025-04-30;19,4;NASDAQ Global;;15.0;15,96;12,18;2026-12-11;-18,8;-23,7;12,5;-6,9;-60,5;True;non;False;False;;;;;30000000.0;ok;avant v1
+NIQ;NIQ Global Intelligence plc;IPO;False;2025-07-23;16,6;NYSE;;21.0;19,01;16,92;2026-12-11;-19,4;-11,0;-19,7;-9,2;-21,0;False;non;False;False;;;;;1050000000.0;ok;
+NNNN;Anbio Biotechnology;IPO;False;2025-02-19;21,7;NASDAQ Global;;5.0;5,77;4,03;2026-12-11;-19,4;-30,2;-0,5;-34,0;-92,3;True;non;False;False;;;;;8000000.0;ok;avant v1
+LMRI;Lumexa Imaging Holdings, Inc.;IPO;False;2025-12-11;12,0;NASDAQ Global Select;;18.5;18,52;14,81;2026-12-11;-19,9;-20,0;-7,1;30,1;-20,0;True;oui;False;False;;;;;462500000.0;ok;
+FPS;Forgent Power Solutions, Inc.;IPO;False;2026-02-05;10,2;NYSE;;27.0;29,0;21,47;2026-12-11;-20,5;-26,0;-12,6;-25,0;-66,8;False;non;False;False;;;;;1512000000.0;ok;
+HCHL;Happy City Holdings Ltd;IPO;False;2025-06-24;17,6;NASDAQ Capital;;5.0;5,0;3,96;2026-12-10;-20,8;-20,8;0,0;0,0;-29,3;False;non;False;False;;;;;5500000.0;ok;avant v1
+CAI;Caris Life Sciences, Inc.;IPO;False;2025-06-18;17,8;NASDAQ Global Select;;21.0;28,0;16,64;2026-12-11;-20,8;-40,6;-32,1;-36,1;-57,7;False;non;False;False;;;;;494117652.0;ok;avant v1
+FDXF;FedEx Freight Holding Company, Inc.;Spin-off;False;2026-06-01;6,3;NYSE;FedEx;;149,53;117,9;2026-12-11;-21,2;-21,2;-11,1;-8,9;-37,4;False;non;False;False;;;;;;ok;seuil franchi
+KARD;Kardigan, Inc.;IPO;False;2026-06-18;5,8;NASDAQ Global;;16.0;22,0;12,5;2026-12-11;-21,9;-43,2;-20,3;-34,4;-51,7;False;non;False;False;;;;;400000000.0;ok;seuil franchi
+MB;MASTERBEEF GROUP;IPO;False;2025-04-10;20,0;NASDAQ Capital;;4.0;4,1;3,1;2026-12-11;-22,5;-24,4;-14,4;-27,7;-79,7;False;non;False;False;;;;;8000000.0;ok;avant v1
+BLIV;BeLive Holdings;IPO;False;2025-04-04;20,2;NASDAQ Capital;;4.0;3,54;3,1;2026-12-11;-22,5;-12,4;36,7;40,3;-51,6;True;oui;False;False;;;;;9800000.0;ok;avant v1
+SCTX;Scribe Therapeutics, Inc.;IPO;False;2026-07-24;4,6;NASDAQ Global;;15.0;18,97;11,61;2026-12-11;-22,6;-38,8;-31,1;-60,5;-68,8;False;non;False;False;;;;;128700000.0;ok;seuil franchi
+FOIL;Londian Wason New Energy Tech Inc.;IPO;False;2026-08-12;4,0;NYSE;;22.0;24,5;17,0;2026-12-11;-22,7;-30,6;16,8;-17,4;-30,6;True;non;False;False;;;;;94285708.0;ok;seuil franchi
+LYNX;Lyntris Inc.;IPO;False;2026-08-19;3,7;NYSE;;17.5;15,01;13,47;2026-12-11;-23,0;-10,3;-9,9;0,1;-14,3;True;oui;False;False;;;;;297500000.0;ok;seuil franchi
+MH;McGraw Hill, Inc.;IPO;False;2025-07-24;16,6;NYSE;;17.0;17,0;12,93;2026-12-11;-23,9;-23,9;18,1;-2,3;-28,1;True;non;False;False;;;;;414630000.0;ok;
+PPHC;Public Policy Holding Company, Inc.;IPO;False;2026-01-28;10,4;NASDAQ Global;;12.25;11,28;9,3;2026-12-11;-24,1;-17,6;-16,3;-21,8;-36,4;False;non;False;False;;;;;50837500.0;ok;absent v1
+BXDC;Blackstone Digital Infrastructure Trust Inc.;IPO;False;2026-05-14;6,9;NYSE;;20.0;19,81;15,12;2026-12-11;-24,4;-23,7;-10,1;-22,5;-32,3;False;non;False;False;;;;;1750000000.0;ok;seuil franchi
+HONA;Honeywell Aerospace Inc.;Spin-off;False;2026-06-29;5,4;Nasdaq;Honeywell;;220,19;165,05;2026-12-11;-25,0;-25,0;-2,6;0,6;-33,2;True;oui;False;False;;;;;;ok;seuil franchi
+GMRS;GMR Solutions Inc.;IPO;False;2026-05-13;7,0;NYSE;;15.0;13,98;11,22;2026-12-11;-25,2;-19,7;-4,6;-15,4;-28,7;True;non;False;False;;;;;478723395.0;ok;seuil franchi
+PFAI;Pinnacle Food Group Ltd;IPO;False;2025-04-22;19,6;NASDAQ Capital;;4.0;3,35;2,93;2026-12-11;-26,7;-12,5;10,2;-2,5;-42,5;False;non;False;False;;;;;7200000.0;ok;avant v1
+HAWK;HawkEye 360, Inc.;IPO;False;2026-05-07;7,2;NYSE;;26.0;34,0;18,92;2026-12-11;-27,2;-44,4;24,0;15,5;-45,4;True;oui;False;False;;;;;416000000.0;ok;seuil franchi
+FATN;Fatpipe Inc/UT;IPO;False;2025-04-08;20,1;NASDAQ Capital;;5.75;13,0;4,18;2026-12-11;-27,2;-67,8;-13,9;-25,9;-67,8;False;non;False;False;;;;;4000022.0;ok;avant v1
+CSQR;Csquare, Inc.;IPO;False;2026-07-16;4,9;NYSE;;21.0;20,67;15,27;2026-12-11;-27,3;-26,1;-10,4;-11,8;-33,6;False;non;False;False;;;;;1050000000.0;ok;seuil franchi
+SIND;Sinda Ltd.;IPO;False;2026-06-26;5,5;NYSE;;12.0;12,0;8,69;2026-12-11;-27,5;-27,5;-27,7;-43,4;-51,5;False;non;False;False;;;;;213000000.0;ok;seuil franchi
+REED;REED'S, INC.;IPO;False;2025-12-05;12,2;NYSE MKT;;4.0;3,07;2,87;2026-12-11;-28,3;-6,5;61,2;287,8;-42,1;True;oui;False;False;;;;;10000000.0;ok;absent v1
+WLTH;WEALTHFRONT CORP;IPO;False;2025-12-12;12,0;NASDAQ Global Select;;14.0;13,95;9,98;2026-12-11;-28,7;-28,5;-8,4;-6,3;-28,5;False;non;False;False;;;;;484615376.0;ok;
+VOYG;Voyager Technologies, Inc./TX;IPO;False;2025-06-11;18,0;NYSE;;31.0;56,48;21,32;2026-12-11;-31,2;-62,3;-27,9;-35,6;-62,3;False;non;False;False;;;;;382799997.0;ok;avant v1
+GENB;Generate Biomedicines, Inc.;IPO;False;2026-02-27;9,4;NASDAQ Global Select;;16.0;12,65;10,86;2026-12-11;-32,1;-14,2;-19,5;-32,1;-46,7;False;non;False;False;;;;;400000000.0;ok;
+XZO;Exzeo Group, Inc.;IPO;False;2025-11-05;13,2;NYSE;;21.0;21,01;14,12;2026-12-11;-32,7;-32,8;-12,4;-13,6;-41,8;False;non;False;False;;;;;168000000.0;ok;
+EQPT;EquipmentShare.com Inc;IPO;False;2026-01-23;10,6;NASDAQ Global Select;;24.5;32,56;16,33;2026-12-11;-33,4;-49,9;2,1;-8,8;-52,9;True;non;False;False;;;;;747250000.0;ok;absent v1
+ELOG;Eastern International Ltd.;IPO;False;2025-08-28;15,4;NASDAQ Capital;;4.0;2,96;2,59;2026-12-11;-35,3;-12,5;192,0;350,4;-12,8;True;oui;False;False;;;;;6400000.0;ok;
+TTAM;Titan America SA;IPO;False;2025-02-07;22,1;NYSE;;16.0;16,7;10,24;2026-12-11;-36,0;-38,7;-10,4;-28,0;-47,0;False;non;False;False;;;;;384000000.0;ok;avant v1
+BLSM;BlossomHill Therapeutics, Inc.;IPO;False;2026-08-07;4,1;NASDAQ Global Select;;16.0;16,0;10,22;2026-12-11;-36,1;-36,1;-36,6;-53,0;-61,9;False;non;False;False;;;;;150000000.0;ok;seuil franchi
+PS;PERSHING SQUARE INC.;IPO;False;2026-04-29;7,4;NYSE;;50.0;24,2;31,78;2026-12-11;-36,4;31,3;-28,6;-20,5;-46,8;False;non;False;False;;;;;2025848000.0;ok;seuil franchi
+OFRM;Once Upon a Farm, PBC;IPO;False;2026-02-06;10,1;NYSE;;18.0;21,05;11,41;2026-12-11;-36,6;-45,8;13,2;-32,8;-56,0;False;non;False;False;;;;;197949762.0;ok;
+PXED;Phoenix Education Partners, Inc.;IPO;False;2025-10-09;14,1;NYSE;;32.0;38,15;20,18;2026-12-11;-36,9;-47,1;5,5;-25,5;-47,1;False;non;False;False;;;;;136000000.0;ok;
+OMDA;Omada Health, Inc.;IPO;False;2025-06-06;18,2;NASDAQ Global Select;;19.0;23,0;11,78;2026-12-11;-38,0;-48,8;-22,7;-42,5;-56,0;False;non;False;False;;;;;150100000.0;ok;avant v1
+LIME;Neutron Holdings, Inc.;IPO;False;2026-07-01;5,4;NASDAQ Global Select;;25.0;26,0;15,4;2026-12-11;-38,4;-40,8;-18,1;-49,9;-64,4;False;non;False;False;;;;;173913050.0;ok;seuil franchi
+LTGO;Latigo Biotherapeutics, Inc.;IPO;False;2026-08-07;4,1;NASDAQ Global Select;;18.0;18,25;10,57;2026-12-11;-41,3;-42,1;-21,8;-53,3;-57,7;False;non;False;False;;;;;345600000.0;ok;seuil franchi
+HMH;HMH Holding Inc;IPO;False;2026-04-01;8,3;NASDAQ Global Select;;20.0;19,28;11,73;2026-12-11;-41,4;-39,2;0,0;-39,4;-51,7;False;non;False;False;;;;;210400000.0;ok;seuil franchi
+ACCV;Accelevation Holdings Corp.;IPO;False;2026-09-30;2,4;NASDAQ Global Select;;18.0;16,4;10,44;2026-12-11;-42,0;-36,3;-12,3;;-37,5;;non;False;False;;;;;540000000.0;ok;seuil franchi
+CBRS;Cerebras Systems Inc.;IPO;False;2026-05-14;6,9;NASDAQ Global Select;;185.0;311,07;105,24;2026-12-11;-43,1;-66,2;4,1;-41,9;-66,2;False;non;False;False;;;;;5550000000.0;ok;seuil franchi
+ETRA;Electra Therapeutics, Inc.;IPO;False;2026-09-18;2,8;NASDAQ Global Select;;15.0;13,25;8,47;2026-12-11;-43,5;-36,1;-10,4;;-39,2;False;non;False;False;;;;;350000010.0;ok;seuil franchi
+BLSH;Bullish;IPO;False;2025-08-13;15,9;NYSE;;37.0;68,0;20,85;2026-12-11;-43,6;-69,3;-11,4;-44,6;-72,1;False;non;False;False;;;;;1110000000.0;ok;
+ACCL;Acco Group Holdings Ltd;IPO;False;2025-10-17;13,8;NASDAQ Capital;;4.0;4,05;2,25;2026-12-11;-43,8;-44,4;-5,5;-20,5;-50,1;False;non;False;False;;;;;5600000.0;ok;
+MDRN;Modern Mining Technology Corp.;IPO;False;2026-11-13;0,9;NYSE MKT;;4.25;4,1;2,37;2026-12-11;-44,3;-42,3;;;-42,3;;non;False;False;;;;;39999997.0;ok;seuil franchi
+OPTH;Optimi Health Corp.;IPO;False;2026-05-20;6,7;NASDAQ Capital;;6.25;6,08;3,48;2026-12-11;-44,4;-42,8;44,9;-26,9;-42,8;True;non;False;False;;;;;15000000.0;ok;seuil franchi
+INR;INFINITY NATURAL RESOURCES, INC.;IPO;False;2025-01-31;22,3;NYSE;;20.0;21,07;11,06;2026-12-11;-44,7;-47,5;-17,7;-23,7;-49,5;False;non;False;False;;;;;265000000.0;ok;avant v1
+BRCB;Black Rock Coffee Bar, Inc.;IPO;False;2025-09-12;14,9;NASDAQ Global;;20.0;27,53;10,98;2026-12-11;-45,1;-60,1;25,4;34,6;-60,5;True;oui;False;False;;;;;294117640.0;ok;
+ROC;Rank One Computing Corp;IPO;False;2026-02-20;9,7;NASDAQ Capital;;6.0;5,3;3,29;2026-12-11;-45,2;-37,9;-7,3;-24,5;-55,0;False;non;False;False;;;;;24000000.0;ok;
+FOFO;Hang Feng Technology Innovation Co., Ltd.;IPO;False;2025-09-12;14,9;NASDAQ Capital;;4.0;12,35;2,16;2026-12-11;-46,0;-82,5;21,3;13,7;-95,2;True;oui;False;False;;;;;5500000.0;ok;
+TOPW;AsiaStrategy;IPO;False;2025-04-02;20,3;NASDAQ Capital;;4.0;51,29;27,09;2026-12-11;-47,2;-47,2;-13,5;-19,1;-51,6;False;non;True;False;;;;;10656000.0;ok;avant v1
+OMSE;OMS Energy Technologies Inc.;IPO;False;2025-05-13;19,0;NASDAQ Capital;;9.0;7,51;4,61;2026-12-11;-48,8;-38,7;17,5;3,7;-49,8;True;oui;False;False;;;;;33333336.0;ok;avant v1
+EVMN;Evommune, Inc.;IPO;False;2025-11-06;13,1;NYSE;;16.0;20,23;8,04;2026-12-11;-49,8;-60,3;-6,7;-22,9;-74,5;True;non;False;False;;;;;150000000.0;ok;
+ETS;Elite Express Holding Inc.;IPO;False;2025-08-21;15,7;NASDAQ Capital;;4.0;3,5;2,0;2026-12-11;-49,9;-42,7;39,2;26,8;-42,7;True;oui;False;False;;;;;15200000.0;ok;
+BETA;BETA Technologies, Inc.;IPO;False;2025-11-04;13,2;NYSE;;34.0;36,0;16,79;2026-12-11;-50,6;-53,4;-39,4;-18,8;-54,4;False;non;False;False;;;;;1014999994.0;ok;
+RYOJ;rYojbaba Co., Ltd.;IPO;False;2025-08-14;15,9;NASDAQ Capital;;4.0;2,9;1,95;2026-12-11;-51,3;-32,8;-24,2;-55,4;-78,6;False;non;False;False;;;;;5000000.0;ok;
+FIG;Figma, Inc.;IPO;False;2025-07-31;16,4;NYSE;;33.0;115,5;15,99;2026-12-11;-51,5;-86,2;-15,7;-33,1;-86,9;False;non;False;False;;;;;1218923640.0;ok;
+INIO;INNIO N.V.;IPO;False;2026-06-04;6,2;NASDAQ Global Select;;27.0;33,72;12,93;2026-12-11;-52,1;-61,7;-14,4;-25,9;-68,6;False;non;False;False;;;;;2430000000.0;ok;seuil franchi
+WYFI;WhiteFiber, Inc.;IPO;False;2025-08-07;16,1;NASDAQ Capital;;17.0;16,22;8,03;2026-12-11;-52,8;-50,5;-23,0;-54,3;-82,1;False;non;False;False;;;;;159375000.0;ok;
+CHWM;Chilwa Minerals Ltd;IPO;False;2026-10-01;2,3;NASDAQ Capital;;5.6;6,6;2,62;2026-12-10;-53,2;-60,3;-31,4;;-60,3;False;non;False;False;;;;;3500000.0;ok;seuil franchi
+CHA;Chagee Holdings Ltd.;IPO;False;2025-04-17;19,8;NASDAQ Global Select;;28.0;32,44;13,02;2026-12-11;-53,5;-59,9;5,6;4,1;-63,5;True;oui;False;False;;;;;411151748.0;ok;avant v1
+RNA;Atrium Therapeutics, Inc.;Spin-off;False;2026-02-26;9,5;Nasdaq;Avidity Biosciences;;14,75;6,82;2026-12-11;-53,8;-53,8;-14,3;-33,2;-58,8;False;non;False;False;;;;;;ok;
+STDN;Standard Nuclear, Inc.;IPO;False;2026-07-16;4,9;NYSE;;15.0;12,3;6,8;2026-12-11;-54,6;-44,7;-45,5;-44,6;-58,9;False;non;False;False;;;;;150000000.0;ok;seuil franchi
+SBMT;SILVER BOW MINING CORP.;IPO;False;2026-04-30;7,4;NYSE MKT;;11.5;10,75;5,17;2026-12-11;-55,0;-51,9;-15,5;-31,7;-51,9;False;non;False;False;;;;;59800000.0;ok;seuil franchi
+FLY;Firefly Aerospace Inc.;IPO;False;2025-08-07;16,1;NASDAQ Global;;45.0;60,35;19,9;2026-12-11;-55,8;-67,0;-25,2;-6,8;-67,0;False;non;False;False;;;;;868320000.0;ok;
+FRVO;Fervo Energy Co;IPO;False;2026-05-13;7,0;NASDAQ Global Select;;27.0;36,54;11,72;2026-12-11;-56,6;-67,9;-9,4;-21,7;-72,4;True;non;False;False;;;;;1890000000.0;ok;seuil franchi
+AADX;Applied Aerospace & Defense, Inc.;IPO;False;2026-06-03;6,3;NYSE;;20.0;19,01;8,52;2026-12-11;-57,4;-55,2;-8,4;-26,9;-64,3;False;non;False;False;;;;;650000000.0;ok;seuil franchi
+VG;Venture Global, Inc.;IPO;False;2025-01-24;22,5;NYSE;;25.0;24,0;10,6;2026-12-11;-57,6;-55,8;-16,2;-30,6;-55,8;False;non;False;False;;;;;1750000000.0;ok;avant v1
+AGBK;AGI Inc;IPO;False;2026-02-11;10,0;NYSE;;12.0;10,75;5,07;2026-12-11;-57,8;-52,9;-6,0;-21,4;-57,8;False;non;False;False;;;;;240000000.0;ok;
 ZGM;Zenta Group Co Ltd;IPO;False;2025-09-09;15,0;NASDAQ Capital;;4.0;1,65;1,65;2026-11-20;-58,8;0,0;;;0,0;;non;False;False;;;;;6000000.0;ok;absent v1
-ZYBT;Zhengye Biotechnology Holding Ltd;IPO;False;2025-01-07;23,1;NASDAQ Capital;;4.0;4,86;1,62;2026-12-10;-59,4;-66,6;5,5;4,8;-88,5;True;oui;False;False;;;;;6000000.0;ok;avant v1
-MPLT;MapLight Therapeutics, Inc.;IPO;False;2025-10-27;13,4;NASDAQ Global Select;;17.0;18,34;6,85;2026-12-10;-59,7;-62,6;-7,9;-47,3;-82,8;False;non;False;False;;;;;250750000.0;ok;
-MFP;Midera Food Processing, Inc.;Spin-off;False;2026-06-26;5,5;Nasdaq;Middleby;;110,5;44,33;2026-12-10;-59,9;-59,9;-1,7;6,5;-59,9;True;oui;False;False;;;;;;ok;seuil franchi
-LFS;LEIFRAS Co., Ltd.;IPO;False;2025-10-09;14,0;NASDAQ Capital;;4.0;3,11;1,6;2026-12-10;-60,0;-48,6;-13,5;-26,9;-85,9;False;non;False;False;;;;;5000000.0;ok;
-MWYN;Marwynn Holdings, Inc.;IPO;False;2025-03-13;20,9;NASDAQ Capital;;4.0;4,3;1,5;2026-12-10;-62,5;-65,1;11,9;61,1;-85,3;False;non;False;False;;;;;8000000.0;ok;avant v1
-NPT;Texxon Holding Ltd;IPO;False;2025-10-22;13,6;NASDAQ Capital;;5.0;4,91;1,87;2026-12-09;-62,6;-61,9;16,1;-35,5;-90,9;False;non;False;False;;;;;9500000.0;ok;
-KLAR;Klarna Group plc;IPO;False;2025-09-10;15,0;NYSE;;40.0;42,74;14,82;2026-12-10;-63,0;-65,3;12,8;7,2;-67,4;True;oui;False;False;;;;;1372450960.0;ok;
-MNTN;MNTN, Inc.;IPO;False;2025-05-22;18,6;NYSE;;16.0;26,36;5,65;2026-12-10;-64,7;-78,6;15,3;-52,2;-82,0;False;non;False;False;;;;;187200000.0;ok;avant v1
-ETOR;eToro Group Ltd.;IPO;False;2025-05-14;18,9;NASDAQ Global Select;;52.0;67,0;18,18;2026-12-10;-65,0;-72,9;-15,7;-40,1;-76,1;False;non;False;False;;;;;619996936.0;ok;avant v1
-ANGI;Angi Inc.;Spin-off;False;2025-04-01;20,3;Nasdaq;People Inc;;14,7;5,09;2026-12-10;-65,3;-65,3;-22,8;7,9;-73,0;False;non;False;False;;;;;;ok;avant v1
-AGMB;Agomab Therapeutics NV;IPO;False;2026-02-06;10,1;NASDAQ Global Select;;16.0;14,65;5,41;2026-12-10;-66,2;-63,1;-22,6;-58,6;-69,6;False;non;False;False;;;;;200000000.0;ok;
-AIRO;AIRO Group Holdings, Inc.;IPO;False;2025-06-13;17,9;NASDAQ Global;;10.0;24,0;3,37;2026-12-10;-66,3;-86,0;-39,8;-53,5;-89,1;False;non;False;False;;;;;60000000.0;ok;avant v1
-KMRK;K-TECH SOLUTIONS CO LTD;IPO;False;2025-07-16;16,8;NASDAQ Capital;;4.0;4,95;1,33;2026-12-10;-66,7;-73,1;-8,9;46,5;-73,1;True;oui;False;False;;;;;6400000.0;ok;
-ELWT;Elauwit Connection, Inc.;IPO;False;2025-11-05;13,1;NASDAQ Capital;;9.0;7,2;2,97;2026-12-10;-67,0;-58,7;-13,7;-58,5;-66,4;False;non;False;False;;;;;15003000.0;ok;
-EROC;ERock, Inc.;IPO;False;2026-06-10;6,0;NYSE;;21.5;18,75;6,99;2026-12-10;-67,5;-62,7;-11,2;-45,0;-62,7;False;non;False;False;;;;;600000006.0;ok;seuil franchi
-XE;X-Energy, Inc.;IPO;False;2026-04-24;7,6;NASDAQ Global Select;;23.0;29,2;7,46;2026-12-10;-67,6;-74,5;-32,0;-50,0;-79,3;False;non;False;False;;;;;1017857157.0;ok;seuil franchi
-DLXY;Delixy Holdings Ltd;IPO;False;2025-07-09;17,0;NASDAQ Capital;;4.0;4,95;1,29;2026-12-10;-67,8;-73,9;-16,8;-37,4;-88,7;False;non;False;False;;;;;8000000.0;ok;
-FBGL;FBS Global Ltd;IPO;False;2025-02-06;22,1;NASDAQ Capital;;4.5;34,5;1,44;2026-12-10;-67,9;-95,8;-34,9;-61,5;-95,8;False;non;False;False;;;;;10125000.0;ok;avant v1
-GRAN;Grande Group Ltd/HK;IPO;False;2025-07-01;17,3;NASDAQ Capital;;5.0;4,6;1,55;2026-12-10;-69,0;-66,3;38,4;49,0;-74,5;True;oui;False;False;;;;;9375000.0;ok;
-GMTL;Guardian Metal Resources PLC;IPO;False;2026-03-20;8,7;NYSE MKT;;13.5;13,5;4,07;2026-12-10;-69,8;-69,8;-9,6;-61,3;-80,3;False;non;False;False;;;;;59999400.0;ok;
-STAK;STAK Inc.;IPO;False;2025-02-26;21,4;NASDAQ Capital;;4.0;3,73;1,16;2026-12-10;-71,1;-69,0;-76,4;-1,9;-87,5;False;non;False;False;;;;;5000000.0;ok;avant v1
-ANPA;Rich Sparkle Holdings Ltd;IPO;False;2025-07-08;17,1;NASDAQ Capital;;4.0;3,52;1,14;2026-12-10;-71,4;-67,5;-4,7;-56,4;-99,3;False;non;False;False;;;;;5000000.0;ok;
-DUKR;DUKE Robotics Corp.;IPO;False;2026-05-15;6,9;NASDAQ Capital;;8.2;7,46;2,34;2026-12-10;-71,5;-68,6;-19,3;-56,6;-68,8;False;non;False;False;;;;;9225000.0;ok;seuil franchi
-SUJA;SUJA LIFE, INC.;IPO;False;2026-05-07;7,1;NASDAQ Global Select;;21.0;17,85;5,84;2026-12-10;-72,2;-67,3;-41,4;-34,0;-67,3;False;non;False;False;;;;;186666669.0;ok;seuil franchi
-ATHR;Aether Holdings, Inc.;IPO;False;2025-04-10;20,0;NASDAQ Capital;;4.3;5,75;1,18;2026-12-10;-72,6;-79,5;-53,5;-66,0;-93,2;False;non;False;False;;;;;7740000.0;ok;avant v1
-MENS;Jyong Biotech Ltd.;IPO;False;2025-06-17;17,8;NASDAQ Global;;7.5;10,11;2,04;2026-12-10;-72,8;-79,8;14,0;2,5;-96,9;True;oui;False;False;;;;;20000003.0;ok;avant v1
-EIKN;Eikon Therapeutics, Inc.;IPO;False;2026-02-05;10,1;NASDAQ Global Select;;18.0;15,0;4,87;2026-12-10;-72,9;-67,5;-20,6;-45,5;-70,0;False;non;False;False;;;;;381196800.0;ok;
-DKI;DarkIris Inc.;IPO;False;2025-08-08;16,1;NASDAQ Capital;;4.0;5,48;1,08;2026-12-10;-73,1;-80,3;-24,7;-99,2;-99,7;False;non;False;False;;;;;6000000.0;ok;
-ODYS;Odysight.ai Inc.;IPO;False;2025-02-11;21,9;NASDAQ Capital;;6.5;6,5;1,74;2026-12-10;-73,2;-73,2;2,4;-49,6;-76,2;False;non;False;False;;;;;21499998.0;ok;avant v1
-NSRX;Nasus Pharma Ltd;IPO;False;2025-08-13;15,9;NYSE MKT;;8.0;8,25;2,13;2026-12-10;-73,4;-74,2;-28,6;-37,4;-76,7;False;non;False;False;;;;;10000000.0;ok;
-CDNL;Cardinal Infrastructure Group Inc.;IPO;False;2025-12-10;12,0;NASDAQ Global Select;;21.0;23,5;5,46;2026-12-10;-74,0;-76,8;-62,6;-84,7;-94,2;False;non;False;False;;;;;241500000.0;ok;
-PICS;PicS N.V.;IPO;False;2026-01-29;10,3;NASDAQ Global Select;;19.0;19,0;4,86;2026-12-10;-74,4;-74,4;-30,2;-52,4;-74,4;False;non;False;False;;;;;434285717.0;ok;absent v1
-DGNX;Diginex Ltd;IPO;False;2025-01-22;22,6;NASDAQ Capital;;4.1;5,69;1,05;2026-12-10;-74,4;-81,5;-10,3;-23,4;-99,6;False;non;False;False;;;;;9225000.0;ok;avant v1
-GLOO;Gloo Holdings, Inc.;IPO;False;2025-11-19;12,7;NASDAQ Global Select;;8.0;8,1;2,04;2026-12-10;-74,5;-74,8;-32,5;-38,7;-78,5;False;non;False;False;;;;;72800000.0;ok;
-WTF;Waton Financial Ltd;IPO;False;2025-04-01;20,3;NASDAQ Capital;;4.0;19,85;1,02;2026-12-10;-74,5;-94,9;-49,0;-60,8;-94,9;False;non;False;False;;;;;17500000.0;ok;avant v1
-SAGT;SAGTEC GLOBAL Ltd;IPO;False;2025-03-07;21,1;NASDAQ Capital;;4.0;3,6;1,0;2026-12-10;-75,0;-72,2;-2,3;81,7;-82,7;True;oui;False;False;;;;;7000000.0;ok;avant v1
-CAPS;Capstone Holding Corp.;IPO;False;2025-03-06;21,2;NASDAQ Capital;;4.0;3,9;0,96;2026-12-10;-75,9;-75,3;-53,8;-82,1;-95,9;False;non;False;False;;;;;5000000.0;ok;avant v1
+MFP;Midera Food Processing, Inc.;Spin-off;False;2026-06-26;5,5;Nasdaq;Middleby;;110,5;45,08;2026-12-11;-59,2;-59,2;-1,2;8,6;-59,2;True;oui;False;False;;;;;;ok;seuil franchi
+ZYBT;Zhengye Biotechnology Holding Ltd;IPO;False;2025-01-07;23,1;NASDAQ Capital;;4.0;4,86;1,63;2026-12-11;-59,3;-66,5;7,2;14,8;-88,5;True;oui;False;False;;;;;6000000.0;ok;avant v1
+ADIG;ADI GLOBAL DISTRIBUTION INC.;Spin-off;False;2026-08-04;4,2;NYSE;Resideo;;22,0;8,84;2026-12-11;-59,8;-59,8;-54,9;-56,6;-68,7;False;non;False;False;;;;;;ok;seuil franchi
+MPLT;MapLight Therapeutics, Inc.;IPO;False;2025-10-27;13,5;NASDAQ Global Select;;17.0;18,34;6,67;2026-12-11;-60,8;-63,6;-10,8;-49,3;-83,2;False;non;False;False;;;;;250750000.0;ok;
+KLAR;Klarna Group plc;IPO;False;2025-09-10;15,0;NYSE;;40.0;42,74;14,99;2026-12-11;-62,5;-64,9;11,3;5,2;-67,0;True;oui;False;False;;;;;1372450960.0;ok;
+NPT;Texxon Holding Ltd;IPO;False;2025-10-22;13,6;NASDAQ Capital;;5.0;4,91;1,87;2026-12-10;-62,6;-61,9;16,9;-36,2;-90,9;False;non;False;False;;;;;9500000.0;ok;
+MWYN;Marwynn Holdings, Inc.;IPO;False;2025-03-13;21,0;NASDAQ Capital;;4.0;4,3;1,49;2026-12-11;-62,7;-65,3;2,1;49,0;-85,4;False;non;False;False;;;;;8000000.0;ok;avant v1
+ITG;ITG, Inc./DE/;IPO;False;2026-07-01;5,4;NASDAQ Global Select;;16.0;17,71;5,93;2026-12-11;-62,9;-66,5;15,6;-53,7;-66,5;False;non;False;False;;;;;312195136.0;ok;seuil franchi
+MNTN;MNTN, Inc.;IPO;False;2025-05-22;18,7;NYSE;;16.0;26,36;5,81;2026-12-11;-63,7;-78,0;16,7;-51,4;-81,5;False;non;False;False;;;;;187200000.0;ok;avant v1
+LFS;LEIFRAS Co., Ltd.;IPO;False;2025-10-09;14,1;NASDAQ Capital;;4.0;3,11;1,44;2026-12-11;-64,0;-53,7;-22,2;-32,7;-87,3;False;non;False;False;;;;;5000000.0;ok;
+ANGI;Angi Inc.;Spin-off;False;2025-04-01;20,3;Nasdaq;People Inc;;14,7;5,14;2026-12-11;-65,0;-65,0;-23,1;3,7;-72,8;False;non;False;False;;;;;;ok;avant v1
+KMRK;K-TECH SOLUTIONS CO LTD;IPO;False;2025-07-16;16,9;NASDAQ Capital;;4.0;4,95;1,38;2026-12-11;-65,5;-72,1;-2,1;42,9;-72,1;True;oui;False;False;;;;;6400000.0;ok;
+ETOR;eToro Group Ltd.;IPO;False;2025-05-14;18,9;NASDAQ Global Select;;52.0;67,0;17,9;2026-12-11;-65,6;-73,3;-22,2;-40,2;-76,4;False;non;False;False;;;;;619996936.0;ok;avant v1
+XE;X-Energy, Inc.;IPO;False;2026-04-24;7,6;NASDAQ Global Select;;23.0;29,2;7,77;2026-12-11;-66,2;-73,4;-29,0;-50,3;-78,4;False;non;False;False;;;;;1017857157.0;ok;seuil franchi
+AGMB;Agomab Therapeutics NV;IPO;False;2026-02-06;10,1;NASDAQ Global Select;;16.0;14,65;5,21;2026-12-11;-67,4;-64,4;-25,5;-57,6;-70,8;False;non;False;False;;;;;200000000.0;ok;
+GRAN;Grande Group Ltd/HK;IPO;False;2025-07-01;17,3;NASDAQ Capital;;5.0;4,6;1,62;2026-12-10;-67,6;-64,8;44,6;55,8;-73,4;True;oui;False;False;;;;;9375000.0;ok;
+AIRO;AIRO Group Holdings, Inc.;IPO;False;2025-06-13;17,9;NASDAQ Global;;10.0;24,0;3,16;2026-12-11;-68,4;-86,8;-42,1;-56,4;-89,8;False;non;False;False;;;;;60000000.0;ok;avant v1
+STAK;STAK Inc.;IPO;False;2025-02-26;21,5;NASDAQ Capital;;4.0;3,73;1,25;2026-12-11;-68,6;-66,4;-33,2;9,1;-86,5;False;non;False;False;;;;;5000000.0;ok;avant v1
+EROC;ERock, Inc.;IPO;False;2026-06-10;6,0;NYSE;;21.5;18,75;6,62;2026-12-11;-69,2;-64,7;-25,0;-41,2;-64,7;False;non;False;False;;;;;600000006.0;ok;seuil franchi
+DLXY;Delixy Holdings Ltd;IPO;False;2025-07-09;17,1;NASDAQ Capital;;4.0;4,95;1,21;2026-12-11;-69,7;-75,5;-17,1;-41,5;-89,4;False;non;False;False;;;;;8000000.0;ok;
+WTF;Waton Financial Ltd;IPO;False;2025-04-01;20,3;NASDAQ Capital;;4.0;19,85;1,21;2026-12-11;-69,8;-93,9;-42,7;-50,0;-93,9;False;non;False;False;;;;;17500000.0;ok;avant v1
+ELWT;Elauwit Connection, Inc.;IPO;False;2025-11-05;13,2;NASDAQ Capital;;9.0;7,2;2,7;2026-12-10;-70,0;-62,5;-21,5;-62,3;-69,5;False;non;False;False;;;;;15003000.0;ok;
+ANPA;Rich Sparkle Holdings Ltd;IPO;False;2025-07-08;17,1;NASDAQ Capital;;4.0;3,52;1,17;2026-12-11;-70,7;-66,7;0,1;-54,6;-99,3;False;non;False;False;;;;;5000000.0;ok;
+FBGL;FBS Global Ltd;IPO;False;2025-02-06;22,1;NASDAQ Capital;;4.5;34,5;1,3;2026-12-11;-71,1;-96,2;-44,9;-65,9;-96,2;False;non;False;False;;;;;10125000.0;ok;avant v1
+MENS;Jyong Biotech Ltd.;IPO;False;2025-06-17;17,8;NASDAQ Global;;7.5;10,11;2,1;2026-12-11;-72,0;-79,2;20,7;1,0;-96,8;True;oui;False;False;;;;;20000003.0;ok;avant v1
+SUJA;SUJA LIFE, INC.;IPO;False;2026-05-07;7,2;NASDAQ Global Select;;21.0;17,85;5,86;2026-12-11;-72,1;-67,2;-32,5;-34,5;-67,2;False;non;False;False;;;;;186666669.0;ok;seuil franchi
+DUKR;DUKE Robotics Corp.;IPO;False;2026-05-15;6,9;NASDAQ Capital;;8.2;7,46;2,27;2026-12-11;-72,3;-69,6;-22,0;-57,8;-69,7;False;non;False;False;;;;;9225000.0;ok;seuil franchi
+GMTL;Guardian Metal Resources PLC;IPO;False;2026-03-20;8,7;NYSE MKT;;13.5;13,5;3,69;2026-12-11;-72,7;-72,7;-17,1;-65,1;-82,1;False;non;False;False;;;;;59999400.0;ok;
+PICS;PicS N.V.;IPO;False;2026-01-29;10,4;NASDAQ Global Select;;19.0;19,0;5,12;2026-12-11;-73,1;-73,1;-28,7;-50,3;-73,1;False;non;False;False;;;;;434285717.0;ok;absent v1
+CDNL;Cardinal Infrastructure Group Inc.;IPO;False;2025-12-10;12,0;NASDAQ Global Select;;21.0;23,5;5,6;2026-12-11;-73,3;-76,2;-62,6;-83,3;-94,1;False;non;False;False;;;;;241500000.0;ok;
+ODYS;Odysight.ai Inc.;IPO;False;2025-02-11;21,9;NASDAQ Capital;;6.5;6,5;1,72;2026-12-11;-73,5;-73,5;0,6;-48,3;-76,4;False;non;False;False;;;;;21499998.0;ok;avant v1
+EIKN;Eikon Therapeutics, Inc.;IPO;False;2026-02-05;10,2;NASDAQ Global Select;;18.0;15,0;4,73;2026-12-11;-73,7;-68,5;-29,1;-49,5;-70,9;False;non;False;False;;;;;381196800.0;ok;
+DGNX;Diginex Ltd;IPO;False;2025-01-22;22,6;NASDAQ Capital;;4.1;5,69;1,07;2026-12-11;-73,9;-81,2;-10,8;-23,6;-99,6;False;non;False;False;;;;;9225000.0;ok;avant v1
+NSRX;Nasus Pharma Ltd;IPO;False;2025-08-13;15,9;NYSE MKT;;8.0;8,25;2,08;2026-12-11;-74,0;-74,8;-28,5;-43,0;-77,3;False;non;False;False;;;;;10000000.0;ok;
+DKI;DarkIris Inc.;IPO;False;2025-08-08;16,1;NASDAQ Capital;;4.0;5,48;1,04;2026-12-11;-74,1;-81,1;-29,4;-99,2;-99,7;False;non;False;False;;;;;6000000.0;ok;
+ATHR;Aether Holdings, Inc.;IPO;False;2025-04-10;20,0;NASDAQ Capital;;4.3;5,75;1,1;2026-12-11;-74,4;-80,9;-58,0;-67,2;-93,7;False;non;False;False;;;;;7740000.0;ok;avant v1
+GLOO;Gloo Holdings, Inc.;IPO;False;2025-11-19;12,7;NASDAQ Global Select;;8.0;8,1;1,95;2026-12-11;-75,7;-76,0;-37,3;-43,1;-79,5;False;non;False;False;;;;;72800000.0;ok;
 MIMI;Axonex AI Group Ltd;IPO;False;2025-01-10;23,0;NASDAQ Capital;;4.0;0,96;0,96;2026-10-28;-75,9;0,0;;;0,0;;non;False;False;;;;;7000000.0;ok;avant v1
-FISN;DEEP FISSION, INC.;IPO;False;2026-06-18;5,7;NASDAQ Global;;16.0;14,56;3,77;2026-12-10;-76,5;-74,1;77,6;-47,4;-74,1;True;non;False;False;;;;;40000000.0;ok;seuil franchi
-SMJF;SMJ International Holdings Inc.;IPO;False;2025-12-04;12,2;NYSE MKT;;4.0;4,51;0,83;2026-12-10;-79,2;-81,5;-42,6;-22,2;-92,7;False;non;False;False;;;;;10000000.0;ok;
-STUB;StubHub Holdings, Inc.;IPO;False;2025-09-17;14,8;NYSE;;23.5;22,0;4,86;2026-12-10;-79,3;-77,9;-13,9;-19,3;-77,9;False;non;False;False;;;;;799999996.0;ok;
-MWC;Micware Co., Ltd.;IPO;False;2026-05-14;6,9;NASDAQ Global;;8.0;8,2;1,58;2026-12-10;-80,2;-80,7;19,7;11,3;-80,7;True;oui;False;False;;;;;22800000.0;ok;seuil franchi
-CTW;CTW;IPO;False;2025-08-06;16,1;NASDAQ Capital;;5.0;4,44;0,98;2026-12-09;-80,3;-77,9;-39,3;-57,6;-77,9;False;non;False;False;;;;;12000000.0;ok;
-CABR;Caring Brands, Inc.;IPO;False;2025-11-13;12,9;NASDAQ Capital;;4.0;0,83;0,78;2026-12-10;-80,5;-6,3;-17,4;-34,4;-51,5;False;non;False;False;;;;;4000000.0;ok;absent v1
-AHMA;AMBITIONS ENTERPRISE MANAGEMENT CO. L.L.C;IPO;False;2025-10-21;13,6;NASDAQ Capital;;4.0;4,65;0,78;2026-12-10;-80,5;-83,2;-37,1;-47,7;-97,9;False;non;False;False;;;;;6000000.0;ok;
-REA;Rare Earths Americas, Inc.;IPO;False;2026-05-06;7,2;NYSE MKT;;19.0;19,0;3,63;2026-12-10;-80,9;-80,9;-51,6;-66,9;-86,8;False;non;False;False;;;;;63333289.0;ok;seuil franchi
-EPSM;Epsium Enterprise Ltd;IPO;False;2025-03-26;20,5;NASDAQ Capital;;4.0;4,82;0,75;2026-12-10;-81,3;-84,5;2,7;-45,0;-99,5;False;non;False;False;;;;;5000000.0;ok;avant v1
+FISN;DEEP FISSION, INC.;IPO;False;2026-06-18;5,8;NASDAQ Global;;16.0;14,56;3,6;2026-12-11;-77,5;-75,3;73,9;-49,7;-75,3;True;non;False;False;;;;;40000000.0;ok;seuil franchi
+SAGT;SAGTEC GLOBAL Ltd;IPO;False;2025-03-07;21,2;NASDAQ Capital;;4.0;3,6;0,9;2026-12-11;-77,5;-75,0;-10,8;50,1;-84,4;True;oui;False;False;;;;;7000000.0;ok;avant v1
+CAPS;Capstone Holding Corp.;IPO;False;2025-03-06;21,2;NASDAQ Capital;;4.0;3,9;0,89;2026-12-11;-77,7;-77,1;-55,8;-82,5;-96,2;False;non;False;False;;;;;5000000.0;ok;avant v1
+STUB;StubHub Holdings, Inc.;IPO;False;2025-09-17;14,8;NYSE;;23.5;22,0;5,05;2026-12-11;-78,5;-77,1;-9,5;-17,1;-77,1;False;non;False;False;;;;;799999996.0;ok;
+MWC;Micware Co., Ltd.;IPO;False;2026-05-14;6,9;NASDAQ Global;;8.0;8,2;1,7;2026-12-11;-78,7;-79,3;24,1;-7,1;-79,3;True;non;False;False;;;;;22800000.0;ok;seuil franchi
+CTW;CTW;IPO;False;2025-08-06;16,2;NASDAQ Capital;;5.0;4,44;1,05;2026-12-10;-79,0;-76,4;-30,5;-55,1;-76,4;False;non;False;False;;;;;12000000.0;ok;
+TOPP;Toppoint Holdings Inc.;IPO;False;2025-01-22;22,6;NYSE MKT;;4.0;18,8;0,83;2026-12-11;-79,3;-95,6;53,7;3,7;-95,6;True;oui;False;False;;;;;10000000.0;ok;avant v1
+SMJF;SMJ International Holdings Inc.;IPO;False;2025-12-04;12,2;NYSE MKT;;4.0;4,51;0,8;2026-12-11;-80,0;-82,3;-42,9;-22,3;-93,0;False;non;False;False;;;;;10000000.0;ok;
+EPSM;Epsium Enterprise Ltd;IPO;False;2025-03-26;20,5;NASDAQ Capital;;4.0;4,82;0,75;2026-12-11;-81,2;-84,4;8,7;-44,0;-99,5;False;non;False;False;;;;;5000000.0;ok;avant v1
+REA;Rare Earths Americas, Inc.;IPO;False;2026-05-06;7,2;NYSE MKT;;19.0;19,0;3,53;2026-12-11;-81,4;-81,4;-45,6;-67,5;-87,2;False;non;False;False;;;;;63333289.0;ok;seuil franchi
 EPWK;EPWK Holdings Ltd.;IPO;False;2025-02-06;22,1;NASDAQ Global;;4.1;0,75;0,75;2026-11-20;-81,6;0,0;;;0,0;;non;False;False;;;;;11275000.0;ok;avant v1
-BTGO;BITGO HOLDINGS, INC.;IPO;False;2026-01-22;10,6;NYSE;;18.0;18,49;3,23;2026-12-10;-82,0;-82,5;-24,2;-57,7;-82,5;False;non;False;False;;;;;212788710.0;ok;absent v1
-FJET;Starfighters Space, Inc.;IPO;False;2025-12-18;11,7;NYSE MKT;;3.59;8,5;0,64;2026-12-10;-82,2;-92,5;-28,6;-67,2;-98,0;False;non;False;False;;;;;39999999.0;ok;absent v1
-YDDL;One & one Green Technologies. INC;IPO;False;2025-10-09;14,0;NASDAQ Capital;;5.0;5,42;0,83;2026-12-10;-83,5;-84,8;-18,3;-49,4;-94,6;False;non;False;False;;;;;10000000.0;ok;
-TOPP;Toppoint Holdings Inc.;IPO;False;2025-01-22;22,6;NYSE MKT;;4.0;18,8;0,65;2026-12-10;-83,7;-96,5;20,4;-18,7;-96,5;True;non;False;False;;;;;10000000.0;ok;avant v1
-SION;Sionna Therapeutics, Inc.;IPO;False;2025-02-07;22,0;NASDAQ Global;;18.0;25,0;2,88;2026-12-10;-84,0;-88,5;-22,2;-63,3;-94,4;False;non;False;False;;;;;190588194.0;ok;avant v1
-PLUT;Plutus Financial Group Ltd;IPO;False;2025-02-05;22,1;NASDAQ Capital;;4.0;4,0;0,64;2026-12-09;-84,0;-84,0;-42,9;-76,2;-84,6;False;non;False;False;;;;;8400000.0;ok;avant v1
-LHAI;Linkhome Holdings Inc.;IPO;False;2025-07-24;16,6;NASDAQ Capital;;4.0;5,63;0,61;2026-12-10;-84,7;-89,2;-32,9;-41,3;-96,1;False;non;False;False;;;;;6000000.0;ok;
-TLIH;Ten-League International Holdings Ltd;IPO;False;2025-07-08;17,1;NASDAQ Capital;;4.0;37,3;5,25;2026-12-09;-85,9;-85,9;-10,9;-9,4;-92,0;False;non;True;False;;;;;8960000.0;ok;
-JAGU;Jaguar Uranium Corp.;IPO;False;2026-02-10;10,0;NYSE MKT;;4.0;3,07;0,56;2026-12-10;-86,0;-81,8;-37,8;-64,1;-83,1;False;non;False;False;;;;;25000000.0;ok;
-VNTG;Vantage Corp (Singapore);IPO;False;2025-06-12;17,9;NYSE MKT;;4.0;3,8;0,55;2026-12-10;-86,2;-85,5;24,9;-9,5;-92,8;True;non;False;False;;;;;13000000.0;ok;avant v1
-RGNT;REGENTIS BIOMATERIALS LTD.;IPO;False;2025-12-04;12,2;NYSE MKT;;8.0;7,5;1,09;2026-12-10;-86,4;-85,5;-18,0;-42,3;-88,4;False;non;False;False;;;;;10000000.0;ok;
-TMDE;TMD Energy Ltd;IPO;False;2025-04-21;19,6;NYSE MKT;;3.25;3,63;0,42;2026-12-10;-87,1;-88,4;-2,0;-43,9;-92,7;False;non;False;False;;;;;10075000.0;ok;avant v1
-VIDA;Vida Global Inc.;IPO;False;2026-05-15;6,9;NYSE MKT;;4.0;2,52;0,5;2026-12-10;-87,6;-80,4;-32,2;-76,8;-91,1;False;non;False;False;;;;;15000000.0;ok;seuil franchi
-EDHL;Everbright Digital Holding Ltd.;IPO;False;2025-04-17;19,8;NASDAQ Capital;;4.0;67,2;8,13;2026-12-10;-87,9;-87,9;32,4;83,9;-91,9;True;oui;True;False;;;;;6000000.0;ok;avant v1
-DSC;DSC Holdings Ltd.;IPO;False;2026-06-25;5,5;NASDAQ Global;;17.0;9,06;2,01;2026-12-10;-88,1;-77,8;-14,3;-74,5;-77,8;False;non;False;False;;;;;51000000.0;ok;seuil franchi
-LGPS;LOGPROSTYLE INC.;IPO;False;2025-03-25;20,5;NYSE MKT;;5.0;3,7;0,54;2026-12-10;-89,1;-85,3;-15,7;-34,5;-91,8;False;non;False;False;;;;;10000000.0;ok;avant v1
-YSS;York Space Systems Inc.;IPO;False;2026-01-29;10,3;NYSE;;34.0;33,61;3,63;2026-12-10;-89,3;-89,2;-48,1;-53,9;-91,6;False;non;False;False;;;;;629000000.0;ok;absent v1
-EXYN;Exyn Technologies, Inc.;IPO;False;2026-05-15;6,9;NASDAQ Capital;;7.75;5,2;0,82;2026-12-10;-89,5;-84,3;-61,2;-69,5;-88,1;False;non;False;False;;;;;19375000.0;ok;seuil franchi
-DETX;LIBERTY DEFENSE HOLDINGS, LTD.;IPO;False;2026-04-22;7,6;NASDAQ Capital;;4.5;4,56;0,46;2026-12-10;-89,8;-89,9;-62,3;-80,0;-90,3;False;non;False;False;;;;;16531371.0;ok;seuil franchi
-FRMI;Fermi Inc.;IPO;False;2025-10-01;14,3;NASDAQ Global Select;;21.0;32,53;2,15;2026-12-10;-89,8;-93,4;39,6;-60,9;-93,4;False;non;False;False;;;;;682500000.0;ok;
-ANTA;Antalpha Platform Holding Co;IPO;False;2025-05-14;18,9;NASDAQ Global;;12.8;16,38;1,17;2026-12-10;-90,9;-92,9;-31,2;-68,6;-92,9;False;non;False;False;;;;;49280000.0;ok;avant v1
-MCRP;Micropolis AI Robotics;IPO;False;2025-03-07;21,1;NYSE MKT;;4.0;3,55;0,37;2026-12-10;-90,9;-89,7;-1,1;-59,4;-91,7;False;non;False;False;;;;;15500000.0;ok;avant v1
-RYET;Ruanyun Edai Technology Inc.;IPO;False;2025-04-08;20,1;NASDAQ Capital;;4.0;4,51;0,32;2026-12-10;-92,0;-92,9;-37,9;-55,4;-98,4;False;non;False;False;;;;;15000000.0;ok;avant v1
-NMAX;Newsmax Inc.;IPO;False;2025-03-31;20,3;NYSE;;10.0;83,51;6,68;2026-12-10;-92,0;-92,0;-11,5;-41,4;-97,1;False;non;True;False;;;;;75000000.0;ok;avant v1
-PCLA;PicoCELA Inc.;IPO;False;2025-01-16;22,8;NASDAQ Capital;;4.0;85,2;6,24;2026-12-10;-92,7;-92,7;1,4;-38,3;-97,6;False;non;True;False;;;;;7000000.0;ok;avant v1
-SNSC;SunScout Holding Ltd;IPO;False;2026-08-12;3,9;NYSE MKT;;5.0;3,07;0,36;2026-12-10;-92,8;-88,3;-52,0;-68,4;-88,3;False;non;False;False;;;;;15500000.0;ok;seuil franchi
-CJMB;CALLAN JMB INC.;IPO;False;2025-02-05;22,1;NASDAQ Capital;;4.0;4,1;0,28;2026-12-10;-92,9;-93,0;-0,7;-87,6;-95,5;False;non;False;False;;;;;5120000.0;ok;avant v1
-CRE;Cre8 Enterprise Ltd;IPO;False;2025-07-23;16,6;NASDAQ Capital;;4.0;52,8;3,25;2026-12-10;-93,8;-93,8;27,5;17,8;-96,3;True;oui;True;False;;;;;5800000.0;ok;
-AARD;Aardvark Therapeutics, Inc.;IPO;False;2025-02-13;21,8;NASDAQ Global Select;;16.0;14,31;0,97;2026-12-10;-93,9;-93,2;-29,2;-81,1;-94,4;False;non;False;False;;;;;94208000.0;ok;avant v1
-ENGS;Energys Group Ltd;IPO;False;2025-04-01;20,3;NASDAQ Capital;;4.5;4,95;0,24;2026-12-10;-94,7;-95,2;-95,2;-91,8;-98,0;False;non;False;False;;;;;10125000.0;ok;avant v1
-CURX;Curanex Pharmaceuticals Inc;IPO;False;2025-08-26;15,5;NASDAQ Capital;;4.0;80,4;4,1;2026-12-10;-94,9;-94,9;-32,7;-9,9;-97,8;False;non;True;False;;;;;15000000.0;ok;
-CUPR;Cuprina Holdings (Cayman) LTD;IPO;False;2025-04-10;20,0;NASDAQ Capital;;4.0;33,2;1,68;2026-12-10;-95,0;-95,0;-4,8;-46,8;-97,8;False;non;True;False;;;;;12000000.0;ok;avant v1
-GEMI;Gemini Space Station, Inc.;IPO;False;2025-09-12;14,9;NASDAQ Global Select;;28.0;32,0;1,3;2026-12-10;-95,3;-95,9;-50,8;-70,8;-96,0;False;non;False;False;;;;;425000016.0;ok;
-IOTR;iOThree Ltd;IPO;False;2025-04-10;20,0;NASDAQ Capital;;4.0;35,5;1,44;2026-12-10;-95,9;-95,9;-24,2;-39,2;-96,5;False;non;True;False;;;;;8400000.0;ok;avant v1
-POAS;PHAOS TECHNOLOGY HOLDINGS (CAYMAN) Ltd;IPO;False;2025-11-13;12,9;NYSE MKT;;4.0;57,75;2,06;2026-12-10;-96,4;-96,4;167,9;-20,3;-97,9;True;non;True;False;;;;;14400360.0;ok;
-HXHX;Haoxin Holdings Ltd;IPO;False;2025-04-15;19,8;NASDAQ Capital;;4.0;55,98;2,01;2026-12-10;-96,4;-96,4;-27,5;-76,3;-96,4;False;non;True;False;;;;;7000000.0;ok;avant v1
-SLGB;Smart Logistics Global Ltd;IPO;False;2025-10-15;13,8;NASDAQ Capital;;5.0;5,28;0,15;2026-12-10;-96,9;-97,1;-12,0;-57,6;-97,1;False;non;False;False;;;;;5000000.0;ok;
-THH;TryHard Holdings Ltd;IPO;False;2025-08-28;15,4;NASDAQ Capital;;4.0;60,2;1,85;2026-12-10;-96,9;-96,9;40,7;10,8;-99,7;True;oui;True;False;;;;;6100000.0;ok;
-AGRZ;Agroz Inc.;IPO;False;2025-10-01;14,3;NASDAQ Capital;;4.0;62,4;1,76;2026-12-10;-97,2;-97,2;-12,6;-63,2;-98,6;False;non;True;False;;;;;5000000.0;ok;
-UFG;Uni-Fuels Holdings Ltd;IPO;False;2025-01-14;22,8;NASDAQ Capital;;4.0;40,0;1,11;2026-12-10;-97,2;-97,2;-63,0;-80,4;-98,8;False;non;True;False;;;;;8400000.0;ok;avant v1
-CHOW;ChowChow Cloud International Holdings Ltd;IPO;False;2025-09-16;14,8;NYSE MKT;;4.0;126,1;3,45;2026-12-10;-97,3;-97,3;3,6;-23,3;-97,3;False;non;True;False;;;;;10400000.0;ok;
-PN;PN Smart Energy Ltd;IPO;False;2025-03-04;21,2;NASDAQ Capital;;4.0;80,6;2,06;2026-12-10;-97,4;-97,4;-11,5;-14,1;-97,5;False;non;True;False;;;;;8000000.0;ok;avant v1
-HKPD;Cellyan Biotechnology Co., Ltd;IPO;False;2025-01-15;22,8;NASDAQ Capital;;4.0;56,4;1,42;2026-12-10;-97,5;-97,5;-9,8;-43,2;-97,5;False;non;True;False;;;;;5614740.0;ok;avant v1
-PMI;Picard Medical, Inc.;IPO;False;2025-08-29;15,4;NYSE MKT;;4.0;229,5;5,4;2026-12-10;-97,6;-97,6;-32,9;1,3;-99,2;False;non;True;False;;;;;17000000.0;ok;
-ADVB;Advanced Biomed Inc.;IPO;False;2025-03-06;21,2;NASDAQ Capital;;4.0;73,0;1,63;2026-12-10;-97,8;-97,8;-22,5;-80,0;-98,0;False;non;True;False;;;;;6560000.0;ok;avant v1
-POM;POMDOCTOR Ltd;IPO;False;2025-10-08;14,1;NASDAQ Global;;4.0;72,54;1,52;2026-12-10;-97,9;-97,9;-5,0;108,2;-98,6;True;oui;True;False;;;;;20000016.0;ok;
-WXM;WF International Ltd.;IPO;False;2025-04-01;20,3;NASDAQ Capital;;4.0;42,9;0,85;2026-12-10;-98,0;-98,0;-61,7;-78,7;-98,0;False;non;True;False;;;;;5600000.0;ok;avant v1
-YMAT;J-Star Holding Co., Ltd.;IPO;False;2025-07-30;16,4;NASDAQ Capital;;4.0;204,0;3,17;2026-12-10;-98,4;-98,4;-68,3;-84,7;-98,9;False;non;True;False;;;;;5000000.0;ok;
-TGHL;GrowHub Ltd;IPO;False;2025-08-28;15,4;NASDAQ Capital;;4.0;33,8;0,52;2026-12-09;-98,5;-98,5;-88,0;-94,6;-98,6;False;non;True;False;;;;;15000000.0;ok;
-CCHH;CCH Holdings Ltd;IPO;False;2025-10-03;14,2;NASDAQ Capital;;4.0;133,2;1,68;2026-12-09;-98,7;-98,7;-25,7;-53,7;-99,6;False;non;True;False;;;;;5000000.0;ok;
-CIIT;Tianci International, Inc.;IPO;False;2025-04-10;20,0;NASDAQ Capital;;4.0;182,0;1,39;2026-12-10;-99,2;-99,2;-39,5;-49,4;-99,3;False;non;True;False;;;;;7000000.0;ok;avant v1
-XHLD;TEN Holdings, Inc.;IPO;False;2025-02-13;21,8;NASDAQ Capital;;6.0;102,0;0,84;2026-12-10;-99,2;-99,2;-1,8;-93,3;-99,2;True;non;True;False;;;;;10002000.0;ok;avant v1
-LZMH;LZ Technology Holdings Ltd;IPO;False;2025-02-27;21,4;NASDAQ Capital;;4.0;100,0;0,74;2026-12-10;-99,3;-99,3;-6,1;-41,5;-99,9;False;non;True;False;;;;;7200000.0;ok;avant v1
-BMGL;Basel Medical Group Ltd;IPO;False;2025-02-25;21,5;NASDAQ Capital;;4.0;53,28;0,39;2026-12-10;-99,3;-99,3;-79,8;-91,5;-99,5;False;non;True;False;;;;;8820000.0;ok;avant v1
-DXST;Decent Holding Inc.;IPO;False;2025-01-22;22,6;NASDAQ Capital;;4.0;101,5;0,76;2026-12-10;-99,3;-99,3;-11,0;-69,7;-99,3;False;non;True;False;;;;;5000000.0;ok;avant v1
-FMFC;Kandal M Venture Ltd;IPO;False;2025-06-25;17,5;NASDAQ Capital;;4.0;176,0;1,05;2026-12-10;-99,4;-99,4;-48,6;-86,8;-99,8;False;non;True;False;;;;;8000000.0;ok;avant v1
-OFAL;OFA Group;IPO;False;2025-05-21;18,7;NASDAQ Capital;;4.0;468,0;2,14;2026-12-10;-99,5;-99,5;-8,5;-63,7;-99,6;False;non;True;False;;;;;15000000.0;ok;avant v1
-MASK;3 E Network Technology Group Ltd;IPO;False;2025-01-08;23,0;NASDAQ Capital;;4.0;325,0;1,52;2026-12-10;-99,5;-99,5;-21,2;-69,1;-99,6;False;non;True;False;;;;;5000000.0;ok;avant v1
-PPCB;Propanc Biopharma, Inc.;IPO;False;2025-08-15;15,8;NASDAQ Capital;;4.0;717,5;1,81;2026-12-10;-99,7;-99,7;4,0;-80,3;-99,9;False;non;True;False;;;;;4000000.0;ok;absent v1
-TDIC;Dreamland Ltd;IPO;False;2025-07-23;16,6;NASDAQ Capital;;4.0;547,5;1,57;2026-12-10;-99,7;-99,7;1,9;-30,2;-99,8;False;non;True;False;;;;;8000000.0;ok;
-LHSW;Lianhe Sowell International Group Ltd;IPO;False;2025-04-03;20,2;NASDAQ Capital;;4.0;549,12;1,47;2026-12-10;-99,7;-99,7;-57,2;-62,0;-99,7;False;non;True;False;;;;;8000000.0;ok;avant v1
-GCDT;Green Circle Decarbonize Technology Ltd;IPO;False;2026-01-13;10,9;NYSE MKT;;4.0;2,79;0,01;2026-12-09;-99,8;-99,7;-99,7;-99,7;-99,8;False;non;False;False;;;;;10000000.0;ok;absent v1
+AHMA;AMBITIONS ENTERPRISE MANAGEMENT CO. L.L.C;IPO;False;2025-10-21;13,7;NASDAQ Capital;;4.0;4,65;0,73;2026-12-11;-81,7;-84,3;-39,8;-48,0;-98,0;False;non;False;False;;;;;6000000.0;ok;
+FJET;Starfighters Space, Inc.;IPO;False;2025-12-18;11,8;NYSE MKT;;3.59;8,5;0,62;2026-12-11;-82,7;-92,7;-35,3;-68,4;-98,0;False;non;False;False;;;;;39999999.0;ok;absent v1
+BTGO;BITGO HOLDINGS, INC.;IPO;False;2026-01-22;10,6;NYSE;;18.0;18,49;3,08;2026-12-11;-82,9;-83,4;-29,5;-61,0;-83,4;False;non;False;False;;;;;212788710.0;ok;absent v1
+YDDL;One & one Green Technologies. INC;IPO;False;2025-10-09;14,1;NASDAQ Capital;;5.0;5,42;0,82;2026-12-11;-83,6;-84,9;-18,8;-47,4;-94,7;False;non;False;False;;;;;10000000.0;ok;
+SION;Sionna Therapeutics, Inc.;IPO;False;2025-02-07;22,1;NASDAQ Global;;18.0;25,0;2,83;2026-12-11;-84,3;-88,7;-23,6;-65,8;-94,5;False;non;False;False;;;;;190588194.0;ok;avant v1
+LHAI;Linkhome Holdings Inc.;IPO;False;2025-07-24;16,6;NASDAQ Capital;;4.0;5,63;0,61;2026-12-11;-84,8;-89,2;-27,9;-43,8;-96,1;False;non;False;False;;;;;6000000.0;ok;
+CABR;Caring Brands, Inc.;IPO;False;2025-11-13;12,9;NASDAQ Capital;;4.0;0,83;0,57;2026-12-11;-85,8;-31,9;-34,1;-51,1;-64,8;False;non;False;False;;;;;4000000.0;ok;absent v1
+RGNT;REGENTIS BIOMATERIALS LTD.;IPO;False;2025-12-04;12,2;NYSE MKT;;8.0;7,5;1,12;2026-12-11;-86,0;-85,0;-11,5;-40,2;-88,0;False;non;False;False;;;;;10000000.0;ok;
+VNTG;Vantage Corp (Singapore);IPO;False;2025-06-12;18,0;NYSE MKT;;4.0;3,8;0,55;2026-12-11;-86,3;-85,5;16,7;-2,7;-92,8;True;non;False;False;;;;;13000000.0;ok;avant v1
+JAGU;Jaguar Uranium Corp.;IPO;False;2026-02-10;10,0;NYSE MKT;;4.0;3,07;0,54;2026-12-11;-86,4;-82,3;-38,3;-66,5;-83,6;False;non;False;False;;;;;25000000.0;ok;
+PLUT;Plutus Financial Group Ltd;IPO;False;2025-02-05;22,1;NASDAQ Capital;;4.0;4,0;0,53;2026-12-11;-86,8;-86,8;-52,3;-80,3;-87,2;False;non;False;False;;;;;8400000.0;ok;avant v1
+TLIH;Ten-League International Holdings Ltd;IPO;False;2025-07-08;17,1;NASDAQ Capital;;4.0;37,3;4,85;2026-12-11;-87,0;-87,0;-17,1;-15,7;-92,7;False;non;True;False;;;;;8960000.0;ok;
+TMDE;TMD Energy Ltd;IPO;False;2025-04-21;19,7;NYSE MKT;;3.25;3,63;0,42;2026-12-11;-87,0;-88,4;-2,5;-43,1;-92,7;False;non;False;False;;;;;10075000.0;ok;avant v1
+VIDA;Vida Global Inc.;IPO;False;2026-05-15;6,9;NYSE MKT;;4.0;2,52;0,51;2026-12-11;-87,4;-80,0;-27,8;-75,2;-91,0;False;non;False;False;;;;;15000000.0;ok;seuil franchi
+EDHL;Everbright Digital Holding Ltd.;IPO;False;2025-04-17;19,8;NASDAQ Capital;;4.0;67,2;8,25;2026-12-11;-87,7;-87,7;29,1;85,6;-91,8;True;oui;True;False;;;;;6000000.0;ok;avant v1
+DSC;DSC Holdings Ltd.;IPO;False;2026-06-25;5,6;NASDAQ Global;;17.0;9,06;1,9;2026-12-11;-88,8;-79,0;-22,8;-75,0;-79,0;False;non;False;False;;;;;51000000.0;ok;seuil franchi
+LGPS;LOGPROSTYLE INC.;IPO;False;2025-03-25;20,6;NYSE MKT;;5.0;3,7;0,56;2026-12-11;-88,8;-84,9;-7,9;-31,0;-91,6;False;non;False;False;;;;;10000000.0;ok;avant v1
+YSS;York Space Systems Inc.;IPO;False;2026-01-29;10,4;NYSE;;34.0;33,61;3,62;2026-12-11;-89,4;-89,2;-50,0;-53,0;-91,7;False;non;False;False;;;;;629000000.0;ok;absent v1
+MCRP;Micropolis AI Robotics;IPO;False;2025-03-07;21,2;NYSE MKT;;4.0;3,55;0,41;2026-12-11;-89,8;-88,5;7,0;-49,4;-90,7;False;non;False;False;;;;;15500000.0;ok;avant v1
+FRMI;Fermi Inc.;IPO;False;2025-10-01;14,3;NASDAQ Global Select;;21.0;32,53;2,09;2026-12-11;-90,1;-93,6;15,2;-58,7;-93,6;False;non;False;False;;;;;682500000.0;ok;
+DETX;LIBERTY DEFENSE HOLDINGS, LTD.;IPO;False;2026-04-22;7,7;NASDAQ Capital;;4.5;4,56;0,44;2026-12-11;-90,2;-90,3;-62,5;-81,1;-90,6;False;non;False;False;;;;;16531371.0;ok;seuil franchi
+EXYN;Exyn Technologies, Inc.;IPO;False;2026-05-15;6,9;NASDAQ Capital;;7.75;5,2;0,75;2026-12-11;-90,3;-85,5;-63,7;-70,0;-89,0;False;non;False;False;;;;;19375000.0;ok;seuil franchi
+RYET;Ruanyun Edai Technology Inc.;IPO;False;2025-04-08;20,1;NASDAQ Capital;;4.0;4,51;0,38;2026-12-11;-90,5;-91,6;-28,3;-50,5;-98,1;False;non;False;False;;;;;15000000.0;ok;avant v1
+ANTA;Antalpha Platform Holding Co;IPO;False;2025-05-14;18,9;NASDAQ Global;;12.8;16,38;1,15;2026-12-11;-91,0;-93,0;-46,8;-68,6;-93,0;False;non;False;False;;;;;49280000.0;ok;avant v1
+NMAX;Newsmax Inc.;IPO;False;2025-03-31;20,4;NYSE;;10.0;83,51;6,62;2026-12-11;-92,1;-92,1;-14,4;-41,9;-97,2;False;non;True;False;;;;;75000000.0;ok;avant v1
+SNSC;SunScout Holding Ltd;IPO;False;2026-08-12;4,0;NYSE MKT;;5.0;3,07;0,38;2026-12-11;-92,4;-87,5;-51,6;-64,3;-87,5;False;non;False;False;;;;;15500000.0;ok;seuil franchi
+TGHL;GrowHub Ltd;IPO;False;2025-08-28;15,4;NASDAQ Capital;;4.0;0,52;0,29;2026-12-10;-92,8;-44,8;;;-44,8;;non;False;False;;;;;15000000.0;ok;
+PCLA;PicoCELA Inc.;IPO;False;2025-01-16;22,8;NASDAQ Capital;;4.0;85,2;5,89;2026-12-11;-93,1;-93,1;-7,6;-23,9;-97,8;False;non;True;False;;;;;7000000.0;ok;avant v1
+CJMB;CALLAN JMB INC.;IPO;False;2025-02-05;22,1;NASDAQ Capital;;4.0;4,1;0,27;2026-12-11;-93,3;-93,5;-13,9;-88,1;-95,8;False;non;False;False;;;;;5120000.0;ok;avant v1
+AARD;Aardvark Therapeutics, Inc.;IPO;False;2025-02-13;21,9;NASDAQ Global Select;;16.0;14,31;0,97;2026-12-11;-93,9;-93,2;-38,7;-82,4;-94,4;False;non;False;False;;;;;94208000.0;ok;avant v1
+CRE;Cre8 Enterprise Ltd;IPO;False;2025-07-23;16,6;NASDAQ Capital;;4.0;52,8;3,1;2026-12-11;-94,1;-94,1;19,2;13,1;-96,5;True;oui;True;False;;;;;5800000.0;ok;
+ENGS;Energys Group Ltd;IPO;False;2025-04-01;20,3;NASDAQ Capital;;4.5;4,95;0,24;2026-12-11;-94,7;-95,2;-65,4;-91,9;-98,1;False;non;False;False;;;;;10125000.0;ok;avant v1
+CURX;Curanex Pharmaceuticals Inc;IPO;False;2025-08-26;15,5;NASDAQ Capital;;4.0;80,4;4,08;2026-12-11;-94,9;-94,9;-27,9;-9,1;-97,8;False;non;True;False;;;;;15000000.0;ok;
+GEMI;Gemini Space Station, Inc.;IPO;False;2025-09-12;14,9;NASDAQ Global Select;;28.0;32,0;1,28;2026-12-11;-95,4;-96,0;-52,8;-73,3;-96,0;False;non;False;False;;;;;425000016.0;ok;
+CUPR;Cuprina Holdings (Cayman) LTD;IPO;False;2025-04-10;20,0;NASDAQ Capital;;4.0;33,2;1,45;2026-12-11;-95,6;-95,6;-15,7;-54,7;-98,1;False;non;True;False;;;;;12000000.0;ok;avant v1
+IOTR;iOThree Ltd;IPO;False;2025-04-10;20,0;NASDAQ Capital;;4.0;35,5;1,51;2026-12-11;-95,7;-95,7;-16,1;-25,2;-96,3;False;non;True;False;;;;;8400000.0;ok;avant v1
+THH;TryHard Holdings Ltd;IPO;False;2025-08-28;15,4;NASDAQ Capital;;4.0;60,2;1,97;2026-12-11;-96,7;-96,7;57,6;23,1;-99,6;True;oui;True;False;;;;;6100000.0;ok;
+HXHX;Haoxin Holdings Ltd;IPO;False;2025-04-15;19,9;NASDAQ Capital;;4.0;55,98;1,87;2026-12-11;-96,7;-96,7;-36,8;-77,7;-96,7;False;non;True;False;;;;;7000000.0;ok;avant v1
+POAS;PHAOS TECHNOLOGY HOLDINGS (CAYMAN) Ltd;IPO;False;2025-11-13;12,9;NYSE MKT;;4.0;57,75;1,69;2026-12-11;-97,1;-97,1;87,6;-36,0;-98,3;False;non;True;False;;;;;14400360.0;ok;
+SLGB;Smart Logistics Global Ltd;IPO;False;2025-10-15;13,9;NASDAQ Capital;;5.0;5,28;0,15;2026-12-11;-97,1;-97,2;-25,1;-56,7;-97,2;False;non;False;False;;;;;5000000.0;ok;
+CHOW;ChowChow Cloud International Holdings Ltd;IPO;False;2025-09-16;14,8;NYSE MKT;;4.0;126,1;3,29;2026-12-11;-97,4;-97,4;-7,8;-26,4;-97,4;False;non;True;False;;;;;10400000.0;ok;
+PN;PN Smart Energy Ltd;IPO;False;2025-03-04;21,3;NASDAQ Capital;;4.0;80,6;2,1;2026-12-11;-97,4;-97,4;-10,3;4,0;-97,4;False;non;True;False;;;;;8000000.0;ok;avant v1
+AGRZ;Agroz Inc.;IPO;False;2025-10-01;14,3;NASDAQ Capital;;4.0;62,4;1,51;2026-12-11;-97,6;-97,6;-22,5;-68,5;-98,8;False;non;True;False;;;;;5000000.0;ok;
+PMI;Picard Medical, Inc.;IPO;False;2025-08-29;15,4;NYSE MKT;;4.0;229,5;5,5;2026-12-11;-97,6;-97,6;-31,6;-12,2;-99,2;False;non;True;False;;;;;17000000.0;ok;
+ADVB;Advanced Biomed Inc.;IPO;False;2025-03-06;21,2;NASDAQ Capital;;4.0;73,0;1,72;2026-12-11;-97,6;-97,6;-26,0;-77,9;-97,9;False;non;True;False;;;;;6560000.0;ok;avant v1
+HKPD;Cellyan Biotechnology Co., Ltd;IPO;False;2025-01-15;22,8;NASDAQ Capital;;4.0;56,4;1,36;2026-12-11;-97,6;-97,6;-16,6;-45,6;-97,6;False;non;True;False;;;;;5614740.0;ok;avant v1
+WXM;WF International Ltd.;IPO;False;2025-04-01;20,3;NASDAQ Capital;;4.0;42,9;1,0;2026-12-11;-97,7;-97,7;-59,6;-74,7;-97,7;False;non;True;False;;;;;5600000.0;ok;avant v1
+UFG;Uni-Fuels Holdings Ltd;IPO;False;2025-01-14;22,9;NASDAQ Capital;;4.0;40,0;0,88;2026-12-11;-97,8;-97,8;-70,0;-85,0;-99,1;False;non;True;False;;;;;8400000.0;ok;avant v1
+POM;POMDOCTOR Ltd;IPO;False;2025-10-08;14,1;NASDAQ Global;;4.0;72,54;1,54;2026-12-11;-97,9;-97,9;-6,9;117,6;-98,6;True;oui;True;False;;;;;20000016.0;ok;
+CCHH;CCH Holdings Ltd;IPO;False;2025-10-03;14,3;NASDAQ Capital;;4.0;133,2;1,63;2026-12-10;-98,8;-98,8;-30,3;-55,8;-99,6;False;non;True;False;;;;;5000000.0;ok;
+YMAT;J-Star Holding Co., Ltd.;IPO;False;2025-07-30;16,4;NASDAQ Capital;;4.0;204,0;2,43;2026-12-11;-98,8;-98,8;-81,3;-88,0;-99,2;False;non;True;False;;;;;5000000.0;ok;
+XHLD;TEN Holdings, Inc.;IPO;False;2025-02-13;21,9;NASDAQ Capital;;6.0;102,0;0,92;2026-12-11;-99,1;-99,1;6,4;-89,7;-99,1;True;non;True;False;;;;;10002000.0;ok;avant v1
+CIIT;Tianci International, Inc.;IPO;False;2025-04-10;20,0;NASDAQ Capital;;4.0;182,0;1,37;2026-12-11;-99,2;-99,2;-36,4;-46,8;-99,4;False;non;True;False;;;;;7000000.0;ok;avant v1
+DXST;Decent Holding Inc.;IPO;False;2025-01-22;22,6;NASDAQ Capital;;4.0;101,5;0,8;2026-12-11;-99,2;-99,2;-2,0;-68,4;-99,2;False;non;True;False;;;;;5000000.0;ok;avant v1
+LZMH;LZ Technology Holdings Ltd;IPO;False;2025-02-27;21,4;NASDAQ Capital;;4.0;100,0;0,74;2026-12-11;-99,3;-99,3;-15,0;-37,2;-99,9;False;non;True;False;;;;;7200000.0;ok;avant v1
+BMGL;Basel Medical Group Ltd;IPO;False;2025-02-25;21,5;NASDAQ Capital;;4.0;53,28;0,39;2026-12-11;-99,3;-99,3;-43,4;-94,6;-99,5;False;non;True;False;;;;;8820000.0;ok;avant v1
+FMFC;Kandal M Venture Ltd;IPO;False;2025-06-25;17,5;NASDAQ Capital;;4.0;176,0;0,96;2026-12-11;-99,5;-99,5;-48,7;-88,0;-99,8;False;non;True;False;;;;;8000000.0;ok;avant v1
+MASK;3 E Network Technology Group Ltd;IPO;False;2025-01-08;23,1;NASDAQ Capital;;4.0;325,0;1,59;2026-12-11;-99,5;-99,5;-16,6;-61,7;-99,6;False;non;True;False;;;;;5000000.0;ok;avant v1
+OFAL;OFA Group;IPO;False;2025-05-21;18,7;NASDAQ Capital;;4.0;468,0;2,01;2026-12-11;-99,6;-99,6;-7,4;-68,1;-99,6;False;non;True;False;;;;;15000000.0;ok;avant v1
+GCDT;Green Circle Decarbonize Technology Ltd;IPO;False;2026-01-13;10,9;NYSE MKT;;4.0;2,79;0,01;2026-12-10;-99,7;-99,6;-99,5;-99,5;-99,8;False;non;False;False;;;;;10000000.0;ok;absent v1
+PPCB;Propanc Biopharma, Inc.;IPO;False;2025-08-15;15,9;NASDAQ Capital;;4.0;717,5;1,91;2026-12-11;-99,7;-99,7;3,8;-77,5;-99,9;False;non;True;False;;;;;4000000.0;ok;absent v1
+TDIC;Dreamland Ltd;IPO;False;2025-07-23;16,6;NASDAQ Capital;;4.0;547,5;1,5;2026-12-11;-99,7;-99,7;-3,2;-30,9;-99,8;False;non;True;False;;;;;8000000.0;ok;
 KNRX;KNOREX LTD.;IPO;False;2025-09-29;14,4;NYSE MKT;;4.0;0,01;0,01;2026-11-18;-99,8;-26,5;;;-26,5;;non;False;False;;;;;12000000.0;ok;absent v1
-YMT;Yimutian Inc.;IPO;False;2025-08-19;15,7;NASDAQ Global;;4.1;672,0;1,2;2026-12-10;-99,8;-99,8;359,8;-46,4;-99,8;True;non;True;False;;;;;20541000.0;ok;
-NCT;Intercont (Cayman) Ltd;IPO;False;2025-03-28;20,4;NASDAQ Capital;;7.0;4281,25;6,69;2026-12-10;-99,8;-99,8;677,0;-8,7;-99,9;True;non;True;False;;;;;10500000.0;ok;avant v1
-RCT;RedCloud Holdings plc;IPO;False;2025-03-21;20,7;NASDAQ Capital;;4.5;450,0;0,88;2026-12-10;-99,8;-99,8;-71,7;-95,6;-99,8;False;non;True;False;;;;;20000003.0;ok;avant v1
-WETO;Wetour Robotics Ltd;IPO;False;2025-02-27;21,4;NASDAQ Capital;;4.0;360,0;0,71;2026-12-10;-99,8;-99,8;18,3;-70,9;-99,8;False;non;True;False;;;;;8000000.0;ok;avant v1
-MGN;Megan Holdings Ltd.;IPO;False;2025-09-26;14,5;NASDAQ Capital;;4.0;5820,0;5,36;2026-12-10;-99,9;-99,9;57,6;5,7;-99,9;True;oui;True;False;;;;;5000000.0;ok;
-JEM;707 Cayman Holdings Ltd.;IPO;False;2025-06-09;18,0;NASDAQ Capital;;4.0;924,0;0,57;2026-12-10;-99,9;-99,9;-76,3;-85,7;-100,0;False;non;True;False;;;;;10000000.0;ok;avant v1
-BIYA;Baiya International Group Inc.;IPO;False;2025-03-21;20,7;NASDAQ Capital;;4.0;1045,0;1,22;2026-12-10;-99,9;-99,9;3,4;-45,0;-99,9;False;non;True;False;;;;;10000000.0;ok;avant v1
-HCAI;Huachen AI Parking Management Technology Holding Co., Ltd;IPO;False;2025-02-05;22,1;NASDAQ Capital;;4.0;2304,0;2,71;2026-12-10;-99,9;-99,9;-19,6;-94,0;-100,0;False;non;True;False;;;;;6000000.0;ok;avant v1
-RPGL;Republic Power Group Ltd;IPO;False;2025-10-14;13,9;NASDAQ Capital;;4.0;63744,0;17,36;2026-12-10;-100,0;-100,0;84,0;-27,2;-100,0;True;non;True;False;;;;;8480000.0;ok;
-FCHL;Fitness Champs Holdings Ltd;IPO;False;2025-09-04;15,2;NASDAQ Capital;;4.0;1912,5;0,8;2026-12-10;-100,0;-100,0;11,7;-14,4;-100,0;True;non;True;False;;;;;15000000.0;ok;
-WFF;WF Holding Ltd;IPO;False;2025-03-27;20,5;NASDAQ Capital;;4.0;468,75;0,07;2026-12-10;-100,0;-100,0;-93,8;-99,9;-100,0;False;non;True;False;;;;;8000000.0;ok;avant v1
-INLF;INLIF Ltd;IPO;False;2025-01-02;23,2;NASDAQ Capital;;4.0;227840,0;1,67;2026-12-10;-100,0;-100,0;-80,8;-96,8;-100,0;False;non;True;False;;;;;8000000.0;ok;avant v1
+YMT;Yimutian Inc.;IPO;False;2025-08-19;15,7;NASDAQ Global;;4.1;672,0;1,21;2026-12-11;-99,8;-99,8;280,5;-45,0;-99,8;True;non;True;False;;;;;20541000.0;ok;
+LHSW;Lianhe Sowell International Group Ltd;IPO;False;2025-04-03;20,3;NASDAQ Capital;;4.0;549,12;1,32;2026-12-11;-99,8;-99,8;-63,5;-73,5;-99,8;False;non;True;False;;;;;8000000.0;ok;avant v1
+NCT;Intercont (Cayman) Ltd;IPO;False;2025-03-28;20,5;NASDAQ Capital;;7.0;4281,25;6,5;2026-12-11;-99,8;-99,8;1489,2;-13,3;-99,9;True;non;True;False;;;;;10500000.0;ok;avant v1
+RCT;RedCloud Holdings plc;IPO;False;2025-03-21;20,7;NASDAQ Capital;;4.5;450,0;1,06;2026-12-11;-99,8;-99,8;-68,8;-94,8;-99,8;False;non;True;False;;;;;20000003.0;ok;avant v1
+WETO;Wetour Robotics Ltd;IPO;False;2025-02-27;21,4;NASDAQ Capital;;4.0;360,0;0,82;2026-12-11;-99,8;-99,8;25,8;-65,0;-99,8;True;non;True;False;;;;;8000000.0;ok;avant v1
+MGN;Megan Holdings Ltd.;IPO;False;2025-09-26;14,5;NASDAQ Capital;;4.0;5820,0;5,34;2026-12-11;-99,9;-99,9;61,7;0,5;-99,9;True;oui;True;False;;;;;5000000.0;ok;
+JEM;707 Cayman Holdings Ltd.;IPO;False;2025-06-09;18,1;NASDAQ Capital;;4.0;924,0;0,63;2026-12-11;-99,9;-99,9;-72,8;-84,2;-100,0;False;non;True;False;;;;;10000000.0;ok;avant v1
+BIYA;Baiya International Group Inc.;IPO;False;2025-03-21;20,7;NASDAQ Capital;;4.0;1045,0;1,21;2026-12-11;-99,9;-99,9;-0,8;-43,7;-99,9;False;non;True;False;;;;;10000000.0;ok;avant v1
+HCAI;Huachen AI Parking Management Technology Holding Co., Ltd;IPO;False;2025-02-05;22,1;NASDAQ Capital;;4.0;2304,0;2,62;2026-12-11;-99,9;-99,9;-19,1;-92,9;-100,0;False;non;True;False;;;;;6000000.0;ok;avant v1
+RPGL;Republic Power Group Ltd;IPO;False;2025-10-14;13,9;NASDAQ Capital;;4.0;63744,0;17,5;2026-12-11;-100,0;-100,0;77,1;-25,1;-100,0;True;non;True;False;;;;;8480000.0;ok;
+FCHL;Fitness Champs Holdings Ltd;IPO;False;2025-09-04;15,2;NASDAQ Capital;;4.0;1912,5;0,61;2026-12-11;-100,0;-100,0;-15,8;-35,0;-100,0;False;non;True;False;;;;;15000000.0;ok;
+WFF;WF Holding Ltd;IPO;False;2025-03-27;20,5;NASDAQ Capital;;4.0;468,75;0,06;2026-12-11;-100,0;-100,0;-94,7;-99,9;-100,0;False;non;True;False;;;;;8000000.0;ok;avant v1
+INLF;INLIF Ltd;IPO;False;2025-01-02;23,3;NASDAQ Capital;;4.0;227840,0;1,67;2026-12-11;-100,0;-100,0;-85,1;-96,5;-100,0;False;non;True;False;;;;;8000000.0;ok;avant v1
 FBLLU;Football Manager SPAC Inc.;IPO;False;2026-12-04;0,2;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;80000000.0;SPAC;seuil franchi
-GBC;GEORGIA BANKING CO INC;IPO;False;2026-10-29;1,4;NASDAQ Capital;;;38,28;34,79;2026-12-10;;-9,1;2,9;;-9,3;;non;False;False;;;;;;ok;seuil franchi
+GBC;GEORGIA BANKING CO INC;IPO;False;2026-10-29;1,4;NASDAQ Capital;;;38,28;34,29;2026-12-11;;-10,4;1,3;;-10,7;;non;False;False;;;;;;ok;seuil franchi
 BHAIU;BHAV Acquisition Corp II;IPO;False;2026-10-29;1,4;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;100000000.0;SPAC;seuil franchi
-SCQCU;SPACCircle Acquisition Corp.;IPO;False;2026-10-27;1,4;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;100000000.0;SPAC;seuil franchi
-DAVI;DAVION HEALTHCARE PLC;IPO;False;2026-10-22;1,6;NASDAQ Global;;;11,65;0,46;2026-12-10;;-96,1;-70,9;;-96,1;;non;False;False;;;;;;ok;seuil franchi
+SCQCU;SPACCircle Acquisition Corp.;IPO;False;2026-10-27;1,5;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;100000000.0;SPAC;seuil franchi
+DAVI;DAVION HEALTHCARE PLC;IPO;False;2026-10-22;1,6;NASDAQ Global;;;11,65;0,44;2026-12-11;;-96,2;-68,0;;-96,2;;non;False;False;;;;;;ok;seuil franchi
 TCXB;TCGX Acquisition Corp. II;IPO;False;2026-10-16;1,8;NASDAQ Capital;;10.0;;;;;;;;;;;;True;;;;;100000000.0;SPAC;seuil franchi
 FLSC;Frazier Life Sciences Acquisition Corp. II;IPO;False;2026-10-14;1,9;NASDAQ Capital;;10.0;;;;;;;;;;;;True;;;;;75000000.0;SPAC;seuil franchi
-PAXGU;Pine Tree Acquisition Corp.;IPO;False;2026-10-06;2,1;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;100000000.0;SPAC;seuil franchi
+PAXGU;Pine Tree Acquisition Corp.;IPO;False;2026-10-06;2,2;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;100000000.0;SPAC;seuil franchi
 PORTU;Southport Acquisition Corp. II;IPO;False;2026-10-01;2,3;NYSE;;10.0;;;;;;;;;;;;True;;;;;200000000.0;SPAC;seuil franchi
-RZAI;ROZE AI INC.;IPO;False;2026-09-29;2,4;NASDAQ Capital;;;21,88;0,73;2026-12-10;;-96,7;-68,5;;-97,2;False;non;False;False;;;;;;ok;seuil franchi
+RZAI;ROZE AI INC.;IPO;False;2026-09-29;2,4;NASDAQ Capital;;;21,88;0,76;2026-12-11;;-96,5;-67,9;;-97,1;False;non;False;False;;;;;;ok;seuil franchi
 BRRKU;Bluerock Acquisition Corp. II;IPO;False;2026-09-25;2,5;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;150000000.0;SPAC;seuil franchi
 LOVIU;Live Oak Acquisition Corp. VI;IPO;False;2026-09-23;2,6;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;200000000.0;SPAC;seuil franchi
-LEDRU;Leader's Advantage Acquisition Corp.;IPO;False;2026-09-18;2,7;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;150000000.0;SPAC;seuil franchi
+LEDRU;Leader's Advantage Acquisition Corp.;IPO;False;2026-09-18;2,8;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;150000000.0;SPAC;seuil franchi
 HYACU;Haymaker Acquisition Corp V;IPO;False;2026-09-17;2,8;NYSE;;10.0;;;;;;;;;;;;True;;;;;250000000.0;SPAC;seuil franchi
-TRBG;Turbogen Ltd.;IPO;False;2026-09-03;3,2;NASDAQ Capital;;;3,73;3,27;2026-12-10;;-12,3;-8,7;;-19,1;False;non;False;False;;;;;;ok;seuil franchi
+TRBG;Turbogen Ltd.;IPO;False;2026-09-03;3,3;NASDAQ Capital;;;3,73;3,27;2026-12-10;;-12,3;-8,7;;-19,1;False;non;False;False;;;;;;ok;seuil franchi
 TLACU;Three Lions Acquisition Corp.;IPO;False;2026-09-01;3,3;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;100000000.0;SPAC;seuil franchi
 IPHXU;Inflection Point Acquisition Corp. VIII;IPO;False;2026-08-28;3,4;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;250000000.0;SPAC;seuil franchi
-RNAQU;Rainier Acquisition Corp;IPO;False;2026-08-27;3,4;NASDAQ Capital;;10.0;;;;;;;;;;;;True;;;;;75000000.0;SPAC;seuil franchi
+RNAQU;Rainier Acquisition Corp;IPO;False;2026-08-27;3,5;NASDAQ Capital;;10.0;;;;;;;;;;;;True;;;;;75000000.0;SPAC;seuil franchi
 SCATU;Southern Cross Acquisition II Corp.;IPO;False;2026-08-26;3,5;NASDAQ Capital;;10.0;;;;;;;;;;;;True;;;;;75000000.0;SPAC;seuil franchi
 JTTT;JATT III Acquisition Corp;IPO;False;2026-08-26;3,5;NASDAQ Capital;;10.0;;;;;;;;;;;;True;;;;;60000000.0;SPAC;seuil franchi
-ADBT;Advasa Holdings, Inc.;IPO;False;2026-08-25;3,5;NASDAQ Global;;;6,26;0,09;2026-12-10;;-98,5;-9,1;-60,5;-98,5;False;non;False;False;;;;;;ok;seuil franchi
-FBDT;First Breach, Inc.;IPO;False;2026-08-20;3,7;NASDAQ Capital;;;4,15;0,99;2026-12-10;;-76,3;7,1;49,3;-76,3;True;oui;False;False;;;;;;ok;seuil franchi
-NSAIU;NorthStrive Acquisition Corp I.;IPO;False;2026-08-18;3,7;NASDAQ Capital;;10.0;;;;;;;;;;;;True;;;;;100000000.0;SPAC;seuil franchi
-XTERU;Xterax Corp II;IPO;False;2026-08-18;3,7;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;200000000.0;SPAC;seuil franchi
+ADBT;Advasa Holdings, Inc.;IPO;False;2026-08-25;3,5;NASDAQ Global;;;6,26;0,09;2026-12-11;;-98,6;-13,9;-13,9;-98,6;False;non;False;False;;;;;;ok;seuil franchi
+FBDT;First Breach, Inc.;IPO;False;2026-08-20;3,7;NASDAQ Capital;;;4,15;0,99;2026-12-11;;-76,2;-1,2;54,3;-76,2;True;oui;False;False;;;;;;ok;seuil franchi
+NSAIU;NorthStrive Acquisition Corp I.;IPO;False;2026-08-18;3,8;NASDAQ Capital;;10.0;;;;;;;;;;;;True;;;;;100000000.0;SPAC;seuil franchi
+XTERU;Xterax Corp II;IPO;False;2026-08-18;3,8;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;200000000.0;SPAC;seuil franchi
 TBCVU;Thunder Bridge Capital Partners V, Ltd.;IPO;False;2026-08-13;3,9;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;261000000.0;SPAC;seuil franchi
 PNAQU;Pinnacle Acquisition Corp;IPO;False;2026-08-07;4,1;NYSE;;10.0;;;;;;;;;;;;True;;;;;200000000.0;SPAC;seuil franchi
 OCLTU;OceanLight Acquisition Corp;IPO;False;2026-08-07;4,1;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;100000000.0;SPAC;seuil franchi
 TCGX;TCGX Acquisition Corp.;IPO;False;2026-08-05;4,2;NASDAQ Capital;;10.0;;;;;;;;;;;;True;;;;;75000000.0;SPAC;seuil franchi
 FJDIU;ARC Group Securities Acquisition I;IPO;False;2026-08-04;4,2;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;105000000.0;SPAC;seuil franchi
 THEOU;BOA Acquisition Corp. II;IPO;False;2026-08-04;4,2;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;125000000.0;SPAC;seuil franchi
-EWAVU;East West Ave Acquisition Corp.;IPO;False;2026-07-31;4,3;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;100000000.0;SPAC;seuil franchi
-XIIIU;Churchill Capital Corp XIII;IPO;False;2026-07-31;4,3;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;360000000.0;SPAC;seuil franchi
-GYGY;Game Your Game Inc.;IPO;False;2026-07-30;4,4;NASDAQ Capital;;;15,98;0,23;2026-12-10;;-98,5;-29,7;-77,9;-98,5;False;non;False;False;;;;;;ok;seuil franchi
-CATLU;Catalyst Acquisition Corp.;IPO;False;2026-07-28;4,4;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;200000000.0;SPAC;seuil franchi
-IOND;Ionic Digital Inc.;IPO;False;2026-07-28;4,4;NASDAQ Global Select;;;62,9;56,12;2026-12-10;;-10,8;-10,3;-32,7;-35,2;False;non;False;False;;;;;;ok;seuil franchi
+EWAVU;East West Ave Acquisition Corp.;IPO;False;2026-07-31;4,4;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;100000000.0;SPAC;seuil franchi
+XIIIU;Churchill Capital Corp XIII;IPO;False;2026-07-31;4,4;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;360000000.0;SPAC;seuil franchi
+GYGY;Game Your Game Inc.;IPO;False;2026-07-30;4,4;NASDAQ Capital;;;15,98;0,23;2026-12-11;;-98,5;-31,7;-77,0;-98,5;False;non;False;False;;;;;;ok;seuil franchi
+CATLU;Catalyst Acquisition Corp.;IPO;False;2026-07-28;4,5;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;200000000.0;SPAC;seuil franchi
+IOND;Ionic Digital Inc.;IPO;False;2026-07-28;4,5;NASDAQ Global Select;;;62,9;51,97;2026-12-11;;-17,4;-22,0;-34,9;-40,0;False;non;False;False;;;;;;ok;seuil franchi
 PLCIU;Pelican Acquisition II Corp;IPO;False;2026-07-24;4,6;NASDAQ Capital;;10.0;;;;;;;;;;;;True;;;;;75000000.0;SPAC;seuil franchi
 MTAKU;Market Technology Acquisition Corp;IPO;False;2026-07-24;4,6;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;200000000.0;SPAC;seuil franchi
 NCOOU;Southern Cross Acquisition I Corp.;IPO;False;2026-07-21;4,7;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;100000000.0;SPAC;seuil franchi
 BRTMU;B&R Technology Merger Corp.;IPO;False;2026-07-21;4,7;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;325000000.0;SPAC;seuil franchi
 AMACU;AMR Resources Acquisition Corp.;IPO;False;2026-07-17;4,8;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;250000000.0;SPAC;seuil franchi
-QMLS;QumulusAI, Inc.;IPO;False;2026-07-16;4,8;NASDAQ Global;;;21,43;1,96;2026-12-10;;-90,9;-36,2;-69,3;-90,9;False;non;False;False;;;;;;ok;seuil franchi
+QMLS;QumulusAI, Inc.;IPO;False;2026-07-16;4,9;NASDAQ Global;;;21,43;1,89;2026-12-11;;-91,2;-41,3;-67,5;-91,2;False;non;False;False;;;;;;ok;seuil franchi
 JONEU;Jones Ventures INTL Acquisition1 Corp;IPO;False;2026-07-14;4,9;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;200000000.0;SPAC;seuil franchi
-SAMOU;Samos Energy Acquisition Corp;IPO;False;2026-07-10;5,0;NYSE;;10.0;;;;;;;;;;;;True;;;;;200000000.0;SPAC;seuil franchi
+SAMOU;Samos Energy Acquisition Corp;IPO;False;2026-07-10;5,1;NYSE;;10.0;;;;;;;;;;;;True;;;;;200000000.0;SPAC;seuil franchi
 CCCTU;Columbus Circle Capital Corp III;IPO;False;2026-07-09;5,1;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;200000000.0;SPAC;seuil franchi
 MRCOU;Mercator Acquisition Corp.;IPO;False;2026-07-09;5,1;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;150000000.0;SPAC;seuil franchi
 FDMMU;Freedom Metals Acquisition Corp.;IPO;False;2026-07-08;5,1;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;275000000.0;SPAC;seuil franchi
-BCCQU;Bleichroeder Acquisition Corp. III;IPO;False;2026-07-07;5,1;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;300000000.0;SPAC;seuil franchi
+BCCQU;Bleichroeder Acquisition Corp. III;IPO;False;2026-07-07;5,2;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;300000000.0;SPAC;seuil franchi
 VIIU;Viking Acquisition Corp. II;IPO;False;2026-07-02;5,3;NYSE;;10.0;;;;;;;;;;;;True;;;;;200000000.0;SPAC;seuil franchi
 MIACU;Meridian3 Industrials Acquisition Corp;IPO;False;2026-07-02;5,3;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;175000000.0;SPAC;seuil franchi
-OSPRU;Osprey Acquisition Corp. III;IPO;False;2026-07-01;5,3;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;261000000.0;SPAC;seuil franchi
+OSPRU;Osprey Acquisition Corp. III;IPO;False;2026-07-01;5,4;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;261000000.0;SPAC;seuil franchi
 AAC'U;Ares Acquisition Corp III;IPO;False;2026-06-30;5,4;NYSE;;10.0;;;;;;;;;;;;True;;;;;345000000.0;SPAC;seuil franchi
-CGCFU;Cartesian Growth Corp IV;IPO;False;2026-06-25;5,5;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;250000000.0;SPAC;seuil franchi
-FWACU;Futurewave Acquisition Corp;IPO;False;2026-06-25;5,5;NASDAQ Capital;;10.0;;;;;;;;;;;;True;;;;;75000000.0;SPAC;seuil franchi
-ALPXU;Alpex Acquisition Corp;IPO;False;2026-06-25;5,5;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;100000000.0;SPAC;seuil franchi
+CGCFU;Cartesian Growth Corp IV;IPO;False;2026-06-25;5,6;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;250000000.0;SPAC;seuil franchi
+FWACU;Futurewave Acquisition Corp;IPO;False;2026-06-25;5,6;NASDAQ Capital;;10.0;;;;;;;;;;;;True;;;;;75000000.0;SPAC;seuil franchi
+ALPXU;Alpex Acquisition Corp;IPO;False;2026-06-25;5,6;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;100000000.0;SPAC;seuil franchi
 GHXIU;Gores Holdings XI, Inc.;IPO;False;2026-06-23;5,6;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;312000000.0;SPAC;seuil franchi
-WLCOU;Wilco 63 Corp;IPO;False;2026-06-18;5,7;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;200000000.0;SPAC;seuil franchi
-TVIVU;Texas Ventures Acquisition IV Corp;IPO;False;2026-06-18;5,7;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;150000000.0;SPAC;seuil franchi
+WLCOU;Wilco 63 Corp;IPO;False;2026-06-18;5,8;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;200000000.0;SPAC;seuil franchi
+TVIVU;Texas Ventures Acquisition IV Corp;IPO;False;2026-06-18;5,8;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;150000000.0;SPAC;seuil franchi
 YICCU;Yorkville International Capital Corp.;IPO;False;2026-06-16;5,8;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;200000000.0;SPAC;seuil franchi
 JABRU;JAB Acquisition Corp I;IPO;False;2026-06-10;6,0;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;150000000.0;SPAC;seuil franchi
 SHOTU;RMG ML Sports Holdings;IPO;False;2026-06-10;6,0;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;200000000.0;SPAC;seuil franchi
-ISNRU;Snow Rothschild Acquisition Corp.;IPO;False;2026-06-09;6,0;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;200000000.0;SPAC;seuil franchi
-OCACU;Ocean Capital Acquisition Corp;IPO;False;2026-06-09;6,0;NYSE;;10.0;;;;;;;;;;;;True;;;;;100000000.0;SPAC;seuil franchi
+ISNRU;Snow Rothschild Acquisition Corp.;IPO;False;2026-06-09;6,1;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;200000000.0;SPAC;seuil franchi
+OCACU;Ocean Capital Acquisition Corp;IPO;False;2026-06-09;6,1;NYSE;;10.0;;;;;;;;;;;;True;;;;;100000000.0;SPAC;seuil franchi
 FTRAU;FutureCorp Space Acquisition 1;IPO;False;2026-06-05;6,2;NYSE;;10.0;;;;;;;;;;;;True;;;;;200000000.0;SPAC;seuil franchi
 LTGRU;Long Table Growth Corp.;IPO;False;2026-06-04;6,2;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;150000000.0;SPAC;seuil franchi
 IPVVU;InterPrivate Investment Partners V, Inc.;IPO;False;2026-06-04;6,2;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;175000000.0;SPAC;seuil franchi
-KEYYU;Keystone Acquisition Corp.;IPO;False;2026-06-03;6,2;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;250000000.0;SPAC;seuil franchi
-APMCU;AmperCap Acquisition Co;IPO;False;2026-06-03;6,2;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;125000000.0;SPAC;seuil franchi
-AESPU;Aeon Acquisition I Corp.;IPO;False;2026-06-03;6,2;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;125000000.0;SPAC;seuil franchi
+KEYYU;Keystone Acquisition Corp.;IPO;False;2026-06-03;6,3;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;250000000.0;SPAC;seuil franchi
+APMCU;AmperCap Acquisition Co;IPO;False;2026-06-03;6,3;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;125000000.0;SPAC;seuil franchi
+AESPU;Aeon Acquisition I Corp.;IPO;False;2026-06-03;6,3;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;125000000.0;SPAC;seuil franchi
 BIDWU;Tribeca Strategic Acquisition Corp.;IPO;False;2026-05-29;6,4;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;140000000.0;SPAC;seuil franchi
 DGACU;DISCIPLINED GROWTH ACQUISITION Corp;IPO;False;2026-05-27;6,5;NYSE;;10.0;;;;;;;;;;;;True;;;;;150000000.0;SPAC;seuil franchi
-FXACU;FortuneX Acquisition Corp;IPO;False;2026-05-22;6,6;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;75000000.0;SPAC;seuil franchi
-PECEU;Peace Acquisition Corp.;IPO;False;2026-05-22;6,6;NASDAQ Capital;;10.0;;;;;;;;;;;;True;;;;;60000000.0;SPAC;seuil franchi
-BRKHU;BurTech Acquisition Corp II;IPO;False;2026-05-22;6,6;NASDAQ Capital;;10.0;;;;;;;;;;;;True;;;;;80000000.0;SPAC;seuil franchi
-CNXU;Conexeu Sciences Inc.;IPO;False;2026-05-21;6,7;NASDAQ Capital;;;13,07;1,42;2026-12-10;;-89,1;-36,1;-68,2;-91,6;False;non;False;False;;;;;;ok;seuil franchi
+FXACU;FortuneX Acquisition Corp;IPO;False;2026-05-22;6,7;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;75000000.0;SPAC;seuil franchi
+PECEU;Peace Acquisition Corp.;IPO;False;2026-05-22;6,7;NASDAQ Capital;;10.0;;;;;;;;;;;;True;;;;;60000000.0;SPAC;seuil franchi
+BRKHU;BurTech Acquisition Corp II;IPO;False;2026-05-22;6,7;NASDAQ Capital;;10.0;;;;;;;;;;;;True;;;;;80000000.0;SPAC;seuil franchi
+CNXU;Conexeu Sciences Inc.;IPO;False;2026-05-21;6,7;NASDAQ Capital;;;13,07;1,51;2026-12-11;;-88,4;-33,0;-69,7;-91,0;False;non;False;False;;;;;;ok;seuil franchi
 OHACU;Oceanhawk Acquisition Corp.;IPO;False;2026-05-21;6,7;NASDAQ Capital;;10.0;;;;;;;;;;;;True;;;;;160000000.0;SPAC;seuil franchi
 APURU;Aperture AC;IPO;False;2026-05-21;6,7;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;90000000.0;SPAC;seuil franchi
-AMSS;AMASS BRANDS;IPO;False;2026-05-20;6,7;NASDAQ Global;;;11,35;0,13;2026-12-10;;-98,9;-50,0;-81,7;-98,9;False;non;False;False;;;;;;ok;seuil franchi
-AMAN;Amanat Acquisition Corp.;IPO;False;2026-05-19;6,7;NASDAQ Capital;;10.0;;;;;;;;;;;;True;;;;;75000000.0;SPAC;seuil franchi
+AMSS;AMASS BRANDS;IPO;False;2026-05-20;6,7;NASDAQ Global;;;11,35;0,12;2026-12-11;;-98,9;-52,2;-82,7;-98,9;False;non;False;False;;;;;;ok;seuil franchi
+AMAN;Amanat Acquisition Corp.;IPO;False;2026-05-19;6,8;NASDAQ Capital;;10.0;;;;;;;;;;;;True;;;;;75000000.0;SPAC;seuil franchi
 PTACU;Patriot Acquisition Corp./CI;IPO;False;2026-05-15;6,9;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;160000000.0;SPAC;seuil franchi
 IDACU;Iron Dome Acquisition I Corp.;IPO;False;2026-05-15;6,9;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;150000000.0;SPAC;seuil franchi
 ETSSU;Energy Transition Special Opportunities;IPO;False;2026-05-15;6,9;NYSE;;10.0;;;;;;;;;;;;True;;;;;150000000.0;SPAC;seuil franchi
 GUACU;Berto Acquisition Corp. II;IPO;False;2026-05-15;6,9;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;274000000.0;SPAC;seuil franchi
-AIAI;AIAI Holdings Corp;IPO;False;2026-05-14;6,9;NASDAQ Global;;;15,09;0,38;2026-12-10;;-97,5;-59,8;-88,6;-97,9;False;non;False;False;;;;;;ok;seuil franchi
+AIAI;AIAI Holdings Corp;IPO;False;2026-05-14;6,9;NASDAQ Global;;;15,09;0,4;2026-12-11;;-97,3;-65,1;-88,2;-97,8;False;non;False;False;;;;;;ok;seuil franchi
 GSRVU;GSR V Acquisition Corp.;IPO;False;2026-05-14;6,9;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;200000000.0;SPAC;seuil franchi
-BREZU;Breeze Acquisition Corp. II;IPO;False;2026-05-13;6,9;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;125000000.0;SPAC;seuil franchi
+BREZU;Breeze Acquisition Corp. II;IPO;False;2026-05-13;7,0;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;125000000.0;SPAC;seuil franchi
 OTAIU;Starlink AI Acquisition Corp;IPO;False;2026-05-08;7,1;NYSE;;10.0;;;;;;;;;;;;True;;;;;100000000.0;SPAC;seuil franchi
-SAGUU;Shreya Acquisition Group;IPO;False;2026-05-07;7,1;NYSE;;10.0;;;;;;;;;;;;True;;;;;100000000.0;SPAC;seuil franchi
+SAGUU;Shreya Acquisition Group;IPO;False;2026-05-07;7,2;NYSE;;10.0;;;;;;;;;;;;True;;;;;100000000.0;SPAC;seuil franchi
 VECAU;Vernal Capital Acquisition Corp.;IPO;False;2026-05-06;7,2;NYSE;;10.0;;;;;;;;;;;;True;;;;;100000000.0;SPAC;seuil franchi
-MTNEU;CH4 Natural Solutions Corp;IPO;False;2026-05-01;7,3;NYSE;;10.0;;;;;;;;;;;;True;;;;;200000000.0;SPAC;seuil franchi
-QLEPU;Quantum Leap Acquisition Corp;IPO;False;2026-05-01;7,3;NYSE;;10.0;;;;;;;;;;;;True;;;;;200000000.0;SPAC;seuil franchi
+MTNEU;CH4 Natural Solutions Corp;IPO;False;2026-05-01;7,4;NYSE;;10.0;;;;;;;;;;;;True;;;;;200000000.0;SPAC;seuil franchi
+QLEPU;Quantum Leap Acquisition Corp;IPO;False;2026-05-01;7,4;NYSE;;10.0;;;;;;;;;;;;True;;;;;200000000.0;SPAC;seuil franchi
 MCAHU;Mountain Crest Acquisition 6 Corp.;IPO;False;2026-04-30;7,4;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;60000000.0;SPAC;seuil franchi
 GCGRU;General Catalyst Global Resilience Merger Corp.;IPO;False;2026-04-30;7,4;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;350000000.0;SPAC;seuil franchi
 RREVU;RRE Ventures Acquisition Corp.;IPO;False;2026-04-30;7,4;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;250000000.0;SPAC;seuil franchi
@@ -442,142 +442,142 @@ ARCLU;ARC Group Acquisition I Corp.;IPO;False;2026-04-30;7,4;NASDAQ Global;;10.0
 WENCU;West Enclave Merger Corp.;IPO;False;2026-04-30;7,4;NYSE;;10.0;;;;;;;;;;;;True;;;;;100000000.0;SPAC;seuil franchi
 FTHAU;Forefront Tech Holdings Acquisition Corp;IPO;False;2026-04-30;7,4;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;100000000.0;SPAC;seuil franchi
 CAIIU;Collective Acquisition Corp. II;IPO;False;2026-04-29;7,4;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;220000000.0;SPAC;seuil franchi
-CXIIU;Churchill Capital Corp XII;IPO;False;2026-04-28;7,4;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;360000000.0;SPAC;seuil franchi
-IACQU;Irenic Acquisition Corp.;IPO;False;2026-04-28;7,4;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;220000000.0;SPAC;seuil franchi
-PLUNU;Plutonian Acquisition Corp. II;IPO;False;2026-04-28;7,4;NYSE;;10.0;;;;;;;;;;;;True;;;;;100000000.0;SPAC;seuil franchi
-LABT;Lakewood-Amedex Biotherapeutics Inc.;IPO;False;2026-04-23;7,6;NASDAQ Capital;;;1517,54;3,26;2026-12-10;;-99,8;-55,8;-91,6;-99,8;False;non;False;False;;;;;;ok;seuil franchi
+CXIIU;Churchill Capital Corp XII;IPO;False;2026-04-28;7,5;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;360000000.0;SPAC;seuil franchi
+IACQU;Irenic Acquisition Corp.;IPO;False;2026-04-28;7,5;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;220000000.0;SPAC;seuil franchi
+PLUNU;Plutonian Acquisition Corp. II;IPO;False;2026-04-28;7,5;NYSE;;10.0;;;;;;;;;;;;True;;;;;100000000.0;SPAC;seuil franchi
+LABT;Lakewood-Amedex Biotherapeutics Inc.;IPO;False;2026-04-23;7,6;NASDAQ Capital;;;1517,54;3,35;2026-12-11;;-99,8;-52,3;-91,0;-99,8;False;non;False;False;;;;;;ok;seuil franchi
 JATT;JATT II Acquisition Corp.;IPO;False;2026-04-17;7,8;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;60000000.0;SPAC;seuil franchi
 NHIVU;NewHold Investment Corp IV;IPO;False;2026-04-15;7,9;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;175000000.0;SPAC;seuil franchi
 QREDU;QuasarEdge Acquisition Corp;IPO;False;2026-04-15;7,9;NYSE;;10.0;;;;;;;;;;;;True;;;;;100000000.0;SPAC;seuil franchi
 MYXXU;Maywood Acquisition Corp. 2;IPO;False;2026-04-14;7,9;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;100000000.0;SPAC;seuil franchi
-TMCR;Metals Royalty Co Inc.;IPO;False;2026-04-08;8,1;NASDAQ Capital;;;14,0;1,75;2026-12-10;;-87,5;-6,9;-69,0;-88,9;False;non;False;False;;;;;;ok;seuil franchi
+TMCR;Metals Royalty Co Inc.;IPO;False;2026-04-08;8,1;NASDAQ Capital;;;14,0;1,4;2026-12-11;;-90,0;-27,1;-73,3;-91,1;False;non;False;False;;;;;;ok;seuil franchi
 AACPU;Apogee Acquisition Corp;IPO;False;2026-04-07;8,1;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;150000000.0;SPAC;seuil franchi
 ACGCU;ACP Holdings Acquisition Corp.;IPO;False;2026-04-07;8,1;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;200000000.0;SPAC;seuil franchi
-KPETU;KPET Ultra Paceline Corp;IPO;False;2026-03-31;8,3;NYSE;;10.0;;;;;;;;;;;;True;;;;;200000000.0;SPAC;seuil franchi
+KPETU;KPET Ultra Paceline Corp;IPO;False;2026-03-31;8,4;NYSE;;10.0;;;;;;;;;;;;True;;;;;200000000.0;SPAC;seuil franchi
 FMACU;Future Money Acquisition Corp;IPO;False;2026-03-27;8,5;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;100000000.0;SPAC;seuil franchi
 IPFXU;Inflection Point Acquisition Corp. VI;IPO;False;2026-03-27;8,5;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;220000000.0;SPAC;seuil franchi
 QADRU;QDRO Acquisition Corp.;IPO;False;2026-03-27;8,5;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;200000000.0;SPAC;seuil franchi
 BWIVU;Blue Water Acquisition Corp. IV;IPO;False;2026-03-20;8,7;NYSE;;10.0;;;;;;;;;;;;True;;;;;125000000.0;SPAC;absent v1
-BHAVU;BHAV Acquisition Corp;IPO;False;2026-03-19;8,7;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;100000000.0;SPAC;absent v1
-PONOU;Pono Capital Four, Inc.;IPO;False;2026-03-13;8,9;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;120000000.0;SPAC;absent v1
+BHAVU;BHAV Acquisition Corp;IPO;False;2026-03-19;8,8;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;100000000.0;SPAC;absent v1
+PONOU;Pono Capital Four, Inc.;IPO;False;2026-03-13;9,0;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;120000000.0;SPAC;absent v1
 MTALU;Metals Acquisition Corp. II;IPO;False;2026-03-12;9,0;NYSE;;10.0;;;;;;;;;;;;True;;;;;200000000.0;SPAC;absent v1
 SUMAU;SUMA Acquisition Corp;IPO;False;2026-03-11;9,0;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;150000000.0;SPAC;absent v1
-CAST;Freecast, Inc.;IPO;False;2026-03-10;9,0;NASDAQ Global;;;9,13;0,83;2026-12-10;;-91,0;-40,2;-41,4;-91,6;False;non;False;False;;;;;;ok;absent v1
-GLEDU;GalaxyEdge Acquisition Corp;IPO;False;2026-03-04;9,2;NYSE;;10.0;;;;;;;;;;;;True;;;;;100000000.0;SPAC;absent v1
-KCACU;Kensington Capital Acquisition Corp. VI;IPO;False;2026-03-04;9,2;NYSE;;10.0;;;;;;;;;;;;True;;;;;200000000.0;SPAC;absent v1
+CAST;Freecast, Inc.;IPO;False;2026-03-10;9,1;NASDAQ Global;;;9,13;0,74;2026-12-11;;-91,9;-40,3;-44,8;-92,5;False;non;False;False;;;;;;ok;absent v1
+GLEDU;GalaxyEdge Acquisition Corp;IPO;False;2026-03-04;9,3;NYSE;;10.0;;;;;;;;;;;;True;;;;;100000000.0;SPAC;absent v1
+KCACU;Kensington Capital Acquisition Corp. VI;IPO;False;2026-03-04;9,3;NYSE;;10.0;;;;;;;;;;;;True;;;;;200000000.0;SPAC;absent v1
 ILLUU;Illumination Acquisition Corp. I;IPO;False;2026-02-27;9,4;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;200000000.0;SPAC;absent v1
-TRADU;APEX Tech Acquisition Inc.;IPO;False;2026-02-26;9,4;NYSE;;10.0;;;;;;;;;;;;True;;;;;100000000.0;SPAC;absent v1
-TRGSU;TRG Latin America Acquisitions Corp.;IPO;False;2026-02-26;9,4;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;200000000.0;SPAC;absent v1
-FVAV;Fortress Value Acquisition Corp. V;IPO;False;2026-02-26;9,4;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;250000000.0;SPAC;
+TRADU;APEX Tech Acquisition Inc.;IPO;False;2026-02-26;9,5;NYSE;;10.0;;;;;;;;;;;;True;;;;;100000000.0;SPAC;absent v1
+TRGSU;TRG Latin America Acquisitions Corp.;IPO;False;2026-02-26;9,5;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;200000000.0;SPAC;absent v1
+FVAV;Fortress Value Acquisition Corp. V;IPO;False;2026-02-26;9,5;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;250000000.0;SPAC;
 MZYXU;MOZAYYX Acquisition Corp.;IPO;False;2026-02-25;9,5;NYSE;;10.0;;;;;;;;;;;;True;;;;;261000000.0;SPAC;absent v1
 CTAAU;Clearthink 1 Acquisition Corp.;IPO;False;2026-02-24;9,5;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;125000000.0;SPAC;absent v1
 AACOU;Abony Acquisition Corp. I;IPO;False;2026-02-19;9,7;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;200000000.0;SPAC;absent v1
 ACAAU;Averin Capital Acquisition Corp.;IPO;False;2026-02-19;9,7;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;250000000.0;SPAC;absent v1
 PALOU;PALOMA ACQUISITION CORP I;IPO;False;2026-02-19;9,7;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;150000000.0;SPAC;absent v1
-AIDX;20/20 Biolabs, Inc.;IPO;False;2026-02-19;9,7;NASDAQ Capital;;;23,85;0,17;2026-12-10;;-99,3;-16,9;-70,3;-99,3;False;non;False;False;;;;;;ok;absent v1
+AIDX;20/20 Biolabs, Inc.;IPO;False;2026-02-19;9,7;NASDAQ Capital;;;23,85;0,17;2026-12-11;;-99,3;-22,8;-67,3;-99,3;False;non;False;False;;;;;;ok;absent v1
 AACIU;Armada Acquisition Corp. III;IPO;False;2026-02-18;9,7;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;225000000.0;SPAC;absent v1
 RFAMU;RF Acquisition Corp III;IPO;False;2026-02-13;9,9;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;100000000.0;SPAC;absent v1
 WLIIU;Willow Lane Acquisition Corp. II;IPO;False;2026-02-13;9,9;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;125000000.0;SPAC;absent v1
 PAACU;Proem Acquisition Corp. I;IPO;False;2026-02-12;9,9;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;130000000.0;SPAC;absent v1
 XFLHU;XFLH Capital Corp;IPO;False;2026-02-12;9,9;NYSE;;10.0;;;;;;;;;;;;True;;;;;100000000.0;SPAC;absent v1
 HACQU;HCM IV Acquisition Corp.;IPO;False;2026-02-12;9,9;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;250000000.0;SPAC;absent v1
-BRAI;Braiin Ltd;IPO;False;2026-02-12;9,9;NASDAQ Global;;;14,84;1,2;2026-12-10;;-91,9;-32,6;-78,9;-91,9;False;non;False;False;;;;;;ok;absent v1
-DBCAU;D. Boral Acquisition I Corp.;IPO;False;2026-02-11;9,9;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;250000000.0;SPAC;absent v1
-IACOU;Idea Acquisition Corp.;IPO;False;2026-02-11;9,9;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;350000000.0;SPAC;absent v1
-CMIIU;Inflection Point Acquisition Corp. VII;IPO;False;2026-02-11;9,9;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;200000000.0;SPAC;absent v1
-TMTSU;Spartacus Acquisition Corp. II;IPO;False;2026-02-11;9,9;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;200000000.0;SPAC;absent v1
+BRAI;Braiin Ltd;IPO;False;2026-02-12;9,9;NASDAQ Global;;;14,84;1,13;2026-12-11;;-92,4;-42,4;-79,5;-92,4;False;non;False;False;;;;;;ok;absent v1
+DBCAU;D. Boral Acquisition I Corp.;IPO;False;2026-02-11;10,0;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;250000000.0;SPAC;absent v1
+IACOU;Idea Acquisition Corp.;IPO;False;2026-02-11;10,0;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;350000000.0;SPAC;absent v1
+CMIIU;Inflection Point Acquisition Corp. VII;IPO;False;2026-02-11;10,0;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;200000000.0;SPAC;absent v1
+TMTSU;Spartacus Acquisition Corp. II;IPO;False;2026-02-11;10,0;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;200000000.0;SPAC;absent v1
 SVIVU;Spring Valley Acquisition Corp. IV;IPO;False;2026-02-10;10,0;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;200000000.0;SPAC;absent v1
 CAQUU;Cambridge Acquisition Corp.;IPO;False;2026-02-06;10,1;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;200000000.0;SPAC;absent v1
 SSACU;SPACSphere Acquisition Corp.;IPO;False;2026-02-06;10,1;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;150000000.0;SPAC;absent v1
-HCICU;Hennessy Capital Investment Corp. VIII;IPO;False;2026-02-05;10,1;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;210000000.0;SPAC;absent v1
-OBAI;Our Bond, Inc.;IPO;False;2026-02-04;10,2;NASDAQ Global;;;660,0;0,24;2026-12-10;;-100,0;-85,1;-96,4;-100,0;False;non;False;False;;;;;;ok;absent v1
+HCICU;Hennessy Capital Investment Corp. VIII;IPO;False;2026-02-05;10,2;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;210000000.0;SPAC;absent v1
+OBAI;Our Bond, Inc.;IPO;False;2026-02-04;10,2;NASDAQ Global;;;660,0;0,19;2026-12-11;;-100,0;-88,6;-97,0;-100,0;False;non;False;False;;;;;;ok;absent v1
 CLBRU;Colombier Acquisition Corp. III;IPO;False;2026-02-04;10,2;NYSE;;10.0;;;;;;;;;;;;True;;;;;260000000.0;SPAC;absent v1
 IRABU;Iris Acquisition Corp II;IPO;False;2026-02-03;10,2;NYSE;;10.0;;;;;;;;;;;;True;;;;;150000000.0;SPAC;absent v1
-PLYX;Polaryx Therapeutics, Inc.;IPO;False;2026-02-02;10,2;NASDAQ Capital;;;35,0;1,7;2026-12-10;;-95,1;-9,1;-15,4;-95,1;False;non;False;False;;;;;;ok;absent v1
+PLYX;Polaryx Therapeutics, Inc.;IPO;False;2026-02-02;10,2;NASDAQ Capital;;;35,0;1,73;2026-12-11;;-95,1;-11,3;-14,4;-95,1;False;non;False;False;;;;;;ok;absent v1
 WPACU;White Pearl Acquisition Corp.;IPO;False;2026-02-02;10,2;NYSE;;10.0;;;;;;;;;;;;True;;;;;100000000.0;SPAC;absent v1
 MEVOU;M Evo Global Acquisition Corp II;IPO;False;2026-01-30;10,3;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;270000000.0;SPAC;absent v1
 MUZEU;Muzero Acquisition Corp;IPO;False;2026-01-30;10,3;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;175000000.0;SPAC;absent v1
 NBRGU;Newbridge Acquisition Ltd;IPO;False;2026-01-30;10,3;NASDAQ Capital;;10.0;;;;;;;;;;;;True;;;;;50000000.0;SPAC;absent v1
-VHUB;VenHub Global, Inc.;IPO;False;2026-01-30;10,3;NASDAQ Global;;;6,42;0,16;2026-12-10;;-97,6;-29,5;-83,1;-98,1;False;non;False;False;;;;;;ok;absent v1
-KTWOU;K2 Capital Acquisition Corp;IPO;False;2026-01-29;10,3;NYSE;;10.0;;;;;;;;;;;;True;;;;;120000000.0;SPAC;absent v1
-XSLLU;Xsolla SPAC 1;IPO;False;2026-01-29;10,3;NASDAQ;;10.0;;;;;;;;;;;;True;;;;;200000000.0;SPAC;absent v1
-UACU;United Acquisition Corp. I;IPO;False;2026-01-29;10,3;NYSE MKT;;10.0;;;;;;;;;;;;True;;;;;100000000.0;SPAC;absent v1
+VHUB;VenHub Global, Inc.;IPO;False;2026-01-30;10,3;NASDAQ Global;;;6,42;0,15;2026-12-11;;-97,7;-33,0;-82,7;-98,2;False;non;False;False;;;;;;ok;absent v1
+KTWOU;K2 Capital Acquisition Corp;IPO;False;2026-01-29;10,4;NYSE;;10.0;;;;;;;;;;;;True;;;;;120000000.0;SPAC;absent v1
+XSLLU;Xsolla SPAC 1;IPO;False;2026-01-29;10,4;NASDAQ;;10.0;;;;;;;;;;;;True;;;;;200000000.0;SPAC;absent v1
+UACU;United Acquisition Corp. I;IPO;False;2026-01-29;10,4;NYSE MKT;;10.0;;;;;;;;;;;;True;;;;;100000000.0;SPAC;absent v1
 SAAQU;Space Asset Acquisition Corp.;IPO;False;2026-01-28;10,4;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;200000000.0;SPAC;absent v1
 KRAQU;KRAKacquisition Corp;IPO;False;2026-01-28;10,4;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;300000000.0;SPAC;absent v1
 GIXXU;GigCapital9 Corp.;IPO;False;2026-01-27;10,4;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;220000000.0;SPAC;absent v1
 MLAAU;Mountain Lake Acquisition Corp. II;IPO;False;2026-01-27;10,4;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;313200000.0;SPAC;absent v1
-VTIX;Virtuix Holdings Inc.;IPO;False;2026-01-27;10,4;NASDAQ Global;;;24,39;0,34;2026-12-10;;-98,6;-39,2;-66,6;-98,6;False;non;False;False;;;;;;ok;absent v1
-PTORU;Praetorian Acquisition Corp.;IPO;False;2026-01-23;10,5;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;220000000.0;SPAC;absent v1
-LEGOU;Legato Merger Corp. IV;IPO;False;2026-01-23;10,5;NYSE MKT;;10.0;;;;;;;;;;;;True;;;;;200000000.0;SPAC;absent v1
-ARCIU;Archimedes Tech SPAC Partners III Co.;IPO;False;2026-01-23;10,5;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;240000000.0;SPAC;absent v1
-HLXC;Helix Acquisition Corp. III;IPO;False;2026-01-23;10,5;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;150000000.0;SPAC;absent v1
+VTIX;Virtuix Holdings Inc.;IPO;False;2026-01-27;10,4;NASDAQ Global;;;24,39;0,33;2026-12-11;;-98,6;-47,4;-68,5;-98,6;False;non;False;False;;;;;;ok;absent v1
+PTORU;Praetorian Acquisition Corp.;IPO;False;2026-01-23;10,6;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;220000000.0;SPAC;absent v1
+LEGOU;Legato Merger Corp. IV;IPO;False;2026-01-23;10,6;NYSE MKT;;10.0;;;;;;;;;;;;True;;;;;200000000.0;SPAC;absent v1
+ARCIU;Archimedes Tech SPAC Partners III Co.;IPO;False;2026-01-23;10,6;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;240000000.0;SPAC;absent v1
+HLXC;Helix Acquisition Corp. III;IPO;False;2026-01-23;10,6;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;150000000.0;SPAC;absent v1
 ALOVU;Aldabra 4 Liquidity Opportunity Vehicle, Inc.;IPO;False;2026-01-22;10,6;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;261000000.0;SPAC;absent v1
 XCBEU;X3 Acquisition Corp. Ltd.;IPO;False;2026-01-21;10,6;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;200000000.0;SPAC;absent v1
 FGIIU;FG Imperii Acquisition Corp.;IPO;False;2026-01-16;10,8;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;200000000.0;SPAC;absent v1
 IEAGU;Infinite Eagle Acquisition Corp.;IPO;False;2026-01-16;10,8;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;300000000.0;SPAC;absent v1
-OIMAU;OneIM Acquisition Corp.;IPO;False;2026-01-14;10,8;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;250000000.0;SPAC;absent v1
+OIMAU;OneIM Acquisition Corp.;IPO;False;2026-01-14;10,9;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;250000000.0;SPAC;absent v1
 ZKPU;Lafayette Digital Acquisition Corp. I;IPO;False;2026-01-09;11,0;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;250000000.0;SPAC;absent v1
-BBCQU;Bleichroeder Acquisition Corp. II;IPO;False;2026-01-08;11,0;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;250000000.0;SPAC;absent v1
+BBCQU;Bleichroeder Acquisition Corp. II;IPO;False;2026-01-08;11,1;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;250000000.0;SPAC;absent v1
 SORNU;Soren Acquisition Corp.;IPO;False;2026-01-07;11,1;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;220000000.0;SPAC;absent v1
 ARTCU;Art Technology Acquisition Corp.;IPO;False;2026-01-06;11,1;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;220000000.0;SPAC;absent v1
 BIIIU;Black Spade Acquisition III Co;IPO;False;2026-01-06;11,1;NYSE;;10.0;;;;;;;;;;;;True;;;;;150000000.0;SPAC;absent v1
 SVAQU;Silicon Valley Acquisition Corp.;IPO;False;2025-12-23;11,6;NASDAQ;;10.0;;;;;;;;;;;;True;;;;;200000000.0;SPAC;absent v1
 SCPQU;Social Commerce Partners Corp;IPO;False;2025-12-23;11,6;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;100000000.0;SPAC;absent v1
 BEBEU;TGE Value Creative Solutions Corp;IPO;False;2025-12-19;11,7;NYSE;;10.0;;;;;;;;;;;;True;;;;;150000000.0;SPAC;absent v1
-ADACU;American Drive Acquisition Co;IPO;False;2025-12-18;11,7;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;200000000.0;SPAC;absent v1
-VHCPU;Vine Hill Capital Investment Corp. II;IPO;False;2025-12-18;11,7;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;200000000.0;SPAC;absent v1
-LPCVU;Launchpad Cadenza Acquisition Corp I;IPO;False;2025-12-18;11,7;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;200000000.0;SPAC;absent v1
+ADACU;American Drive Acquisition Co;IPO;False;2025-12-18;11,8;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;200000000.0;SPAC;absent v1
+VHCPU;Vine Hill Capital Investment Corp. II;IPO;False;2025-12-18;11,8;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;200000000.0;SPAC;absent v1
+LPCVU;Launchpad Cadenza Acquisition Corp I;IPO;False;2025-12-18;11,8;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;200000000.0;SPAC;absent v1
 CCXIU;Churchill Capital Corp XI;IPO;False;2025-12-17;11,8;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;360000000.0;SPAC;absent v1
 IRHOU;Iron Horse Acquisition II Corp.;IPO;False;2025-12-17;11,8;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;200000000.0;SPAC;absent v1
 CRANU;Crane Harbor Acquisition Corp. II;IPO;False;2025-12-16;11,8;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;300000000.0;SPAC;absent v1
-ITHAU;ITHAX Acquisition Corp III;IPO;False;2025-12-12;11,9;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;200000000.0;SPAC;absent v1
-TWLVU;Twelve Seas Investment Co III/Cayman;IPO;False;2025-12-12;11,9;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;150000000.0;SPAC;absent v1
+ITHAU;ITHAX Acquisition Corp III;IPO;False;2025-12-12;12,0;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;200000000.0;SPAC;absent v1
+TWLVU;Twelve Seas Investment Co III/Cayman;IPO;False;2025-12-12;12,0;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;150000000.0;SPAC;absent v1
 BLRKU;Bluerock Acquisition Corp.;IPO;False;2025-12-11;12,0;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;150000000.0;SPAC;absent v1
 KBONU;Karbon Capital Partners Corp.;IPO;False;2025-12-11;12,0;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;300000000.0;SPAC;absent v1
 JMG;JM Group Ltd;IPO;False;2025-12-10;12,0;NYSE MKT;;4.0;;;;;;;;;;;;False;;;;;15000000.0;pas de cours;
 MESHU;Meshflow Acquisition Corp;IPO;False;2025-12-10;12,0;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;300000000.0;SPAC;absent v1
-DSACU;Daedalus Special Acquisition Corp.;IPO;False;2025-12-09;12,0;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;225000000.0;SPAC;absent v1
+DSACU;Daedalus Special Acquisition Corp.;IPO;False;2025-12-09;12,1;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;225000000.0;SPAC;absent v1
 LFACU;Leapfrog Acquisition Corp;IPO;False;2025-12-05;12,2;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;125000000.0;SPAC;absent v1
 AEAQU;Activate Energy Acquisition Corp.;IPO;False;2025-12-04;12,2;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;200000000.0;SPAC;absent v1
 SAC'U;Safeguard Acquisition Corp.;IPO;False;2025-12-04;12,2;NYSE;;10.0;;;;;;;;;;;;True;;;;;200000000.0;SPAC;absent v1
 NWAXU;New America Acquisition I Corp.;IPO;False;2025-12-04;12,2;NYSE;;10.0;;;;;;;;;;;;True;;;;;300000000.0;SPAC;absent v1
-SBXEU;SilverBox Corp V;IPO;False;2025-12-03;12,2;NYSE;;10.0;;;;;;;;;;;;True;;;;;240000000.0;SPAC;absent v1
-GPACU;General Purpose Acquisition Corp.;IPO;False;2025-12-03;12,2;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;200000000.0;SPAC;absent v1
+SBXEU;SilverBox Corp V;IPO;False;2025-12-03;12,3;NYSE;;10.0;;;;;;;;;;;;True;;;;;240000000.0;SPAC;absent v1
+GPACU;General Purpose Acquisition Corp.;IPO;False;2025-12-03;12,3;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;200000000.0;SPAC;absent v1
 BIXIU;Bitcoin Infrastructure Acquisition Corp Ltd;IPO;False;2025-12-02;12,3;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;200000000.0;SPAC;absent v1
 SCIIU;SC II Acquisition Corp.;IPO;False;2025-11-26;12,5;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;150000000.0;SPAC;absent v1
 IGACU;Invest Green Acquisition Corp;IPO;False;2025-11-25;12,5;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;150000000.0;SPAC;absent v1
 HCACU;Hall Chadwick Acquisition Corp;IPO;False;2025-11-21;12,6;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;180000000.0;SPAC;absent v1
-WSHP;WeShop Holdings Ltd;IPO;False;2025-11-14;12,8;NASDAQ Capital;;;30,21;1,38;2026-12-10;;-95,4;-36,4;-73,7;-99,3;False;non;False;False;;;;;;ok;absent v1
+WSHP;WeShop Holdings Ltd;IPO;False;2025-11-14;12,9;NASDAQ Capital;;;30,21;1,29;2026-12-11;;-95,7;-44,4;-77,7;-99,4;False;non;False;False;;;;;;ok;absent v1
 ALUBU;Alussa Energy Acquisition Corp. II;IPO;False;2025-11-13;12,9;NYSE;;10.0;;;;;;;;;;;;True;;;;;250000000.0;SPAC;absent v1
 OTH;NextBoat Inc.;IPO;False;2025-11-13;12,9;NYSE MKT;;4.0;;;;;;;;;;;;False;;;;;15000000.0;pas de cours;absent v1
 BPACU;Blueport Acquisition Ltd;IPO;False;2025-11-12;12,9;NASDAQ Capital;;10.0;;;;;;;;;;;;True;;;;;50000000.0;SPAC;absent v1
-EVOXU;Evolution Global Acquisition Corp;IPO;False;2025-11-11;12,9;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;210000000.0;SPAC;absent v1
+EVOXU;Evolution Global Acquisition Corp;IPO;False;2025-11-11;13,0;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;210000000.0;SPAC;absent v1
 CRACU;Crown Reserve Acquisition Corp. I;IPO;False;2025-11-07;13,1;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;150000000.0;SPAC;absent v1
 TDWDU;Tailwind 2.0 Acquisition Corp.;IPO;False;2025-11-07;13,1;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;150000000.0;SPAC;absent v1
-MEHA;Functional Brands Inc.;IPO;False;2025-11-05;13,1;NASDAQ Capital;;;2,75;0,0;2026-12-09;;-99,9;-29,0;-44,3;-99,9;False;non;False;False;;;;;;ok;absent v1
+MEHA;Functional Brands Inc.;IPO;False;2025-11-05;13,2;NASDAQ Capital;;;2,75;0,0;2026-12-10;;-99,9;-20,7;-48,9;-99,9;False;non;False;False;;;;;;ok;absent v1
 WSTNU;Westin Acquisition Corp;IPO;False;2025-11-04;13,2;NASDAQ Capital;;10.0;;;;;;;;;;;;True;;;;;50000000.0;SPAC;absent v1
-NOMA;Nomadar Corp.;IPO;False;2025-10-31;13,3;NASDAQ Capital;;;11,5;1,41;2026-12-10;;-87,7;39,6;-2,8;-87,7;False;non;False;False;;;;;;ok;absent v1
+NOMA;Nomadar Corp.;IPO;False;2025-10-31;13,3;NASDAQ Capital;;;11,5;1,4;2026-12-10;;-87,8;38,6;-3,4;-87,8;False;non;False;False;;;;;;ok;absent v1
 VACIU;NorthStar Earth & Space Enterprises, Inc.;IPO;False;2025-10-31;13,3;NYSE;;10.0;;;;;;;;;;;;True;;;;;200000000.0;SPAC;absent v1
-DNMXU;Dynamix Corp III;IPO;False;2025-10-30;13,3;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;175000000.0;SPAC;absent v1
+DNMXU;Dynamix Corp III;IPO;False;2025-10-30;13,4;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;175000000.0;SPAC;absent v1
 DYORU;Insight Digital Partners II;IPO;False;2025-10-29;13,4;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;150000000.0;SPAC;absent v1
 APXTU;Apex Treasury Corp;IPO;False;2025-10-28;13,4;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;300000000.0;SPAC;absent v1
-LAFAU;LaFayette Acquisition Corp.;IPO;False;2025-10-24;13,5;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;100000000.0;SPAC;absent v1
+LAFAU;LaFayette Acquisition Corp.;IPO;False;2025-10-24;13,6;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;100000000.0;SPAC;absent v1
 HAVAU;Harvard Ave Acquisition Corp;IPO;False;2025-10-23;13,6;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;145000000.0;SPAC;absent v1
 MMTXU;Miluna Acquisition Corp;IPO;False;2025-10-23;13,6;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;60000000.0;SPAC;absent v1
 ALISU;Calisa Acquisition Corp;IPO;False;2025-10-22;13,6;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;60000000.0;SPAC;absent v1
-SEV;Aptera Motors Corp;IPO;False;2025-10-16;13,8;NASDAQ Capital;;;8,0;1,58;2026-12-10;;-80,2;-2,5;-30,1;-85,4;False;non;False;False;;;;;;ok;absent v1
-OWLS;OBOOK HOLDINGS INC.;IPO;False;2025-10-16;13,8;NASDAQ Global;;;55,55;1,32;2026-12-10;;-97,6;-40,5;-75,5;-97,6;False;non;False;False;;;;;;ok;absent v1
-TCGL;TechCreate Group Ltd.;IPO;False;2025-10-15;13,8;NYSE MKT;;4.0;;;;;;;;;;;;False;;;;;10200000.0;pas de cours;
-TTRX;Turn Therapeutics Inc.;IPO;False;2025-10-08;14,1;NASDAQ Global;;;7,0;6,89;2026-12-10;;-1,5;-30,5;-45,7;-55,1;False;non;False;False;;;;;;ok;absent v1
+SEV;Aptera Motors Corp;IPO;False;2025-10-16;13,8;NASDAQ Capital;;;8,0;1,62;2026-12-11;;-79,7;3,8;-26,0;-85,1;False;non;False;False;;;;;;ok;absent v1
+OWLS;OBOOK HOLDINGS INC.;IPO;False;2025-10-16;13,8;NASDAQ Global;;;55,55;1,21;2026-12-11;;-97,8;-45,0;-78,0;-97,8;False;non;False;False;;;;;;ok;absent v1
+TCGL;TechCreate Group Ltd.;IPO;False;2025-10-15;13,9;NYSE MKT;;4.0;;;;;;;;;;;;False;;;;;10200000.0;pas de cours;
+TTRX;Turn Therapeutics Inc.;IPO;False;2025-10-08;14,1;NASDAQ Global;;;7,0;6,53;2026-12-11;;-6,6;-38,2;-51,4;-57,4;False;non;False;False;;;;;;ok;absent v1
 LKSPU;Lake Superior Acquisition Corp;IPO;False;2025-10-07;14,1;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;100000000.0;SPAC;absent v1
-GIWWU;GigCapital8 Corp.;IPO;False;2025-10-06;14,1;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;220000000.0;SPAC;absent v1
-AIIAU;AI Infrastructure Acquisition Corp.;IPO;False;2025-10-03;14,2;NYSE;;10.0;;;;;;;;;;;;True;;;;;120000000.0;SPAC;absent v1
-RNGTU;Range Capital Acquisition Corp II;IPO;False;2025-10-03;14,2;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;200000000.0;SPAC;absent v1
+GIWWU;GigCapital8 Corp.;IPO;False;2025-10-06;14,2;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;220000000.0;SPAC;absent v1
+AIIAU;AI Infrastructure Acquisition Corp.;IPO;False;2025-10-03;14,3;NYSE;;10.0;;;;;;;;;;;;True;;;;;120000000.0;SPAC;absent v1
+RNGTU;Range Capital Acquisition Corp II;IPO;False;2025-10-03;14,3;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;200000000.0;SPAC;absent v1
 YCYU;AA Mission Acquisition Corp. II;IPO;False;2025-10-01;14,3;NYSE;;10.0;;;;;;;;;;;;True;;;;;100000000.0;SPAC;absent v1
 KRSPU;Rice Acquisition Corp 3;IPO;False;2025-10-01;14,3;NYSE;;10.0;;;;;;;;;;;;True;;;;;300000000.0;SPAC;absent v1
-APACU;StoneBridge Acquisition II Corp;IPO;False;2025-09-30;14,3;NASDAQ Capital;;10.0;;;;;;;;;;;;True;;;;;50000000.0;SPAC;absent v1
-BDCIU;BTC Development Corp.;IPO;False;2025-09-30;14,3;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;220000000.0;SPAC;absent v1
-BCSSU;Bain Capital GSS Investment Corp.;IPO;False;2025-09-30;14,3;NYSE;;10.0;;;;;;;;;;;;True;;;;;400000000.0;SPAC;absent v1
+APACU;StoneBridge Acquisition II Corp;IPO;False;2025-09-30;14,4;NASDAQ Capital;;10.0;;;;;;;;;;;;True;;;;;50000000.0;SPAC;absent v1
+BDCIU;BTC Development Corp.;IPO;False;2025-09-30;14,4;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;220000000.0;SPAC;absent v1
+BCSSU;Bain Capital GSS Investment Corp.;IPO;False;2025-09-30;14,4;NYSE;;10.0;;;;;;;;;;;;True;;;;;400000000.0;SPAC;absent v1
 AEXA;American Exceptionalism Acquisition Corp. A;IPO;False;2025-09-26;14,5;NYSE;;10.0;;;;;;;;;;;;True;;;;;300000000.0;SPAC;
 FCRSU;FutureCrest Acquisition Corp.;IPO;False;2025-09-26;14,5;NYSE;;10.0;;;;;;;;;;;;True;;;;;250000000.0;SPAC;absent v1
 DMIIU;Drugs Made In America Acquisition II Corp.;IPO;False;2025-09-25;14,5;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;500000000.0;SPAC;absent v1
@@ -590,21 +590,21 @@ BLZRU;Trailblazer Acquisition Corp.;IPO;False;2025-09-10;15,0;NASDAQ Global;;10.
 TLNCU;Talon Capital Corp.;IPO;False;2025-09-09;15,0;NASDAQ Capital;;10.0;;;;;;;;;;;;True;;;;;225000000.0;SPAC;absent v1
 GSRFU;GSR IV Acquisition Corp.;IPO;False;2025-09-04;15,2;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;200000000.0;SPAC;absent v1
 SVACU;General Fusion Group Ltd.;IPO;False;2025-09-04;15,2;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;200000000.0;SPAC;absent v1
-MBVIU;M3-Brigade Acquisition VI Corp.;IPO;False;2025-08-27;15,4;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;300000000.0;SPAC;absent v1
-KOYNU;CSLM Digital Asset Acquisition Corp III, Ltd;IPO;False;2025-08-27;15,4;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;200000000.0;SPAC;absent v1
-NUTR;NUSATRIP Inc;IPO;False;2025-08-15;15,8;NASDAQ Capital;;4.0;;;;;;;;;;;;False;;;;;15000000.0;pas de cours;
-HVMCU;Highview Merger Corp.;IPO;False;2025-08-12;15,9;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;200000000.0;SPAC;absent v1
-MKLYU;McKinley Acquisition Corp;IPO;False;2025-08-12;15,9;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;150000000.0;SPAC;absent v1
+MBVIU;M3-Brigade Acquisition VI Corp.;IPO;False;2025-08-27;15,5;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;300000000.0;SPAC;absent v1
+KOYNU;CSLM Digital Asset Acquisition Corp III, Ltd;IPO;False;2025-08-27;15,5;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;200000000.0;SPAC;absent v1
+NUTR;NUSATRIP Inc;IPO;False;2025-08-15;15,9;NASDAQ Capital;;4.0;;;;;;;;;;;;False;;;;;15000000.0;pas de cours;
+HVMCU;Highview Merger Corp.;IPO;False;2025-08-12;16,0;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;200000000.0;SPAC;absent v1
+MKLYU;McKinley Acquisition Corp;IPO;False;2025-08-12;16,0;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;150000000.0;SPAC;absent v1
 SSEAU;STARRY SEA ACQUISITION CORP;IPO;False;2025-08-08;16,1;NASDAQ Capital;;10.0;;;;;;;;;;;;True;;;;;50000000.0;SPAC;absent v1
-QUMSU;Quantumsphere Acquisition Corp;IPO;False;2025-08-06;16,1;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;72000000.0;SPAC;absent v1
+QUMSU;Quantumsphere Acquisition Corp;IPO;False;2025-08-06;16,2;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;72000000.0;SPAC;absent v1
 HCMAU;HCM III ACQUISITION CORP.;IPO;False;2025-08-01;16,3;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;220000000.0;SPAC;absent v1
-BCARU;EXASCALE LABS HOLDINGS INC.;IPO;False;2025-07-31;16,3;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;250000000.0;SPAC;absent v1
+BCARU;EXASCALE LABS HOLDINGS INC.;IPO;False;2025-07-31;16,4;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;250000000.0;SPAC;absent v1
 APADU;A Paradise Acquisition Corp.;IPO;False;2025-07-30;16,4;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;200000000.0;SPAC;absent v1
 MJID;Ping An Biomedical Co., Ltd.;IPO;False;2025-07-18;16,8;NASDAQ Capital;;6.0;;;;;;;;;;;;False;;;;;15000000.0;pas de cours;
 PAIIU;Pyrophyte Acquisition Corp. II;IPO;False;2025-07-17;16,8;NYSE;;10.0;;;;;;;;;;;;True;;;;;175000000.0;SPAC;absent v1
-SOCAU;Solarius Capital Acquisition Corp.;IPO;False;2025-07-16;16,8;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;150000000.0;SPAC;absent v1
+SOCAU;Solarius Capital Acquisition Corp.;IPO;False;2025-07-16;16,9;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;150000000.0;SPAC;absent v1
 SPEGU;Silver Pegasus Acquisition Corp.;IPO;False;2025-07-15;16,9;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;100000000.0;SPAC;absent v1
-GTERU;Globa Terra Acquisition Corp;IPO;False;2025-07-09;17,0;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;152170000.0;SPAC;absent v1
+GTERU;Globa Terra Acquisition Corp;IPO;False;2025-07-09;17,1;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;152170000.0;SPAC;absent v1
 EVACU;EQV Ventures Acquisition Corp. II;IPO;False;2025-07-02;17,3;NYSE;;10.0;;;;;;;;;;;;True;;;;;420000000.0;SPAC;absent v1
 ONCHU;1RT Acquisition Corp.;IPO;False;2025-07-02;17,3;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;150000000.0;SPAC;absent v1
 ORIQU;Origin Investment Corp I;IPO;False;2025-07-02;17,3;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;60000000.0;SPAC;absent v1
@@ -613,56 +613,56 @@ EMPG;Empro Group Inc.;IPO;False;2025-07-02;17,3;NASDAQ Capital;;4.0;;;;;;;;;;;;F
 INACU;Indigo Acquisition Corp.;IPO;False;2025-07-01;17,3;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;100000000.0;SPAC;absent v1
 CCIIU;Cohen Circle Acquisition Corp. II;IPO;False;2025-07-01;17,3;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;220000000.0;SPAC;absent v1
 NMPAU;NMP Acquisition Corp.;IPO;False;2025-07-01;17,3;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;100000000.0;SPAC;absent v1
-YORKU;Yorkville Acquisition Corp.;IPO;False;2025-06-27;17,4;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;150000000.0;SPAC;avant v1
-FIGXU;FIGX Capital Acquisition Corp.;IPO;False;2025-06-27;17,4;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;131000000.0;SPAC;avant v1
+YORKU;Yorkville Acquisition Corp.;IPO;False;2025-06-27;17,5;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;150000000.0;SPAC;avant v1
+FIGXU;FIGX Capital Acquisition Corp.;IPO;False;2025-06-27;17,5;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;131000000.0;SPAC;avant v1
 CAEP;Cantor Equity Partners III, Inc.;IPO;False;2025-06-26;17,5;NASDAQ Global;;10.0;;;;;;;;;;;;False;;;;;240000000.0;pas de cours;avant v1
 LWACU;LightWave Acquisition Corp.;IPO;False;2025-06-25;17,5;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;187500000.0;SPAC;avant v1
 OBAWU;Oxley Bridge Acquisition Ltd;IPO;False;2025-06-25;17,5;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;220000000.0;SPAC;avant v1
-AXINU;Axiom Intelligence Acquisition Corp 1;IPO;False;2025-06-18;17,7;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;175000000.0;SPAC;avant v1
-PACHU;Pioneer Acquisition I Corp;IPO;False;2025-06-18;17,7;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;220000000.0;SPAC;avant v1
+AXINU;Axiom Intelligence Acquisition Corp 1;IPO;False;2025-06-18;17,8;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;175000000.0;SPAC;avant v1
+PACHU;Pioneer Acquisition I Corp;IPO;False;2025-06-18;17,8;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;220000000.0;SPAC;avant v1
 BACCU;Blue Acquisition Corp/Cayman;IPO;False;2025-06-13;17,9;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;175000000.0;SPAC;avant v1
 BSAAU;BEST SPAC I Acquisition Corp.;IPO;False;2025-06-13;17,9;NASDAQ Capital;;10.0;;;;;;;;;;;;True;;;;;55000000.0;SPAC;avant v1
 BLUWU;Blue Water Acquisition Corp. III;IPO;False;2025-06-10;18,0;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;220000000.0;SPAC;avant v1
 PTNM;Pitanium Ltd;IPO;False;2025-05-30;18,4;NASDAQ Capital;;4.0;;;;;;;;;;;;False;;;;;7000000.0;pas de cours;avant v1
 WTGUU;Wintergreen Acquisition Corp.;IPO;False;2025-05-29;18,4;NASDAQ Capital;;10.0;;;;;;;;;;;;True;;;;;50000000.0;SPAC;avant v1
 JENAU;JENA ACQUISITION Corp II;IPO;False;2025-05-29;18,4;NYSE;;10.0;;;;;;;;;;;;True;;;;;200000000.0;SPAC;avant v1
-KCHVU;Kochav Defense Acquisition Corp.;IPO;False;2025-05-28;18,4;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;220000000.0;SPAC;avant v1
-CHPGU;ChampionsGate Acquisition Corp;IPO;False;2025-05-28;18,4;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;65000000.0;SPAC;avant v1
+KCHVU;Kochav Defense Acquisition Corp.;IPO;False;2025-05-28;18,5;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;220000000.0;SPAC;avant v1
+CHPGU;ChampionsGate Acquisition Corp;IPO;False;2025-05-28;18,5;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;65000000.0;SPAC;avant v1
 PELIU;Pelican Acquisition Corp;IPO;False;2025-05-23;18,6;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;75000000.0;SPAC;avant v1
 CRAQU;Cal Redwood Acquisition Corp.;IPO;False;2025-05-23;18,6;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;200000000.0;SPAC;avant v1
 FTRK;Fast Track Group;IPO;False;2025-05-23;18,6;NASDAQ Capital;;4.0;;;;;;;;;;;;False;;;;;15000000.0;pas de cours;avant v1
-OYSEU;Oyster Enterprises II Acquisition Corp;IPO;False;2025-05-22;18,6;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;220000000.0;SPAC;avant v1
+OYSEU;Oyster Enterprises II Acquisition Corp;IPO;False;2025-05-22;18,7;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;220000000.0;SPAC;avant v1
 PCAPU;ProCap Acquisition Corp;IPO;False;2025-05-21;18,7;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;220000000.0;SPAC;avant v1
-CCCMU;Columbus Circle Capital Corp. I;IPO;False;2025-05-16;18,8;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;220000000.0;SPAC;avant v1
-WENNU;WEN Acquisition Corp;IPO;False;2025-05-16;18,8;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;261000000.0;SPAC;avant v1
-ARAI;Arrive AI Inc.;IPO;False;2025-05-15;18,9;NASDAQ Global;;;636,0;1,42;2026-12-10;;-99,8;-44,2;-86,7;-99,8;False;non;False;False;;;;;372700000.0;ok;avant v1
+CCCMU;Columbus Circle Capital Corp. I;IPO;False;2025-05-16;18,9;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;220000000.0;SPAC;avant v1
+WENNU;WEN Acquisition Corp;IPO;False;2025-05-16;18,9;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;261000000.0;SPAC;avant v1
+ARAI;Arrive AI Inc.;IPO;False;2025-05-15;18,9;NASDAQ Global;;;636,0;1,45;2026-12-11;;-99,8;-48,9;-87,3;-99,8;False;non;False;False;;;;;372700000.0;ok;avant v1
 RTACU;Renatus Tactical Acquisition Corp I;IPO;False;2025-05-15;18,9;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;210000000.0;SPAC;avant v1
 TVAIU;Thayer Ventures Acquisition Corp II;IPO;False;2025-05-15;18,9;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;175000000.0;SPAC;avant v1
 CCCXU;Infleqtion, Inc.;IPO;False;2025-05-14;18,9;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;360000000.0;SPAC;avant v1
-PMTRU;Perimeter Acquisition Corp. I;IPO;False;2025-05-13;18,9;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;210000000.0;SPAC;avant v1
+PMTRU;Perimeter Acquisition Corp. I;IPO;False;2025-05-13;19,0;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;210000000.0;SPAC;avant v1
 EGHAU;EGH Acquisition Corp.;IPO;False;2025-05-09;19,1;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;150000000.0;SPAC;avant v1
 AHL;ASPEN INSURANCE HOLDINGS LTD;IPO;False;2025-05-08;19,1;NYSE;;30.0;;;;;;;;;;;;False;;;;;397500000.0;pas de cours;avant v1
-IPODU;COLLECTIVE ACQUISITION CORP.;IPO;False;2025-05-07;19,1;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;125000000.0;SPAC;avant v1
+IPODU;COLLECTIVE ACQUISITION CORP.;IPO;False;2025-05-07;19,2;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;125000000.0;SPAC;avant v1
 CEPT;Cantor Equity Partners II, Inc.;IPO;False;2025-05-02;19,3;NASDAQ Global;;10.0;;;;;;;;;;;;False;;;;;240000000.0;pas de cours;avant v1
 SDM;Smart Digital Group Ltd;IPO;False;2025-05-02;19,3;NASDAQ Capital;;4.0;;;;;;;;;;;;False;;;;;6000000.0;pas de cours;avant v1
 CGCTU;Factorial Energy Inc.;IPO;False;2025-05-02;19,3;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;240000000.0;SPAC;avant v1
 GTENU;Gores Holdings X, Inc. / CI;IPO;False;2025-05-02;19,3;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;312000000.0;SPAC;avant v1
 COPLU;Copley Acquisition Corp;IPO;False;2025-05-01;19,3;NYSE;;10.0;;;;;;;;;;;;True;;;;;150000000.0;SPAC;avant v1
 RDAGU;Republic Digital Acquisition Co;IPO;False;2025-05-01;19,3;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;264000000.0;SPAC;avant v1
-TACOU;Berto Acquisition Corp.;IPO;False;2025-04-30;19,3;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;261000000.0;SPAC;avant v1
-LCCCU;Lakeshore Acquisition III Corp.;IPO;False;2025-04-30;19,3;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;60000000.0;SPAC;avant v1
+TACOU;Berto Acquisition Corp.;IPO;False;2025-04-30;19,4;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;261000000.0;SPAC;avant v1
+LCCCU;Lakeshore Acquisition III Corp.;IPO;False;2025-04-30;19,4;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;60000000.0;SPAC;avant v1
 DAAQU;Digital Asset Acquisition Corp.;IPO;False;2025-04-29;19,4;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;150000000.0;SPAC;avant v1
 RAAQU;Real Asset Acquisition Corp.;IPO;False;2025-04-29;19,4;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;150000000.0;SPAC;avant v1
 CHACU;XANADU QUANTUM TECHNOLOGIES FORMER SPAC INC.;IPO;False;2025-04-25;19,5;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;200000000.0;SPAC;avant v1
 IPCXU;Inflection Point Acquisition Corp. III;IPO;False;2025-04-25;19,5;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;220000000.0;SPAC;avant v1
-NPACU;New Providence Acquisition Corp. III/Cayman;IPO;False;2025-04-24;19,5;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;261000000.0;SPAC;avant v1
+NPACU;New Providence Acquisition Corp. III/Cayman;IPO;False;2025-04-24;19,6;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;261000000.0;SPAC;avant v1
 TVACU;Texas Ventures Acquisition III Corp;IPO;False;2025-04-23;19,6;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;200000000.0;SPAC;avant v1
-TACHU;Titan Acquisition Corp.;IPO;False;2025-04-09;20,0;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;240000000.0;SPAC;avant v1
+TACHU;Titan Acquisition Corp.;IPO;False;2025-04-09;20,1;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;240000000.0;SPAC;avant v1
 SOULU;Soulpower Acquisition Corp.;IPO;False;2025-04-02;20,3;NYSE;;10.0;;;;;;;;;;;;True;;;;;220000000.0;SPAC;avant v1
 SZZLU;Sizzle Acquisition Corp. II;IPO;False;2025-04-02;20,3;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;200000000.0;SPAC;avant v1
 SDHIU;Siddhi Acquisition Corp (Cayman Islands);IPO;False;2025-04-01;20,3;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;240000000.0;SPAC;avant v1
-UYSCU;UY Scuti Acquisition Corp.;IPO;False;2025-03-31;20,3;NASDAQ Capital;;10.0;;;;;;;;;;;;True;;;;;50000000.0;SPAC;avant v1
-NTHI;NEONC TECHNOLOGIES HOLDINGS, INC.;IPO;False;2025-03-26;20,5;NASDAQ Global;;;12,11;2,56;2026-12-10;;-78,9;-41,5;-30,6;-84,6;False;non;False;False;;;;;;ok;avant v1
+UYSCU;UY Scuti Acquisition Corp.;IPO;False;2025-03-31;20,4;NASDAQ Capital;;10.0;;;;;;;;;;;;True;;;;;50000000.0;SPAC;avant v1
+NTHI;NEONC TECHNOLOGIES HOLDINGS, INC.;IPO;False;2025-03-26;20,5;NASDAQ Global;;;12,11;3,27;2026-12-11;;-73,0;-27,8;-13,6;-80,3;True;non;False;False;;;;;;ok;avant v1
 GSHRU;Gesher Acquisition Corp. II;IPO;False;2025-03-21;20,7;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;125000000.0;SPAC;avant v1
 QSEAU;Quartzsea Acquisition Corp;IPO;False;2025-03-18;20,8;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;72000000.0;SPAC;avant v1
 TBH;House of Doge Inc.;IPO;False;2025-03-06;21,2;NASDAQ Capital;;4.0;;;;;;;;;;;;False;;;;;5900000.0;pas de cours;avant v1
@@ -671,19 +671,19 @@ FERAU;Fifth Era Acquisition Corp I;IPO;False;2025-02-28;21,4;NASDAQ Global;;10.0
 NHICU;NewHold Investment Corp. III;IPO;False;2025-02-28;21,4;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;175000000.0;SPAC;avant v1
 RAC'U;Rithm Acquisition Corp.;IPO;False;2025-02-27;21,4;NYSE;;10.0;;;;;;;;;;;;True;;;;;200000000.0;SPAC;avant v1
 WGRX;DataMeds AI, Inc.;IPO;False;2025-02-21;21,6;NASDAQ Capital;;4.5;;;;;;;;;;;;False;;;;;4000001.0;pas de cours;avant v1
-AACBU;Artius II Acquisition Inc.;IPO;False;2025-02-13;21,8;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;200000000.0;SPAC;avant v1
-MAYAU;Inflection Point Acquisition Corp. V;IPO;False;2025-02-13;21,8;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;75000000.0;SPAC;avant v1
+AACBU;Artius II Acquisition Inc.;IPO;False;2025-02-13;21,9;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;200000000.0;SPAC;avant v1
+MAYAU;Inflection Point Acquisition Corp. V;IPO;False;2025-02-13;21,9;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;75000000.0;SPAC;avant v1
 AGH;Powerus Corp;IPO;False;2025-02-12;21,9;NASDAQ Capital;;4.0;;;;;;;;;;;;False;;;;;15000000.0;pas de cours;avant v1
 ATIIU;Archimedes Tech SPAC Partners II Co.;IPO;False;2025-02-11;21,9;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;200000000.0;SPAC;avant v1
 KFIIU;K&F GROWTH ACQUISITION CORP. II;IPO;False;2025-02-05;22,1;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;250000000.0;SPAC;avant v1
 MTSR;Metsera, Inc.;IPO;False;2025-01-31;22,3;NASDAQ Global Select;;18.0;;;;;;;;;;;;False;;;;;275000004.0;pas de cours;avant v1
 SVCCU;Stellar V Capital Corp. (Cayman Islands);IPO;False;2025-01-30;22,3;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;150000000.0;SPAC;avant v1
-CSAI;CLOUDASTRUCTURE, INC.;IPO;False;2025-01-30;22,3;NASDAQ Capital;;;1012,5;0,37;2026-12-10;;-100,0;-76,8;-90,8;-100,0;False;non;False;False;;;;;3315167.0;ok;avant v1
-FGMCU;Boxabl Inc.;IPO;False;2025-01-29;22,3;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;80000000.0;SPAC;avant v1
+CSAI;CLOUDASTRUCTURE, INC.;IPO;False;2025-01-30;22,3;NASDAQ Capital;;;1012,5;0,41;2026-12-11;;-100,0;-73,9;-89,8;-100,0;False;non;False;False;;;;;3315167.0;ok;avant v1
+FGMCU;Boxabl Inc.;IPO;False;2025-01-29;22,4;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;80000000.0;SPAC;avant v1
 DMAAU;Drugs Made In America Acquisition Corp.;IPO;False;2025-01-28;22,4;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;200000000.0;SPAC;avant v1
-COLAU;Columbus Acquisition Corp/Cayman Islands;IPO;False;2025-01-23;22,5;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;60000000.0;SPAC;avant v1
-SKBL;Skyline Builders Group Holding Ltd;IPO;False;2025-01-23;22,5;NASDAQ Capital;;4.0;;;;;;;;;;;;False;;;;;6000000.0;pas de cours;avant v1
+COLAU;Columbus Acquisition Corp/Cayman Islands;IPO;False;2025-01-23;22,6;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;60000000.0;SPAC;avant v1
+SKBL;Skyline Builders Group Holding Ltd;IPO;False;2025-01-23;22,6;NASDAQ Capital;;4.0;;;;;;;;;;;;False;;;;;6000000.0;pas de cours;avant v1
 MCTR;TJGC GROUP Ltd;IPO;False;2025-01-22;22,6;NASDAQ Capital;;4.0;;;;;;;;;;;;False;;;;;8000000.0;pas de cours;avant v1
-HVIIU;ONE Nuclear Energy Inc.;IPO;False;2025-01-17;22,7;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;175000000.0;SPAC;avant v1
+HVIIU;ONE Nuclear Energy Inc.;IPO;False;2025-01-17;22,8;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;175000000.0;SPAC;avant v1
 RIBBU;Ribbon Acquisition Corp.;IPO;False;2025-01-15;22,8;NASDAQ Capital;;10.0;;;;;;;;;;;;True;;;;;50000000.0;SPAC;avant v1
 PLMKU;Plum Acquisition Corp. IV;IPO;False;2025-01-15;22,8;NASDAQ Global;;10.0;;;;;;;;;;;;True;;;;;150000000.0;SPAC;avant v1

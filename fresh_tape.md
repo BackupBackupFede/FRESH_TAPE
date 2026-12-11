@@ -1,4 +1,4 @@
-# Fresh Tape — snapshot du 10/12/2026
+# Fresh Tape — snapshot du 11/12/2026
 
 IPO et spin-offs US cotées depuis 2025-01, âge ≥ 6 mois, hors SPAC, au-dessus de leur
 référence, cours ≥ 1 $ : **82 titres** (73 IPO, 9 spin-offs) sur 688 cotations.
@@ -7,7 +7,9 @@ référence, cours ≥ 1 $ : **82 titres** (73 IPO, 9 spin-offs) sur 688 cotatio
 
 | Ticker | Société | Type | Cotation | Âge (mois) | Perf. réf. | 3 mois | Tendance | Secteur | Cap. (M$) | Maison mère | Note | Nouveau |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| FRBT | Forbright, Inc. | IPO | 2026-06-11 | 6.0 | +2.3 % | -0.1 % | non | Financial Services | 935 |  |  | seuil franchi |
+| MSGY | Masonglory Ltd | IPO | 2025-07-08 | 17.1 | +10.2 % | +112.0 % | oui | Industrials | 9 |  |  |  |
+| SPCX | SPACE EXPLORATION TECHNOLOGIES CORP | IPO | 2026-06-12 | 6.0 | +4.7 % | -4.6 % | non | Industrials | 1 920 023 |  |  | seuil franchi |
+| FIGR | Figure Technology Solutions, Inc. | IPO | 2025-09-11 | 15.0 | +2.1 % | -28.4 % | non | Financial Services | 5 756 |  |  |  |
 
 ## Tous les candidats
 
@@ -15,88 +17,88 @@ Triés par performance depuis la référence (prix d'IPO, ou première clôture 
 
 | Ticker | Société | Type | Cotation | Âge (mois) | Perf. réf. | 3 mois | Tendance | Secteur | Cap. (M$) | Maison mère | Note | Nouveau |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| MGRT | Mega Fortune Co Ltd | IPO | 2025-07-16 | 16.8 | +3400.0 % | +16.0 % | oui | Technology | 1 788 |  |  |  |
-| SNDK | Sandisk Corp | Spin-off | 2025-02-24 | 21.5 | +1369.6 % | -56.3 % | non | Technology | 101 583 | Western Digital |  | avant v1 |
-| MCTA | Charming Medical Ltd | IPO | 2025-10-21 | 13.6 | +633.9 % | n/d | non | Healthcare | 446 |  |  |  |
-| MANE | VeraDermics, Inc | IPO | 2026-02-04 | 10.2 | +632.4 % | +25.8 % | non | Healthcare | 5 254 |  |  |  |
-| PHOE | Phoenix Asia Holdings Ltd | IPO | 2025-04-25 | 19.5 | +350.0 % | -5.2 % | non | Industrials | 389 |  |  | avant v1 |
+| MGRT | Mega Fortune Co Ltd | IPO | 2025-07-16 | 16.9 | +3400.0 % | +16.3 % | oui | Technology | 1 788 |  |  |  |
+| SNDK | Sandisk Corp | Spin-off | 2025-02-24 | 21.5 | +1323.0 % | -55.4 % | non | Technology | 98 487 | Western Digital |  | avant v1 |
+| MANE | VeraDermics, Inc | IPO | 2026-02-04 | 10.2 | +646.2 % | +24.7 % | non | Healthcare | 5 353 |  |  |  |
+| MCTA | Charming Medical Ltd | IPO | 2025-10-21 | 13.7 | +633.9 % | n/d | non | Healthcare | 446 |  |  |  |
+| PHOE | Phoenix Asia Holdings Ltd | IPO | 2025-04-25 | 19.5 | +326.0 % | -8.5 % | non | Industrials | 368 |  |  | avant v1 |
 | EFTY | ETOILES CAPITAL GROUP CO., LTD | IPO | 2025-08-08 | 16.1 | +275.5 % | +0.0 % | non | Industrials | 302 |  |  |  |
-| HNGE | Hinge Health, Inc. | IPO | 2025-05-22 | 18.6 | +270.0 % | +33.7 % | oui | Healthcare | 9 628 |  |  | avant v1 |
-| RHLD | Resolute Holdings Management, Inc. | Spin-off | 2025-02-28 | 21.4 | +250.9 % | +26.2 % | oui | Industrials | 1 285 | Gpgi |  | avant v1 |
+| HNGE | Hinge Health, Inc. | IPO | 2025-05-22 | 18.7 | +269.1 % | +24.6 % | oui | Healthcare | 9 598 |  |  | avant v1 |
+| RHLD | Resolute Holdings Management, Inc. | Spin-off | 2025-02-28 | 21.4 | +266.0 % | +34.5 % | oui | Industrials | 1 340 | Gpgi |  | avant v1 |
 | MAMK | MaxsMaking Inc. | IPO | 2025-07-07 | 17.1 | +229.0 % | n/d | non | Industrials | 219 |  |  |  |
-| ANDG | Andersen Group Inc. | IPO | 2025-12-17 | 11.8 | +216.9 % | -5.5 % | non | Consumer Cyclical | 1 000 |  |  |  |
-| AUGO | Aura Minerals Inc. | IPO | 2025-07-16 | 16.8 | +181.0 % | -21.8 % | non | Basic Materials | 5 714 |  |  | absent v1 |
-| LBRX | LB PHARMACEUTICALS INC | IPO | 2025-09-11 | 14.9 | +177.1 % | -6.9 % | non | Healthcare | 1 345 |  |  |  |
-| TRAX | First Tracks Biotherapeutics, Inc. | Spin-off | 2026-04-20 | 7.7 | +161.7 % | +33.6 % | oui | Healthcare | 2 045 | AnaptysBio |  | seuil franchi |
-| JLHL | Julong Holding Ltd | IPO | 2025-06-26 | 17.5 | +156.9 % | +68.7 % | oui | Industrials | 251 |  |  | avant v1 |
-| EGG | ENIGMATIG LTD | IPO | 2025-06-18 | 17.7 | +140.0 % | +319.6 % | oui | Industrials | 336 |  |  | avant v1 |
-| COAG | Hemab Therapeutics Holdings, Inc. | IPO | 2026-05-01 | 7.3 | +139.4 % | +9.4 % | oui | Healthcare | 2 014 |  |  | seuil franchi |
-| AGCC | Agencia Comercial Spirits Ltd. | IPO | 2025-10-22 | 13.6 | +135.3 % | -31.3 % | non | Consumer Defensive | 403 |  |  |  |
-| HTFL | Heartflow, Inc. | IPO | 2025-08-08 | 16.1 | +116.7 % | -17.4 % | non | Healthcare | 3 624 |  |  |  |
-| MAZE | Maze Therapeutics, Inc. | IPO | 2025-01-31 | 22.3 | +104.1 % | +32.7 % | oui | Healthcare | 1 785 |  |  | avant v1 |
-| SGP | SpyGlass Pharma, Inc. | IPO | 2026-02-06 | 10.1 | +93.8 % | +12.6 % | oui | Healthcare | 1 037 |  |  |  |
-| LIFE | Ethos Technologies Inc. | IPO | 2026-01-29 | 10.3 | +90.6 % | -10.0 % | non | Financial Services | 2 355 |  |  | absent v1 |
-| NTSK | Netskope Inc | IPO | 2025-09-18 | 14.7 | +87.7 % | +142.6 % | oui | Technology | 14 834 |  |  |  |
-| ARXS | Arxis, Inc. | IPO | 2026-04-16 | 7.8 | +87.3 % | -0.0 % | non | Industrials | 22 570 |  |  | seuil franchi |
-| AII | American Integrity Insurance Group, Inc. | IPO | 2025-05-08 | 19.1 | +85.5 % | +14.4 % | oui | Financial Services | 581 |  |  | avant v1 |
-| AMBQ | Ambiq Micro, Inc. | IPO | 2025-07-30 | 16.4 | +81.1 % | -31.6 % | non | Technology | 1 081 |  |  |  |
-| AVLN | Avalyn Pharma Inc. | IPO | 2026-04-30 | 7.4 | +75.6 % | -5.8 % | non | Healthcare | 1 408 |  |  | seuil franchi |
-| JAN | Janus Living, Inc. | IPO | 2026-03-20 | 8.7 | +72.8 % | +11.8 % | oui | Real Estate | 11 780 |  |  |  |
-| HYNE | Hoyne Bancorp, Inc. | IPO | 2025-12-04 | 12.2 | +70.0 % | +3.3 % | non | Financial Services | 127 |  | conversion mutualiste | absent v1 |
-| MAGH | Magnitude International Ltd | IPO | 2025-08-12 | 15.9 | +69.0 % | +0.0 % | non | Industrials | 237 |  |  |  |
-| PBLS | Parabilis Medicines, Inc. | IPO | 2026-06-10 | 6.0 | +67.5 % | -9.2 % | non | Healthcare | 4 195 |  |  | seuil franchi |
-| MIAX | MIAMI INTERNATIONAL HOLDINGS, INC. | IPO | 2025-08-14 | 15.9 | +64.0 % | -9.1 % | non | Financial Services | 3 774 |  |  |  |
-| CARL | CARLSMED, INC. | IPO | 2025-07-23 | 16.6 | +62.5 % | +65.5 % | oui | Healthcare | 668 |  |  |  |
-| KRMN | Karman Holdings Inc. | IPO | 2025-02-13 | 21.8 | +61.2 % | +0.5 % | oui | Industrials | 4 701 |  |  | avant v1 |
-| KMTS | KESTRA MEDICAL TECHNOLOGIES, LTD. | IPO | 2025-03-06 | 21.2 | +60.1 % | +19.1 % | non | Healthcare | 1 621 |  |  | avant v1 |
-| CBC | Central Bancompany, Inc. | IPO | 2025-11-20 | 12.6 | +59.6 % | +3.4 % | non | Financial Services | 8 024 |  |  | absent v1 |
-| VGNT | Versigent PLC | Spin-off | 2026-04-01 | 8.3 | +59.4 % | -5.3 % | non | Consumer Cyclical | 3 138 | Aptiv |  | seuil franchi |
-| SI | SHOULDER INNOVATIONS, INC. | IPO | 2025-07-31 | 16.3 | +57.5 % | +27.5 % | oui | n/d | 494 |  |  |  |
-| ALMR | Alamar Biosciences, Inc. | IPO | 2026-04-17 | 7.8 | +55.8 % | -5.0 % | non | Healthcare | 1 841 |  |  | seuil franchi |
-| BLLN | BillionToOne, Inc. | IPO | 2025-11-06 | 13.1 | +55.1 % | -5.8 % | non | Healthcare | 4 454 |  |  |  |
-| ASIC | Ategrity Specialty Insurance Co Holdings | IPO | 2025-06-11 | 18.0 | +51.5 % | -6.2 % | non | Financial Services | 1 232 |  |  | avant v1 |
-| PTRN | Pattern Group Inc. | IPO | 2025-09-19 | 14.7 | +51.4 % | +5.7 % | oui | Consumer Cyclical | 3 744 |  |  |  |
-| CRCL | Circle Internet Group, Inc. | IPO | 2025-06-05 | 18.2 | +50.4 % | -48.6 % | non | Financial Services | 11 957 |  |  | avant v1 |
-| SLDE | Slide Insurance Holdings, Inc. | IPO | 2025-06-18 | 17.7 | +47.2 % | +0.7 % | non | Financial Services | 2 934 |  |  | avant v1 |
-| RAL | Ralliant Corp | Spin-off | 2025-06-30 | 17.3 | +46.7 % | +5.8 % | oui | Technology | 7 893 | Fortive |  | avant v1 |
-| SOLS | Solstice Advanced Materials Inc. | Spin-off | 2025-10-30 | 13.3 | +43.7 % | +13.8 % | oui | Basic Materials | 11 009 | Honeywell |  |  |
-| WSBK | Winchester Bancorp, Inc./MD/ | IPO | 2025-05-02 | 19.3 | +43.4 % | +10.6 % | oui | Financial Services | 128 |  | conversion mutualiste | avant v1 |
-| EHLD | Euroholdings Ltd. | Spin-off | 2025-03-18 | 20.8 | +42.4 % | -27.5 % | non | Industrials | 32 | Euroseas |  | avant v1 |
-| WBI | WaterBridge Infrastructure LLC | IPO | 2025-09-17 | 14.8 | +42.0 % | -12.0 % | non | Energy | 3 513 |  |  |  |
-| MDLN | Medline Inc. | IPO | 2025-12-17 | 11.8 | +38.5 % | +23.5 % | oui | Healthcare | 52 594 |  |  |  |
-| NP | Neptune Insurance Holdings Inc. | IPO | 2025-10-01 | 14.3 | +36.3 % | -13.7 % | non | Financial Services | 3 744 |  |  |  |
-| LCLN | Lincoln International, Inc. | IPO | 2026-05-20 | 6.7 | +35.9 % | +2.5 % | oui | Financial Services | 2 901 |  |  | seuil franchi |
-| MICC | Magnum Ice Cream Co NV | Spin-off | 2025-12-08 | 12.1 | +31.8 % | +0.1 % | oui | Consumer Defensive | 11 866 | Unilever |  |  |
-| NHP | National Healthcare Properties, Inc. | IPO | 2026-04-22 | 7.6 | +31.4 % | +0.2 % | oui | Real Estate | 1 151 |  |  | seuil franchi |
-| SMA | SmartStop Self Storage REIT, Inc. | IPO | 2025-04-02 | 20.3 | +31.4 % | +22.7 % | oui | Real Estate | 2 263 |  |  | avant v1 |
-| NAVN | Navan, Inc. | IPO | 2025-10-30 | 13.3 | +30.1 % | +54.7 % | oui | Technology | 8 463 |  |  |  |
-| CBK | Commercial Bancgroup, Inc. | IPO | 2025-10-02 | 14.3 | +28.7 % | -8.8 % | non | Financial Services | 423 |  |  |  |
-| ELMT | Elmet Group Co. | IPO | 2026-04-23 | 7.6 | +28.6 % | +11.2 % | non | Industrials | 552 |  |  | seuil franchi |
-| CHYM | Chime Financial, Inc. | IPO | 2025-06-12 | 17.9 | +28.5 % | +5.1 % | oui | Technology | 13 317 |  |  | avant v1 |
-| SWMR | Swarmer, Inc | IPO | 2026-03-17 | 8.8 | +27.2 % | -83.9 % | non | Technology | 123 |  |  |  |
-| CV | CapsoVision, Inc | IPO | 2025-07-02 | 17.3 | +25.0 % | -5.3 % | non | Healthcare | 335 |  |  |  |
-| JCAP | Jefferson Capital, Inc. / DE | IPO | 2025-06-26 | 17.5 | +25.0 % | -12.3 % | non | Financial Services | 1 059 |  |  | avant v1 |
-| COSO | CoastalSouth Bancshares, Inc. | IPO | 2025-07-02 | 17.3 | +21.8 % | -4.7 % | non | Financial Services | 306 |  |  | absent v1 |
-| PARK | Park Dental Partners, Inc. | IPO | 2025-12-03 | 12.2 | +20.1 % | -24.2 % | non | Healthcare | 86 |  |  |  |
+| ANDG | Andersen Group Inc. | IPO | 2025-12-17 | 11.8 | +204.3 % | -13.7 % | non | Consumer Cyclical | 961 |  |  |  |
+| AUGO | Aura Minerals Inc. | IPO | 2025-07-16 | 16.9 | +190.1 % | -18.5 % | non | Basic Materials | 5 899 |  |  | absent v1 |
+| LBRX | LB PHARMACEUTICALS INC | IPO | 2025-09-11 | 15.0 | +171.7 % | -9.1 % | non | Healthcare | 1 319 |  |  |  |
+| TRAX | First Tracks Biotherapeutics, Inc. | Spin-off | 2026-04-20 | 7.7 | +155.3 % | +26.4 % | oui | Healthcare | 1 995 | AnaptysBio |  | seuil franchi |
+| COAG | Hemab Therapeutics Holdings, Inc. | IPO | 2026-05-01 | 7.4 | +137.6 % | +5.7 % | oui | Healthcare | 1 999 |  |  | seuil franchi |
+| JLHL | Julong Holding Ltd | IPO | 2025-06-26 | 17.5 | +134.2 % | +61.3 % | oui | Industrials | 229 |  |  | avant v1 |
+| EGG | ENIGMATIG LTD | IPO | 2025-06-18 | 17.8 | +130.6 % | +320.8 % | oui | Industrials | 323 |  |  | avant v1 |
+| HTFL | Heartflow, Inc. | IPO | 2025-08-08 | 16.1 | +124.2 % | -14.0 % | non | Healthcare | 3 744 |  |  |  |
+| AGCC | Agencia Comercial Spirits Ltd. | IPO | 2025-10-22 | 13.6 | +117.2 % | -37.7 % | non | Consumer Defensive | 372 |  |  |  |
+| MAZE | Maze Therapeutics, Inc. | IPO | 2025-01-31 | 22.3 | +101.8 % | +30.9 % | oui | Healthcare | 1 766 |  |  | avant v1 |
+| SGP | SpyGlass Pharma, Inc. | IPO | 2026-02-06 | 10.1 | +97.4 % | +10.2 % | oui | Healthcare | 1 057 |  |  |  |
+| ARXS | Arxis, Inc. | IPO | 2026-04-16 | 7.9 | +91.3 % | +9.1 % | oui | Industrials | 22 851 |  |  | seuil franchi |
+| LIFE | Ethos Technologies Inc. | IPO | 2026-01-29 | 10.4 | +90.2 % | -8.2 % | non | Financial Services | 2 350 |  |  | absent v1 |
+| AII | American Integrity Insurance Group, Inc. | IPO | 2025-05-08 | 19.1 | +80.9 % | +9.2 % | oui | Financial Services | 567 |  |  | avant v1 |
+| NTSK | Netskope Inc | IPO | 2025-09-18 | 14.8 | +80.9 % | +102.2 % | oui | Technology | 14 322 |  |  |  |
+| AMBQ | Ambiq Micro, Inc. | IPO | 2025-07-30 | 16.4 | +76.8 % | -28.8 % | non | Technology | 1 056 |  |  |  |
+| JAN | Janus Living, Inc. | IPO | 2026-03-20 | 8.7 | +74.8 % | +12.5 % | oui | Real Estate | 11 913 |  |  |  |
+| PBLS | Parabilis Medicines, Inc. | IPO | 2026-06-10 | 6.0 | +69.7 % | -6.2 % | non | Healthcare | 4 230 |  |  | seuil franchi |
+| MAGH | Magnitude International Ltd | IPO | 2025-08-12 | 16.0 | +69.0 % | +0.0 % | non | Industrials | 237 |  |  |  |
+| AVLN | Avalyn Pharma Inc. | IPO | 2026-04-30 | 7.4 | +68.6 % | -13.3 % | non | Healthcare | 1 348 |  |  | seuil franchi |
+| CARL | CARLSMED, INC. | IPO | 2025-07-23 | 16.6 | +64.9 % | +61.3 % | oui | Healthcare | 678 |  |  |  |
+| HYNE | Hoyne Bancorp, Inc. | IPO | 2025-12-04 | 12.2 | +64.8 % | -0.1 % | non | Financial Services | 123 |  | conversion mutualiste | absent v1 |
+| VGNT | Versigent PLC | Spin-off | 2026-04-01 | 8.3 | +61.5 % | -2.4 % | non | Consumer Cyclical | 3 187 | Aptiv |  | seuil franchi |
+| MIAX | MIAMI INTERNATIONAL HOLDINGS, INC. | IPO | 2025-08-14 | 15.9 | +59.2 % | -12.4 % | non | Financial Services | 3 665 |  |  |  |
+| SI | SHOULDER INNOVATIONS, INC. | IPO | 2025-07-31 | 16.4 | +58.9 % | +29.9 % | oui | n/d | 499 |  |  |  |
+| KMTS | KESTRA MEDICAL TECHNOLOGIES, LTD. | IPO | 2025-03-06 | 21.2 | +58.8 % | +12.2 % | non | Healthcare | 1 608 |  |  | avant v1 |
+| CBC | Central Bancompany, Inc. | IPO | 2025-11-20 | 12.7 | +57.2 % | +1.5 % | non | Financial Services | 7 904 |  |  | absent v1 |
+| KRMN | Karman Holdings Inc. | IPO | 2025-02-13 | 21.9 | +56.0 % | -1.2 % | non | Industrials | 4 555 |  |  | avant v1 |
+| ASIC | Ategrity Specialty Insurance Co Holdings | IPO | 2025-06-11 | 18.0 | +49.5 % | -9.2 % | non | Financial Services | 1 212 |  |  | avant v1 |
+| PTRN | Pattern Group Inc. | IPO | 2025-09-19 | 14.7 | +47.4 % | +3.3 % | oui | Consumer Cyclical | 3 646 |  |  |  |
+| ALMR | Alamar Biosciences, Inc. | IPO | 2026-04-17 | 7.8 | +47.3 % | -10.5 % | non | Healthcare | 1 740 |  |  | seuil franchi |
+| RAL | Ralliant Corp | Spin-off | 2025-06-30 | 17.4 | +46.8 % | +9.2 % | oui | Technology | 7 890 | Fortive |  | avant v1 |
+| BLLN | BillionToOne, Inc. | IPO | 2025-11-06 | 13.1 | +46.2 % | -13.0 % | non | Healthcare | 4 191 |  |  |  |
+| CRCL | Circle Internet Group, Inc. | IPO | 2025-06-05 | 18.2 | +45.9 % | -53.6 % | non | Financial Services | 11 586 |  |  | avant v1 |
+| SLDE | Slide Insurance Holdings, Inc. | IPO | 2025-06-18 | 17.8 | +43.2 % | -7.2 % | non | Financial Services | 2 854 |  |  | avant v1 |
+| WSBK | Winchester Bancorp, Inc./MD/ | IPO | 2025-05-02 | 19.3 | +43.0 % | +10.4 % | oui | Financial Services | 128 |  | conversion mutualiste | avant v1 |
+| SOLS | Solstice Advanced Materials Inc. | Spin-off | 2025-10-30 | 13.4 | +41.4 % | +19.2 % | oui | Basic Materials | 10 831 | Honeywell |  |  |
+| MDLN | Medline Inc. | IPO | 2025-12-17 | 11.8 | +40.0 % | +24.6 % | oui | Healthcare | 53 242 |  |  |  |
+| EHLD | Euroholdings Ltd. | Spin-off | 2025-03-18 | 20.8 | +38.8 % | -27.0 % | non | Industrials | 31 | Euroseas |  | avant v1 |
+| MICC | Magnum Ice Cream Co NV | Spin-off | 2025-12-08 | 12.1 | +37.9 % | +3.3 % | oui | Consumer Defensive | 12 421 | Unilever |  |  |
+| NP | Neptune Insurance Holdings Inc. | IPO | 2025-10-01 | 14.3 | +34.2 % | -14.3 % | non | Financial Services | 3 691 |  |  |  |
+| WBI | WaterBridge Infrastructure LLC | IPO | 2025-09-17 | 14.8 | +33.3 % | -16.2 % | non | Energy | 3 297 |  |  |  |
+| SMA | SmartStop Self Storage REIT, Inc. | IPO | 2025-04-02 | 20.3 | +31.3 % | +22.3 % | oui | Real Estate | 2 264 |  |  | avant v1 |
+| LCLN | Lincoln International, Inc. | IPO | 2026-05-20 | 6.7 | +30.2 % | -2.8 % | non | Financial Services | 2 780 |  |  | seuil franchi |
+| NHP | National Healthcare Properties, Inc. | IPO | 2026-04-22 | 7.7 | +30.0 % | -3.3 % | non | Real Estate | 1 138 |  |  | seuil franchi |
+| CHYM | Chime Financial, Inc. | IPO | 2025-06-12 | 18.0 | +27.6 % | +1.4 % | oui | Technology | 13 221 |  |  | avant v1 |
+| ELMT | Elmet Group Co. | IPO | 2026-04-23 | 7.6 | +27.6 % | -16.9 % | non | Industrials | 548 |  |  | seuil franchi |
+| NAVN | Navan, Inc. | IPO | 2025-10-30 | 13.4 | +27.1 % | +48.7 % | oui | Technology | 8 277 |  |  |  |
+| CBK | Commercial Bancgroup, Inc. | IPO | 2025-10-02 | 14.3 | +26.6 % | -10.0 % | non | Financial Services | 417 |  |  |  |
+| JCAP | Jefferson Capital, Inc. / DE | IPO | 2025-06-26 | 17.5 | +26.3 % | -11.9 % | non | Financial Services | 1 070 |  |  | avant v1 |
+| CIGL | Concorde International Group Ltd. | IPO | 2025-04-22 | 19.6 | +24.5 % | -22.8 % | non | Industrials | 82 |  |  | avant v1 |
+| PARK | Park Dental Partners, Inc. | IPO | 2025-12-03 | 12.3 | +23.1 % | -24.6 % | non | Healthcare | 89 |  |  |  |
+| CV | CapsoVision, Inc | IPO | 2025-07-02 | 17.3 | +22.9 % | -5.6 % | non | Healthcare | 329 |  |  |  |
+| SWMR | Swarmer, Inc | IPO | 2026-03-17 | 8.8 | +20.4 % | -81.3 % | non | Technology | 117 |  |  |  |
+| COSO | CoastalSouth Bancshares, Inc. | IPO | 2025-07-02 | 17.3 | +20.0 % | -6.3 % | non | Financial Services | 301 |  |  | absent v1 |
 | JFB | JFB Construction Holdings | IPO | 2025-03-06 | 21.2 | +19.9 % | n/d | non | Real Estate | 100 |  |  | avant v1 |
-| LGN | Legence Corp. | IPO | 2025-09-12 | 14.9 | +19.8 % | -40.8 % | non | Industrials | 5 204 |  |  |  |
-| EROK | EagleRock Land, LLC | IPO | 2026-05-14 | 6.9 | +18.1 % | -13.6 % | non | Energy | 2 874 |  |  | seuil franchi |
-| ALH | Alliance Laundry Holdings Inc. | IPO | 2025-10-09 | 14.0 | +17.0 % | +19.1 % | oui | Consumer Cyclical | 5 020 |  |  |  |
-| MOBI | Mobia Medical, Inc. | IPO | 2026-05-08 | 7.1 | +13.6 % | +70.2 % | oui | Healthcare | 568 |  |  | seuil franchi |
-| CRWV | CoreWeave, Inc. | IPO | 2025-03-28 | 20.4 | +13.1 % | -49.2 % | non | Technology | 25 126 |  |  | avant v1 |
-| LFTO | Liftoff Mobile, Inc. | IPO | 2026-06-04 | 6.2 | +13.1 % | +41.8 % | oui | Communication Services | 4 409 |  |  | seuil franchi |
-| YSWY | Yesway, Inc. | IPO | 2026-04-22 | 7.6 | +13.0 % | -1.5 % | non | Consumer Defensive | 705 |  |  | seuil franchi |
-| ELOX | Eloxx Pharmaceuticals, Inc. | IPO | 2026-06-09 | 6.0 | +12.7 % | -21.3 % | non | Healthcare | 51 |  |  | seuil franchi |
-| BOBS | Bob's Discount Furniture, Inc. | IPO | 2026-02-05 | 10.1 | +11.9 % | +20.0 % | oui | Consumer Cyclical | 2 487 |  |  |  |
-| CIGL | Concorde International Group Ltd. | IPO | 2025-04-22 | 19.6 | +11.7 % | -32.3 % | non | Industrials | 74 |  |  | avant v1 |
-| SPTX | Seaport Therapeutics, Inc. | IPO | 2026-05-01 | 7.3 | +10.2 % | -15.0 % | non | Healthcare | 1 062 |  |  | seuil franchi |
-| Q | Qnity Electronics, Inc. | Spin-off | 2025-11-03 | 13.2 | +10.1 % | -15.5 % | non | Technology | 22 343 | DuPont |  |  |
-| MWH | SOLV Energy, Inc. | IPO | 2026-02-11 | 9.9 | +9.6 % | +5.4 % | oui | Utilities | 5 553 |  |  |  |
-| BBNX | Beta Bionics, Inc. | IPO | 2025-01-30 | 22.3 | +8.1 % | +10.9 % | oui | Healthcare | 999 |  |  | avant v1 |
-| BGIN | BGIN BLOCKCHAIN Ltd | IPO | 2025-10-21 | 13.6 | +6.0 % | +249.5 % | oui | Technology | 720 |  |  |  |
-| ODTX | Odyssey Therapeutics, Inc. | IPO | 2026-05-08 | 7.1 | +5.7 % | -22.7 % | non | Healthcare | 915 |  |  | seuil franchi |
-| SAIL | SailPoint, Inc. | IPO | 2025-02-13 | 21.8 | +4.4 % | +39.3 % | oui | Technology | 13 708 |  |  | avant v1 |
-| FRBT | Forbright, Inc. | IPO | 2026-06-11 | 6.0 | +2.3 % | -0.1 % | non | Financial Services | 935 |  |  | seuil franchi |
+| ALH | Alliance Laundry Holdings Inc. | IPO | 2025-10-09 | 14.1 | +19.0 % | +23.0 % | oui | Consumer Cyclical | 5 106 |  |  |  |
+| LFTO | Liftoff Mobile, Inc. | IPO | 2026-06-04 | 6.2 | +16.9 % | +44.3 % | oui | Communication Services | 4 556 |  |  | seuil franchi |
+| BOBS | Bob's Discount Furniture, Inc. | IPO | 2026-02-05 | 10.2 | +16.3 % | +22.4 % | oui | Consumer Cyclical | 2 585 |  |  |  |
+| LGN | Legence Corp. | IPO | 2025-09-12 | 14.9 | +16.1 % | -38.4 % | non | Industrials | 5 043 |  |  |  |
+| EROK | EagleRock Land, LLC | IPO | 2026-05-14 | 6.9 | +14.4 % | -11.8 % | non | Energy | 2 784 |  |  | seuil franchi |
+| BBNX | Beta Bionics, Inc. | IPO | 2025-01-30 | 22.3 | +13.7 % | +15.5 % | oui | Healthcare | 1 051 |  |  | avant v1 |
+| MOBI | Mobia Medical, Inc. | IPO | 2026-05-08 | 7.1 | +12.0 % | +67.5 % | oui | Healthcare | 560 |  |  | seuil franchi |
+| ELOX | Eloxx Pharmaceuticals, Inc. | IPO | 2026-06-09 | 6.1 | +11.5 % | -22.2 % | non | Healthcare | 50 |  |  | seuil franchi |
+| MSGY | Masonglory Ltd | IPO | 2025-07-08 | 17.1 | +10.2 % | +112.0 % | oui | Industrials | 9 |  |  |  |
+| SPTX | Seaport Therapeutics, Inc. | IPO | 2026-05-01 | 7.4 | +10.1 % | -19.8 % | non | Healthcare | 1 060 |  |  | seuil franchi |
+| Q | Qnity Electronics, Inc. | Spin-off | 2025-11-03 | 13.2 | +9.9 % | -9.1 % | non | Technology | 22 300 | DuPont |  |  |
+| YSWY | Yesway, Inc. | IPO | 2026-04-22 | 7.7 | +9.4 % | -3.7 % | non | Consumer Defensive | 683 |  |  | seuil franchi |
+| MWH | SOLV Energy, Inc. | IPO | 2026-02-11 | 10.0 | +7.6 % | +6.5 % | oui | Utilities | 5 451 |  |  |  |
+| SAIL | SailPoint, Inc. | IPO | 2025-02-13 | 21.9 | +6.2 % | +22.8 % | oui | Technology | 14 055 |  |  | avant v1 |
+| SPCX | SPACE EXPLORATION TECHNOLOGIES CORP | IPO | 2026-06-12 | 6.0 | +4.7 % | -4.6 % | non | Industrials | 1 920 023 |  |  | seuil franchi |
+| CRWV | CoreWeave, Inc. | IPO | 2025-03-28 | 20.5 | +4.6 % | -49.6 % | non | Technology | 23 572 |  |  | avant v1 |
+| FIGR | Figure Technology Solutions, Inc. | IPO | 2025-09-11 | 15.0 | +2.1 % | -28.4 % | non | Financial Services | 5 756 |  |  |  |
 
 ## Backtest rapide
 
@@ -106,8 +108,8 @@ Petit échantillon et biais du survivant (les titres radiés n'ont plus de cours
 | groupe | n | moyenne % | médiane % | % gagnantes | vs SPY moy. % | vs SPY méd. % |
 |---|---|---|---|---|---|---|
 | IPO positives à M+6 (signal) | 80 | 21.2 | -13.1 | 40 | 18.2 | -15.7 |
-| IPO négatives à M+6 | 139 | -13.9 | -16.8 | 31 | -18.5 | -20.9 |
-| IPO toutes | 235 | -3.2 | -18.1 | 33 | -7.2 | -19.7 |
+| IPO négatives à M+6 | 138 | -13.9 | -17.2 | 31 | -18.5 | -20.2 |
+| IPO toutes | 234 | -3.1 | -18.2 | 33 | -7.1 | -19.7 |
 | Spin-offs positives à M+6 (signal) | 9 | 12.0 | -3.0 | 33 | 9.8 | -4.6 |
 | Spin-offs négatives à M+6 | 4 | 77.9 | -10.8 | 25 | 76.6 | -14.0 |
 | Spin-offs toutes | 13 | 32.2 | -4.5 | 31 | 30.4 | -7.5 |

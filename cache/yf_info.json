@@ -538,5 +538,15 @@
   "sector": "Industrials",
   "industry": "Aerospace & Defense",
   "longName": "Space Exploration Technologies Corp."
+ },
+ "MMED": {
+  "sector": "Healthcare",
+  "industry": "Medical Instruments & Supplies",
+  "longName": "MiniMed Group, Inc."
+ },
+ "DGNX": {
+  "sector": "Technology",
+  "industry": "Software - Application",
+  "longName": "Diginex Limited"
  }
 }

@@ -553,5 +553,10 @@
   "sector": "Consumer Defensive",
   "industry": "Education & Training Services",
   "longName": "Ruanyun Edai Technology Inc."
+ },
+ "CAES": {
+  "sector": "Financial Services",
+  "industry": "Shell Companies",
+  "longName": "Cantor Equity Partners VII, Inc."
  }
 }

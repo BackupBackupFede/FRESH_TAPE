@@ -1,5 +1,27 @@
 [
  {
+  "dealID": "1268763-119729",
+  "proposedTickerSymbol": "LIS",
+  "companyName": "LIS Technologies Inc",
+  "proposedExchange": "NASDAQ Capital",
+  "proposedSharePrice": "6.00",
+  "sharesOffered": "3,100,000",
+  "pricedDate": "12/16/2026",
+  "dollarValueOfSharesOffered": "$18,600,000",
+  "dealStatus": "Priced"
+ },
+ {
+  "dealID": "1409007-119836",
+  "proposedTickerSymbol": "KACQU",
+  "companyName": "Kartoon Studios Acquisition Corp",
+  "proposedExchange": "NYSE",
+  "proposedSharePrice": "10.00",
+  "sharesOffered": "11,500,000",
+  "pricedDate": "12/16/2026",
+  "dollarValueOfSharesOffered": "$115,000,000",
+  "dealStatus": "Priced"
+ },
+ {
   "dealID": "1401430-119311",
   "proposedTickerSymbol": "FBLLU",
   "companyName": "Football Manager SPAC Inc.",

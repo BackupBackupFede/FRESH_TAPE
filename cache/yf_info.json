@@ -558,5 +558,25 @@
   "sector": "Financial Services",
   "industry": "Shell Companies",
   "longName": "Cantor Equity Partners VII, Inc."
+ },
+ "SHAZ": {
+  "sector": "Technology",
+  "industry": "Information Technology Services",
+  "longName": "SharonAI Holdings Inc."
+ },
+ "REED": {
+  "sector": "Consumer Defensive",
+  "industry": "Beverages - Non-Alcoholic",
+  "longName": "Reed's, Inc."
+ },
+ "AHL": {
+  "sector": null,
+  "industry": null,
+  "longName": null
+ },
+ "MB": {
+  "sector": "Consumer Cyclical",
+  "industry": "Restaurants",
+  "longName": "MasterBeef Group"
  }
 }

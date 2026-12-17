@@ -43,6 +43,7 @@ V1_SNAPSHOT = date(2026, 9, 24)
 V1_START = date(2025, 7, 1)
 SEC_CONTACT = ROOT / "sec_contact.txt"
 SPIN_OVERRIDES = ROOT / "spinoff_overrides.json"
+NASDAQ_FETCHED = CACHE / "nasdaq_fetched.json"
 REPORT_MD = ROOT / "fresh_tape.md"
 REPORT_CSV = ROOT / "fresh_tape.csv"
 REPORT_HTML = ROOT / "index.html"
@@ -70,19 +71,44 @@ def month_range(start: str, end: date):
         y, m = (y + 1, 1) if m == 12 else (y, m + 1)
 
 
-def fetch_month(ym: str, today: date) -> list[dict]:
-    """Lit un mois du calendrier Nasdaq. Les mois clos depuis plus de 40 jours sont mis en cache."""
-    path = CACHE / f"nasdaq_{ym}.json"
-    y, m = map(int, ym.split("-"))
-    month_end = date(y + (m == 12), m % 12 + 1, 1)
-    frozen = (today - month_end).days > 40
-    if frozen and path.exists():
-        return json.loads(path.read_text(encoding="utf-8"))
-    r = requests.get(NASDAQ_URL.format(ym=ym), headers=HEADERS, timeout=30)
-    r.raise_for_status()
-    rows = ((r.json().get("data") or {}).get("priced") or {}).get("rows") or []
-    path.write_text(json.dumps(rows, ensure_ascii=False, indent=1), encoding="utf-8")
-    time.sleep(0.5)
+def nasdaq_get(ym: str, tries: int = 3) -> list[dict]:
+    """Télécharge un mois du calendrier Nasdaq ; arrête le script si Nasdaq reste injoignable."""
+    for i in range(tries):
+        if i:
+            time.sleep(5 * i)
+        try:
+            r = requests.get(NASDAQ_URL.format(ym=ym), headers=HEADERS, timeout=30)
+            r.raise_for_status()
+            # Un mois sans IPO contient quand même la section "priced" : son absence est une erreur.
+            return r.json()["data"]["priced"]["rows"] or []
+        except (requests.RequestException, KeyError, TypeError, ValueError) as e:
+            err = e
+            print(f"    {ym} : essai {i + 1}/{tries} en échec ({type(e).__name__})", flush=True)
+    # "::error::" s'affiche en annotation sur la page du run GitHub.
+    sys.exit(("::error::" if os.environ.get("GITHUB_ACTIONS") else "ERREUR : ")
+             + f"Calendrier IPO Nasdaq inaccessible pour {ym} après {tries} essais ({type(err).__name__}). "
+             + "Rapport non mis à jour.")
+
+
+def fetch_calendar(start: str, today: date) -> list[dict]:
+    """Lignes du calendrier Nasdaq. Un mois n'est figé que s'il a été téléchargé plus de 40 jours
+    après sa clôture : sinon, après une longue panne, il resterait incomplet en cache."""
+    # Dates de téléchargement ; un mois en cache sans date est antérieur à ce suivi et déjà figé.
+    fetched = json.loads(NASDAQ_FETCHED.read_text(encoding="utf-8")) if NASDAQ_FETCHED.exists() else {}
+    rows = []
+    for ym in month_range(start, today):
+        path = CACHE / f"nasdaq_{ym}.json"
+        y, m = map(int, ym.split("-"))
+        freeze_day = date(y + (m == 12), m % 12 + 1, 1) + timedelta(days=40)
+        if path.exists() and (ym not in fetched or date.fromisoformat(fetched[ym]) > freeze_day):
+            rows += json.loads(path.read_text(encoding="utf-8"))
+            continue
+        month = nasdaq_get(ym)
+        path.write_text(json.dumps(month, ensure_ascii=False, indent=1), encoding="utf-8")
+        fetched[ym] = today.isoformat()
+        NASDAQ_FETCHED.write_text(json.dumps(fetched, indent=1), encoding="utf-8")
+        rows += month
+        time.sleep(0.5)
     return rows
 
 
@@ -95,21 +121,20 @@ def to_float(s):
 
 def load_ipos(start: str, today: date) -> pd.DataFrame:
     rows = []
-    for ym in month_range(start, today):
-        for r in fetch_month(ym, today):
-            tk = (r.get("proposedTickerSymbol") or "").strip().upper()
-            exch = (r.get("proposedExchange") or "").strip()
-            if not tk or not exch.upper().startswith(US_EXCHANGES):
-                continue
-            rows.append({
-                "ticker": tk,
-                "name": (r.get("companyName") or "").strip(),
-                "date": datetime.strptime(r["pricedDate"], "%m/%d/%Y").date(),
-                "refPrice": to_float(r.get("proposedSharePrice")),
-                "dealSize": to_float(r.get("dollarValueOfSharesOffered")),
-                "exch": exch,
-                "type": "ipo",
-            })
+    for r in fetch_calendar(start, today):
+        tk = (r.get("proposedTickerSymbol") or "").strip().upper()
+        exch = (r.get("proposedExchange") or "").strip()
+        if not tk or not exch.upper().startswith(US_EXCHANGES):
+            continue
+        rows.append({
+            "ticker": tk,
+            "name": (r.get("companyName") or "").strip(),
+            "date": datetime.strptime(r["pricedDate"], "%m/%d/%Y").date(),
+            "refPrice": to_float(r.get("proposedSharePrice")),
+            "dealSize": to_float(r.get("dollarValueOfSharesOffered")),
+            "exch": exch,
+            "type": "ipo",
+        })
     df = pd.DataFrame(rows).drop_duplicates("ticker", keep="last")
     return df.sort_values("date", ascending=False).reset_index(drop=True)
 

@@ -578,5 +578,15 @@
   "sector": "Consumer Cyclical",
   "industry": "Restaurants",
   "longName": "MasterBeef Group"
+ },
+ "QNT": {
+  "sector": "Technology",
+  "industry": "Software - Application",
+  "longName": "Quantinuum Inc."
+ },
+ "MAIR": {
+  "sector": "Industrials",
+  "industry": "Building Products & Equipment",
+  "longName": "Madison Air Solutions Corporation"
  }
 }

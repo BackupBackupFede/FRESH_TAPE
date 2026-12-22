@@ -424,6 +424,11 @@
 "price": 8.0,
 "spac": false
 },
+"edgar/data/1832487/0001437749-26-038931.txt": {
+"ipo": false,
+"price": 6.5,
+"spac": false
+},
 "edgar/data/1837254/0001213900-25-106989.txt": {
 "ipo": true,
 "price": null,
@@ -777,6 +782,11 @@
 "edgar/data/1973062/0001493152-26-024102.txt": {
 "ipo": true,
 "price": 4.0,
+"spac": false
+},
+"edgar/data/1973276/0001493152-26-057152.txt": {
+"ipo": true,
+"price": 6.0,
 "spac": false
 },
 "edgar/data/1975641/0001213900-25-001670.txt": {
@@ -3389,6 +3399,11 @@
 "price": 10.0,
 "spac": true
 },
+"edgar/data/2133939/0001104659-26-134497.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
 "edgar/data/2134856/0001829126-26-009017.txt": {
 "ipo": true,
 "price": 10.0,
@@ -3405,6 +3420,11 @@
 "spac": true
 },
 "edgar/data/2137777/0001193125-26-301373.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2137779/0001193125-26-485374.txt": {
 "ipo": true,
 "price": 10.0,
 "spac": true
@@ -3427,6 +3447,11 @@
 "edgar/data/2140030/0001213900-26-089123.txt": {
 "ipo": true,
 "price": null,
+"spac": true
+},
+"edgar/data/2140589/0001213900-26-131176.txt": {
+"ipo": true,
+"price": 10.0,
 "spac": true
 },
 "edgar/data/2141406/0001628280-26-064097.txt": {
@@ -3480,6 +3505,16 @@
 "spac": true
 },
 "edgar/data/2153598/0001193125-26-421735.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2160342/0001104659-26-139253.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2160422/0001104659-26-137940.txt": {
 "ipo": true,
 "price": 10.0,
 "spac": true

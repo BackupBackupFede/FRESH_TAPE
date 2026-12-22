@@ -1,0 +1,3517 @@
+{
+"edgar/data/101382/0001193125-25-132102.txt": {
+"ipo": false,
+"price": 25.0,
+"spac": false
+},
+"edgar/data/1035354/0001193125-26-263914.txt": {
+"ipo": true,
+"price": 11.0,
+"spac": false
+},
+"edgar/data/1066764/0001493152-26-007618.txt": {
+"ipo": false,
+"price": 4.0,
+"spac": false
+},
+"edgar/data/1070965/0001104659-26-119890.txt": {
+"ipo": true,
+"price": null,
+"spac": false
+},
+"edgar/data/1139685/0001213900-26-018039.txt": {
+"ipo": true,
+"price": null,
+"spac": false
+},
+"edgar/data/1140215/0001493152-25-026458.txt": {
+"ipo": true,
+"price": 4.0,
+"spac": false
+},
+"edgar/data/1178697/0001641172-25-017383.txt": {
+"ipo": false,
+"price": 0.75,
+"spac": false
+},
+"edgar/data/1181412/0001628280-26-042639.txt": {
+"ipo": true,
+"price": 135.0,
+"spac": false
+},
+"edgar/data/1263364/0001493152-26-032040.txt": {
+"ipo": true,
+"price": 4.85,
+"spac": false
+},
+"edgar/data/1267395/0001628280-25-023859.txt": {
+"ipo": true,
+"price": 30.0,
+"spac": false
+},
+"edgar/data/1297107/0000950170-25-092949.txt": {
+"ipo": true,
+"price": null,
+"spac": false
+},
+"edgar/data/1317685/0001628280-25-044698.txt": {
+"ipo": true,
+"price": 22.0,
+"spac": false
+},
+"edgar/data/1336706/0001104659-25-014328.txt": {
+"ipo": true,
+"price": 14.5,
+"spac": false
+},
+"edgar/data/1337634/0001193125-25-206300.txt": {
+"ipo": true,
+"price": 23.5,
+"spac": false
+},
+"edgar/data/1378325/0001193125-25-155088.txt": {
+"ipo": true,
+"price": 5.0,
+"spac": false
+},
+"edgar/data/1432364/0001292814-26-003646.txt": {
+"ipo": false,
+"price": null,
+"spac": false
+},
+"edgar/data/1438472/0001628280-25-040374.txt": {
+"ipo": true,
+"price": 23.0,
+"spac": false
+},
+"edgar/data/1443575/0001829126-25-005994.txt": {
+"ipo": true,
+"price": 23.0,
+"spac": false
+},
+"edgar/data/1462418/0001104659-25-043514.txt": {
+"ipo": false,
+"price": null,
+"spac": false
+},
+"edgar/data/1464521/0001628280-25-039265.txt": {
+"ipo": true,
+"price": 19.0,
+"spac": false
+},
+"edgar/data/1468642/0001213900-25-064677.txt": {
+"ipo": false,
+"price": 24.25,
+"spac": false
+},
+"edgar/data/1489993/0001628280-26-032843.txt": {
+"ipo": true,
+"price": 15.0,
+"spac": false
+},
+"edgar/data/1493318/0001213900-25-043558.txt": {
+"ipo": true,
+"price": 52.0,
+"spac": false
+},
+"edgar/data/1500412/0001193125-25-169401.txt": {
+"ipo": true,
+"price": 24.0,
+"spac": false
+},
+"edgar/data/1517681/0001641172-25-024613.txt": {
+"ipo": false,
+"price": 4.0,
+"spac": false
+},
+"edgar/data/1524566/0001628280-25-056780.txt": {
+"ipo": true,
+"price": 14.0,
+"spac": false
+},
+"edgar/data/1531193/0001140361-26-025790.txt": {
+"ipo": true,
+"price": 12.5,
+"spac": false
+},
+"edgar/data/1537435/0001537435-25-000095.txt": {
+"ipo": false,
+"price": 5.0,
+"spac": false
+},
+"edgar/data/1540171/0001193125-26-197686.txt": {
+"ipo": true,
+"price": 18.0,
+"spac": false
+},
+"edgar/data/1557798/0001683168-25-002432.txt": {
+"ipo": false,
+"price": 4.0,
+"spac": false
+},
+"edgar/data/1560672/0001999371-26-007092.txt": {
+"ipo": true,
+"price": null,
+"spac": false
+},
+"edgar/data/1561032/0001628280-26-026541.txt": {
+"ipo": true,
+"price": 12.0,
+"spac": false
+},
+"edgar/data/1561861/0001193125-25-270444.txt": {
+"ipo": true,
+"price": 19.0,
+"spac": false
+},
+"edgar/data/1577445/0001493152-25-006045.txt": {
+"ipo": false,
+"price": 6.5,
+"spac": false
+},
+"edgar/data/1579878/0001628280-25-037014.txt": {
+"ipo": true,
+"price": 33.0,
+"spac": false
+},
+"edgar/data/1580149/0001520138-25-000292.txt": {
+"ipo": false,
+"price": null,
+"spac": false
+},
+"edgar/data/1585389/0001193125-25-071444.txt": {
+"ipo": true,
+"price": 30.0,
+"spac": false
+},
+"edgar/data/1600222/0001193125-25-235971.txt": {
+"ipo": true,
+"price": 32.0,
+"spac": false
+},
+"edgar/data/1603015/0001603015-25-000031.txt": {
+"ipo": true,
+"price": 46.0,
+"spac": false
+},
+"edgar/data/1605888/0001213900-25-006537.txt": {
+"ipo": false,
+"price": null,
+"spac": false
+},
+"edgar/data/1606242/0001213900-26-007731.txt": {
+"ipo": true,
+"price": null,
+"spac": false
+},
+"edgar/data/1610820/0001641172-25-006359.txt": {
+"ipo": true,
+"price": 4.5,
+"spac": false
+},
+"edgar/data/1611115/0001193125-25-137394.txt": {
+"ipo": true,
+"price": 19.0,
+"spac": false
+},
+"edgar/data/1633369/0001213900-26-023677.txt": {
+"ipo": true,
+"price": null,
+"spac": false
+},
+"edgar/data/1638911/0001213900-26-058179.txt": {
+"ipo": false,
+"price": 8.2,
+"spac": false
+},
+"edgar/data/1639723/0001628280-25-047640.txt": {
+"ipo": true,
+"price": 25.0,
+"spac": false
+},
+"edgar/data/1657677/0001193125-26-265983.txt": {
+"ipo": true,
+"price": 20.0,
+"spac": false
+},
+"edgar/data/1673743/0001193125-25-125262.txt": {
+"ipo": true,
+"price": 32.0,
+"spac": false
+},
+"edgar/data/1674632/0001193125-25-017676.txt": {
+"ipo": true,
+"price": 17.0,
+"spac": false
+},
+"edgar/data/1684688/0001493152-26-001253.txt": {
+"ipo": false,
+"price": 8.0,
+"spac": false
+},
+"edgar/data/1691082/0001193125-25-201757.txt": {
+"ipo": true,
+"price": 15.0,
+"spac": false
+},
+"edgar/data/1693736/0001628280-26-003334.txt": {
+"ipo": true,
+"price": 24.5,
+"spac": false
+},
+"edgar/data/1696556/0001193125-26-041885.txt": {
+"ipo": true,
+"price": 18.0,
+"spac": false
+},
+"edgar/data/1699350/0001628280-25-037109.txt": {
+"ipo": true,
+"price": 15.0,
+"spac": false
+},
+"edgar/data/1699963/0001628280-26-046635.txt": {
+"ipo": true,
+"price": 25.0,
+"spac": false
+},
+"edgar/data/1709628/0001683168-25-000623.txt": {
+"ipo": true,
+"price": null,
+"spac": false
+},
+"edgar/data/1740604/0001628280-26-003180.txt": {
+"ipo": true,
+"price": 18.0,
+"spac": false
+},
+"edgar/data/1745648/0001193125-26-328422.txt": {
+"ipo": true,
+"price": 16.0,
+"spac": false
+},
+"edgar/data/1750704/0001628280-26-032207.txt": {
+"ipo": true,
+"price": 26.0,
+"spac": false
+},
+"edgar/data/1756064/0001493152-26-004930.txt": {
+"ipo": true,
+"price": null,
+"spac": false
+},
+"edgar/data/1769628/0001193125-25-067651.txt": {
+"ipo": true,
+"price": 40.0,
+"spac": false
+},
+"edgar/data/1770069/0001193125-25-251611.txt": {
+"ipo": true,
+"price": 17.0,
+"spac": false
+},
+"edgar/data/1774857/0001193125-25-026060.txt": {
+"ipo": true,
+"price": 16.0,
+"spac": false
+},
+"edgar/data/1778922/0001628280-26-006068.txt": {
+"ipo": true,
+"price": 16.0,
+"spac": false
+},
+"edgar/data/1784570/0001193125-25-265029.txt": {
+"ipo": true,
+"price": 34.0,
+"spac": false
+},
+"edgar/data/1786471/0001493152-25-017862.txt": {
+"ipo": true,
+"price": null,
+"spac": false
+},
+"edgar/data/1787117/0001104659-26-088733.txt": {
+"ipo": true,
+"price": 15.0,
+"spac": false
+},
+"edgar/data/1788060/0001628280-25-030832.txt": {
+"ipo": true,
+"price": 31.0,
+"spac": false
+},
+"edgar/data/1788451/0001193125-26-029993.txt": {
+"ipo": true,
+"price": 19.0,
+"spac": false
+},
+"edgar/data/1791145/0001477932-25-002954.txt": {
+"ipo": false,
+"price": null,
+"spac": false
+},
+"edgar/data/1794546/0000950170-25-098125.txt": {
+"ipo": true,
+"price": 15.0,
+"spac": false
+},
+"edgar/data/1795586/0001628280-25-030855.txt": {
+"ipo": true,
+"price": 27.0,
+"spac": false
+},
+"edgar/data/1795851/0001663577-26-000271.txt": {
+"ipo": false,
+"price": null,
+"spac": false
+},
+"edgar/data/1802369/0001193125-26-403094.txt": {
+"ipo": true,
+"price": 17.0,
+"spac": false
+},
+"edgar/data/1805526/0001213900-25-105278.txt": {
+"ipo": false,
+"price": null,
+"spac": false
+},
+"edgar/data/1806540/0001628280-26-067048.txt": {
+"ipo": true,
+"price": 18.0,
+"spac": false
+},
+"edgar/data/1811935/0001628280-25-042213.txt": {
+"ipo": true,
+"price": 14.0,
+"spac": false
+},
+"edgar/data/1812727/0001493152-26-044088.txt": {
+"ipo": false,
+"price": null,
+"spac": false
+},
+"edgar/data/1818274/0001641172-25-010892.txt": {
+"ipo": true,
+"price": null,
+"spac": false
+},
+"edgar/data/1818643/0001193125-25-225090.txt": {
+"ipo": false,
+"price": 20.0,
+"spac": false
+},
+"edgar/data/1818643/0001193125-26-297648.txt": {
+"ipo": true,
+"price": null,
+"spac": false
+},
+"edgar/data/1825079/0001641172-25-024892.txt": {
+"ipo": true,
+"price": 3.0,
+"spac": false
+},
+"edgar/data/1827635/0001628280-26-005505.txt": {
+"ipo": true,
+"price": 17.0,
+"spac": false
+},
+"edgar/data/1828805/0001013762-25-003468.txt": {
+"ipo": false,
+"price": 5.25,
+"spac": false
+},
+"edgar/data/1829311/0001683168-25-004278.txt": {
+"ipo": true,
+"price": 8.0,
+"spac": false
+},
+"edgar/data/1837254/0001213900-25-106989.txt": {
+"ipo": true,
+"price": null,
+"spac": false
+},
+"edgar/data/1839970/0001193125-26-340215.txt": {
+"ipo": true,
+"price": 16.0,
+"spac": false
+},
+"edgar/data/1841644/0001213900-26-009315.txt": {
+"ipo": true,
+"price": 19.0,
+"spac": false
+},
+"edgar/data/1842295/0001193125-25-018482.txt": {
+"ipo": true,
+"price": 16.0,
+"spac": false
+},
+"edgar/data/1844505/0001628280-26-003925.txt": {
+"ipo": false,
+"price": null,
+"spac": false
+},
+"edgar/data/1846416/0001493152-25-002806.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/1849635/0001140361-25-013518.txt": {
+"ipo": true,
+"price": null,
+"spac": false
+},
+"edgar/data/1850351/0001193125-26-257410.txt": {
+"ipo": true,
+"price": 23.0,
+"spac": false
+},
+"edgar/data/1850733/0001213900-26-020875.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/1851491/0001575872-26-000343.txt": {
+"ipo": true,
+"price": null,
+"spac": false
+},
+"edgar/data/1853868/0001628280-26-034849.txt": {
+"ipo": true,
+"price": 27.0,
+"spac": false
+},
+"edgar/data/1853921/0001193125-26-316503.txt": {
+"ipo": true,
+"price": 15.0,
+"spac": false
+},
+"edgar/data/1859392/0001628280-25-028640.txt": {
+"ipo": false,
+"price": 19.0,
+"spac": false
+},
+"edgar/data/1859836/0001104659-26-047210.txt": {
+"ipo": true,
+"price": 20.0,
+"spac": false
+},
+"edgar/data/1860160/0001193125-25-175679.txt": {
+"ipo": true,
+"price": 45.0,
+"spac": false
+},
+"edgar/data/1861123/0001193125-26-039375.txt": {
+"ipo": true,
+"price": 18.0,
+"spac": false
+},
+"edgar/data/1871638/0001871638-26-000032.txt": {
+"ipo": false,
+"price": null,
+"spac": false
+},
+"edgar/data/1872195/0001104659-25-077583.txt": {
+"ipo": true,
+"price": 37.0,
+"spac": false
+},
+"edgar/data/1872228/0001193125-25-120889.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/1873454/0001731122-25-000554.txt": {
+"ipo": true,
+"price": 4.0,
+"spac": false
+},
+"edgar/data/1873951/0001193125-25-267098.txt": {
+"ipo": true,
+"price": 21.0,
+"spac": false
+},
+"edgar/data/1875016/0001641172-25-021687.txt": {
+"ipo": true,
+"price": 4.0,
+"spac": false
+},
+"edgar/data/1876042/0001193125-25-135795.txt": {
+"ipo": true,
+"price": 31.0,
+"spac": false
+},
+"edgar/data/1877184/0001193125-25-048462.txt": {
+"ipo": true,
+"price": 17.0,
+"spac": false
+},
+"edgar/data/1877971/0001213900-25-097580.txt": {
+"ipo": true,
+"price": 4.0,
+"spac": false
+},
+"edgar/data/1882782/0001193125-26-214819.txt": {
+"ipo": true,
+"price": 18.0,
+"spac": false
+},
+"edgar/data/1883437/0001013762-25-002304.txt": {
+"ipo": true,
+"price": 4.0,
+"spac": false
+},
+"edgar/data/1886428/0001193125-25-142810.txt": {
+"ipo": true,
+"price": 17.0,
+"spac": false
+},
+"edgar/data/1891027/0001104659-25-052048.txt": {
+"ipo": true,
+"price": 16.0,
+"spac": false
+},
+"edgar/data/1892704/0001493152-26-039415.txt": {
+"ipo": true,
+"price": null,
+"spac": false
+},
+"edgar/data/1894525/0001213900-25-041193.txt": {
+"ipo": true,
+"price": 4.0,
+"spac": false
+},
+"edgar/data/1898718/0001104659-26-060835.txt": {
+"ipo": true,
+"price": 15.0,
+"spac": false
+},
+"edgar/data/1900720/0001575872-25-000131.txt": {
+"ipo": true,
+"price": 4.1,
+"spac": false
+},
+"edgar/data/1903508/0001628280-26-004024.txt": {
+"ipo": true,
+"price": 12.25,
+"spac": false
+},
+"edgar/data/1903595/0001213900-25-021426.txt": {
+"ipo": true,
+"price": 4.0,
+"spac": false
+},
+"edgar/data/1903784/0001185185-26-003448.txt": {
+"ipo": true,
+"price": 13.0,
+"spac": false
+},
+"edgar/data/1906364/0001104659-25-007247.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/1907709/0001140361-26-043938.txt": {
+"ipo": true,
+"price": 18.0,
+"spac": false
+},
+"edgar/data/1912884/0001213900-25-098768.txt": {
+"ipo": true,
+"price": 4.0,
+"spac": false
+},
+"edgar/data/1912966/0001213900-25-118362.txt": {
+"ipo": true,
+"price": 8.0,
+"spac": false
+},
+"edgar/data/1918102/0001104659-26-075763.txt": {
+"ipo": false,
+"price": 16.0,
+"spac": false
+},
+"edgar/data/1918414/0001213900-26-010179.txt": {
+"ipo": true,
+"price": null,
+"spac": true
+},
+"edgar/data/1919776/0001104659-26-046160.txt": {
+"ipo": true,
+"price": 4.5,
+"spac": false
+},
+"edgar/data/1920406/0001140361-25-044540.txt": {
+"ipo": false,
+"price": null,
+"spac": false
+},
+"edgar/data/1921603/0001193125-26-264014.txt": {
+"ipo": true,
+"price": null,
+"spac": false
+},
+"edgar/data/1925062/0001628280-26-042580.txt": {
+"ipo": true,
+"price": 18.0,
+"spac": false
+},
+"edgar/data/1925283/0001628280-26-037044.txt": {
+"ipo": true,
+"price": 20.0,
+"spac": false
+},
+"edgar/data/1926293/0001493152-26-002087.txt": {
+"ipo": true,
+"price": null,
+"spac": false
+},
+"edgar/data/1926314/0001493152-26-028056.txt": {
+"ipo": true,
+"price": null,
+"spac": true
+},
+"edgar/data/1927958/0001641172-25-015147.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": false
+},
+"edgar/data/1933021/0001493152-25-005069.txt": {
+"ipo": true,
+"price": 4.0,
+"spac": false
+},
+"edgar/data/1934114/0001104659-26-057504.txt": {
+"ipo": true,
+"price": 21.0,
+"spac": false
+},
+"edgar/data/1936817/0001213900-25-032325.txt": {
+"ipo": true,
+"price": 4.0,
+"spac": false
+},
+"edgar/data/1938534/0001493152-25-005122.txt": {
+"ipo": true,
+"price": 4.5,
+"spac": false
+},
+"edgar/data/1940674/0001493152-26-005671.txt": {
+"ipo": false,
+"price": null,
+"spac": false
+},
+"edgar/data/1941029/0001575872-25-000219.txt": {
+"ipo": true,
+"price": 4.0,
+"spac": false
+},
+"edgar/data/1941158/0001575872-25-000188.txt": {
+"ipo": true,
+"price": 4.0,
+"spac": false
+},
+"edgar/data/1944712/0001013762-25-001683.txt": {
+"ipo": true,
+"price": 4.0,
+"spac": false
+},
+"edgar/data/1945565/0001213900-25-101062.txt": {
+"ipo": true,
+"price": 6.0,
+"spac": false
+},
+"edgar/data/1951070/0001628280-25-035928.txt": {
+"ipo": true,
+"price": 17.0,
+"spac": false
+},
+"edgar/data/1954488/0001213900-25-055414.txt": {
+"ipo": true,
+"price": 7.5,
+"spac": false
+},
+"edgar/data/1956439/0001213900-25-068890.txt": {
+"ipo": true,
+"price": null,
+"spac": true
+},
+"edgar/data/1958133/0001213900-25-005235.txt": {
+"ipo": true,
+"price": 4.0,
+"spac": false
+},
+"edgar/data/1958399/0001213900-25-010702.txt": {
+"ipo": true,
+"price": 4.0,
+"spac": false
+},
+"edgar/data/1960355/0001104659-26-062711.txt": {
+"ipo": true,
+"price": 7.75,
+"spac": false
+},
+"edgar/data/1960847/0001213900-25-005515.txt": {
+"ipo": true,
+"price": 4.0,
+"spac": false
+},
+"edgar/data/1966041/0001213900-26-072276.txt": {
+"ipo": true,
+"price": 17.0,
+"spac": false
+},
+"edgar/data/1967397/0001213900-25-017977.txt": {
+"ipo": true,
+"price": 4.0,
+"spac": false
+},
+"edgar/data/1969928/0001213900-25-005354.txt": {
+"ipo": true,
+"price": 4.0,
+"spac": false
+},
+"edgar/data/1972234/0001213900-26-077266.txt": {
+"ipo": false,
+"price": null,
+"spac": false
+},
+"edgar/data/1973062/0001493152-26-024102.txt": {
+"ipo": true,
+"price": 4.0,
+"spac": false
+},
+"edgar/data/1975641/0001213900-25-001670.txt": {
+"ipo": true,
+"price": 4.0,
+"spac": false
+},
+"edgar/data/1979414/0001829126-25-002051.txt": {
+"ipo": true,
+"price": null,
+"spac": false
+},
+"edgar/data/1979610/0001731122-25-000084.txt": {
+"ipo": true,
+"price": 4.0,
+"spac": false
+},
+"edgar/data/1980210/0001013762-25-003577.txt": {
+"ipo": true,
+"price": 4.0,
+"spac": false
+},
+"edgar/data/1981546/0001213900-25-095538.txt": {
+"ipo": true,
+"price": 24.0,
+"spac": false
+},
+"edgar/data/1982012/0001641172-25-018088.txt": {
+"ipo": true,
+"price": 4.0,
+"spac": false
+},
+"edgar/data/1982448/0001641172-25-002909.txt": {
+"ipo": true,
+"price": 4.0,
+"spac": false
+},
+"edgar/data/1982708/0001213900-25-015001.txt": {
+"ipo": true,
+"price": 5.0,
+"spac": false
+},
+"edgar/data/1982960/0001493152-25-016175.txt": {
+"ipo": true,
+"price": 4.0,
+"spac": false
+},
+"edgar/data/1982961/0001641172-25-015535.txt": {
+"ipo": true,
+"price": 5.0,
+"spac": false
+},
+"edgar/data/1983736/0001493152-26-048735.txt": {
+"ipo": false,
+"price": null,
+"spac": false
+},
+"edgar/data/1984124/0001213900-25-017858.txt": {
+"ipo": true,
+"price": 4.0,
+"spac": false
+},
+"edgar/data/1986817/0001193125-25-111995.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/1987189/0001893417-25-000019.txt": {
+"ipo": true,
+"price": 5.0,
+"spac": false
+},
+"edgar/data/1987363/0001140361-25-011710.txt": {
+"ipo": true,
+"price": 4.0,
+"spac": false
+},
+"edgar/data/1991592/0001213900-24-114202.txt": {
+"ipo": true,
+"price": 4.0,
+"spac": false
+},
+"edgar/data/1991605/0001213900-25-078692.txt": {
+"ipo": true,
+"price": 4.1,
+"spac": false
+},
+"edgar/data/1993097/0001213900-25-002376.txt": {
+"ipo": true,
+"price": 4.0,
+"spac": false
+},
+"edgar/data/1993400/0001641172-25-003009.txt": {
+"ipo": true,
+"price": 5.75,
+"spac": false
+},
+"edgar/data/1993431/0001213900-25-022083.txt": {
+"ipo": true,
+"price": 4.0,
+"spac": false
+},
+"edgar/data/1994214/0001493152-25-020306.txt": {
+"ipo": true,
+"price": null,
+"spac": false
+},
+"edgar/data/1995075/0001213900-25-092167.txt": {
+"ipo": true,
+"price": 4.0,
+"spac": false
+},
+"edgar/data/1995520/0001193125-25-107431.txt": {
+"ipo": true,
+"price": 15.0,
+"spac": false
+},
+"edgar/data/1995704/0001641172-25-003511.txt": {
+"ipo": true,
+"price": 4.0,
+"spac": false
+},
+"edgar/data/1997038/0001193125-26-422865.txt": {
+"ipo": true,
+"price": 16.0,
+"spac": false
+},
+"edgar/data/1997350/0001193125-25-164549.txt": {
+"ipo": true,
+"price": 21.0,
+"spac": false
+},
+"edgar/data/1997637/0001213900-25-030667.txt": {
+"ipo": true,
+"price": 4.0,
+"spac": false
+},
+"edgar/data/1998560/0001213900-25-002315.txt": {
+"ipo": true,
+"price": 4.0,
+"spac": false
+},
+"edgar/data/2001288/0001213900-25-019949.txt": {
+"ipo": true,
+"price": 4.0,
+"spac": false
+},
+"edgar/data/2001794/0001213900-25-033795.txt": {
+"ipo": true,
+"price": 4.0,
+"spac": false
+},
+"edgar/data/2002453/0001493152-25-008310.txt": {
+"ipo": true,
+"price": 4.0,
+"spac": false
+},
+"edgar/data/2002660/0001140361-26-018104.txt": {
+"ipo": true,
+"price": 50.0,
+"spac": false
+},
+"edgar/data/2002988/0001213900-26-108587.txt": {
+"ipo": true,
+"price": 12.0,
+"spac": false
+},
+"edgar/data/2003292/0002003292-25-000052.txt": {
+"ipo": true,
+"price": 40.0,
+"spac": false
+},
+"edgar/data/2003977/0001213900-25-066853.txt": {
+"ipo": true,
+"price": 4.0,
+"spac": false
+},
+"edgar/data/2004024/0001213900-25-028729.txt": {
+"ipo": true,
+"price": 4.0,
+"spac": false
+},
+"edgar/data/2004489/0001493152-25-008234.txt": {
+"ipo": true,
+"price": 4.0,
+"spac": false
+},
+"edgar/data/2004711/0001104659-26-079884.txt": {
+"ipo": true,
+"price": 29.0,
+"spac": false
+},
+"edgar/data/2005569/0001641172-25-017589.txt": {
+"ipo": true,
+"price": 4.0,
+"spac": false
+},
+"edgar/data/2006468/0001641172-25-024294.txt": {
+"ipo": true,
+"price": 4.0,
+"spac": false
+},
+"edgar/data/2006960/0001193125-26-351136.txt": {
+"ipo": true,
+"price": 22.0,
+"spac": false
+},
+"edgar/data/2007587/0001193125-25-115969.txt": {
+"ipo": true,
+"price": 16.0,
+"spac": false
+},
+"edgar/data/2007599/0001641172-25-020137.txt": {
+"ipo": true,
+"price": 4.0,
+"spac": false
+},
+"edgar/data/2007691/0001185185-26-003152.txt": {
+"ipo": true,
+"price": null,
+"spac": false
+},
+"edgar/data/2007702/0001213900-25-003870.txt": {
+"ipo": true,
+"price": 4.0,
+"spac": false
+},
+"edgar/data/2007825/0001193125-25-119969.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2007846/0001641172-25-016591.txt": {
+"ipo": true,
+"price": 4.0,
+"spac": false
+},
+"edgar/data/2007855/0001193125-25-012218.txt": {
+"ipo": true,
+"price": 25.0,
+"spac": false
+},
+"edgar/data/2008007/0001213900-25-061892.txt": {
+"ipo": true,
+"price": 4.0,
+"spac": false
+},
+"edgar/data/2009183/0001829126-25-002517.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2009233/0001213900-25-095198.txt": {
+"ipo": true,
+"price": 4.0,
+"spac": false
+},
+"edgar/data/2009312/0001493152-25-006199.txt": {
+"ipo": true,
+"price": 4.0,
+"spac": false
+},
+"edgar/data/2009714/0001641172-25-005493.txt": {
+"ipo": true,
+"price": 3.25,
+"spac": false
+},
+"edgar/data/2010499/0001493152-25-003427.txt": {
+"ipo": true,
+"price": 4.1,
+"spac": false
+},
+"edgar/data/2010959/0001213900-25-100561.txt": {
+"ipo": true,
+"price": 4.0,
+"spac": false
+},
+"edgar/data/2011458/0001493152-25-012859.txt": {
+"ipo": true,
+"price": 4.0,
+"spac": false
+},
+"edgar/data/2012219/0001213900-25-042797.txt": {
+"ipo": true,
+"price": 9.0,
+"spac": false
+},
+"edgar/data/2012318/0001213900-25-035659.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": false
+},
+"edgar/data/2012600/0001641172-25-024105.txt": {
+"ipo": true,
+"price": 4.0,
+"spac": false
+},
+"edgar/data/2013320/0001641172-25-025815.txt": {
+"ipo": true,
+"price": 4.0,
+"spac": false
+},
+"edgar/data/2013649/0001104659-25-036228.txt": {
+"ipo": true,
+"price": 28.0,
+"spac": false
+},
+"edgar/data/2014337/0001213900-25-101321.txt": {
+"ipo": true,
+"price": 5.0,
+"spac": false
+},
+"edgar/data/2014955/0001213900-25-039463.txt": {
+"ipo": true,
+"price": 4.0,
+"spac": false
+},
+"edgar/data/2017206/0001193125-25-008418.txt": {
+"ipo": false,
+"price": null,
+"spac": false
+},
+"edgar/data/2017758/0001213900-25-067578.txt": {
+"ipo": true,
+"price": 4.0,
+"spac": false
+},
+"edgar/data/2018222/0001641172-25-014455.txt": {
+"ipo": true,
+"price": 4.0,
+"spac": false
+},
+"edgar/data/2018462/0001493152-25-002379.txt": {
+"ipo": true,
+"price": 4.0,
+"spac": false
+},
+"edgar/data/2018529/0001013762-25-004259.txt": {
+"ipo": true,
+"price": 7.0,
+"spac": false
+},
+"edgar/data/2019410/0001104659-25-060762.txt": {
+"ipo": true,
+"price": 21.0,
+"spac": false
+},
+"edgar/data/2020027/0001213900-25-027705.txt": {
+"ipo": false,
+"price": 0.6,
+"spac": false
+},
+"edgar/data/2020228/0001213900-25-062117.txt": {
+"ipo": true,
+"price": null,
+"spac": false
+},
+"edgar/data/2020737/0001493152-25-023175.txt": {
+"ipo": false,
+"price": 4.0,
+"spac": false
+},
+"edgar/data/2020932/0001104659-26-011523.txt": {
+"ipo": true,
+"price": 16.0,
+"spac": false
+},
+"edgar/data/2021688/0001493152-25-002060.txt": {
+"ipo": true,
+"price": 4.0,
+"spac": false
+},
+"edgar/data/2021728/0001628280-26-035214.txt": {
+"ipo": true,
+"price": 185.0,
+"spac": false
+},
+"edgar/data/2021880/0001193125-26-138102.txt": {
+"ipo": true,
+"price": 20.0,
+"spac": false
+},
+"edgar/data/2022308/0001477932-25-007256.txt": {
+"ipo": true,
+"price": null,
+"spac": false
+},
+"edgar/data/2023016/0001104659-25-097840.txt": {
+"ipo": true,
+"price": 11.65,
+"spac": false
+},
+"edgar/data/2023311/0001104659-25-006029.txt": {
+"ipo": true,
+"price": 17.25,
+"spac": false
+},
+"edgar/data/2023796/0001641172-25-026583.txt": {
+"ipo": true,
+"price": 4.0,
+"spac": false
+},
+"edgar/data/2024114/0001641172-25-025766.txt": {
+"ipo": true,
+"price": 4.0,
+"spac": false
+},
+"edgar/data/2024258/0001493152-25-022234.txt": {
+"ipo": true,
+"price": 4.0,
+"spac": false
+},
+"edgar/data/2024306/0001493152-25-009495.txt": {
+"ipo": true,
+"price": 4.125,
+"spac": false
+},
+"edgar/data/2024460/0001213900-25-048071.txt": {
+"ipo": true,
+"price": null,
+"spac": true
+},
+"edgar/data/2024656/0001213900-25-057878.txt": {
+"ipo": true,
+"price": 4.0,
+"spac": false
+},
+"edgar/data/2024876/0001213900-25-032897.txt": {
+"ipo": true,
+"price": 4.0,
+"spac": false
+},
+"edgar/data/2025218/0001213900-25-062254.txt": {
+"ipo": true,
+"price": 4.0,
+"spac": false
+},
+"edgar/data/2025401/0001213900-25-018222.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2025416/0001193125-25-240757.txt": {
+"ipo": true,
+"price": null,
+"spac": false
+},
+"edgar/data/2025608/0001641172-25-002529.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2025942/0001493152-25-012350.txt": {
+"ipo": true,
+"price": 4.0,
+"spac": false
+},
+"edgar/data/2026053/0001140361-26-018103.txt": {
+"ipo": true,
+"price": 50.0,
+"spac": false
+},
+"edgar/data/2026353/0001641172-25-003724.txt": {
+"ipo": true,
+"price": 4.3,
+"spac": false
+},
+"edgar/data/2026767/0001493152-25-018879.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2027160/0001641172-25-014929.txt": {
+"ipo": true,
+"price": 4.0,
+"spac": false
+},
+"edgar/data/2027262/0001641172-25-012221.txt": {
+"ipo": true,
+"price": 4.0,
+"spac": false
+},
+"edgar/data/2027265/0001641172-25-003657.txt": {
+"ipo": true,
+"price": 4.0,
+"spac": false
+},
+"edgar/data/2027329/0001193125-26-231760.txt": {
+"ipo": true,
+"price": 6.25,
+"spac": false
+},
+"edgar/data/2027360/0001641172-25-000222.txt": {
+"ipo": true,
+"price": 4.5,
+"spac": false
+},
+"edgar/data/2027708/0001213900-25-001321.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2027722/0001213900-25-060039.txt": {
+"ipo": true,
+"price": 5.0,
+"spac": false
+},
+"edgar/data/2027815/0002027815-25-000012.txt": {
+"ipo": true,
+"price": 4.0,
+"spac": false
+},
+"edgar/data/2028201/0001213900-25-006259.txt": {
+"ipo": true,
+"price": null,
+"spac": true
+},
+"edgar/data/2028355/0001477932-25-000954.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2028516/0001437749-25-003437.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2028614/0001213900-25-007724.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2028735/0001213900-25-064326.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2029039/0001641172-25-023826.txt": {
+"ipo": true,
+"price": 8.0,
+"spac": false
+},
+"edgar/data/2029118/0001193125-25-018576.txt": {
+"ipo": true,
+"price": 20.0,
+"spac": false
+},
+"edgar/data/2029138/0001213900-25-021563.txt": {
+"ipo": true,
+"price": 4.0,
+"spac": false
+},
+"edgar/data/2029976/0001213900-25-010639.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2030277/0001829126-25-008019.txt": {
+"ipo": true,
+"price": 4.0,
+"spac": false
+},
+"edgar/data/2030482/0001213900-25-003871.txt": {
+"ipo": true,
+"price": null,
+"spac": true
+},
+"edgar/data/2030522/0001213900-25-023257.txt": {
+"ipo": true,
+"price": 4.0,
+"spac": false
+},
+"edgar/data/2030617/0001829126-25-006957.txt": {
+"ipo": true,
+"price": 4.0,
+"spac": false
+},
+"edgar/data/2030663/0001213900-25-027678.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2030763/0001493152-25-007800.txt": {
+"ipo": true,
+"price": 4.5,
+"spac": false
+},
+"edgar/data/2030781/0001193125-25-026566.txt": {
+"ipo": true,
+"price": null,
+"spac": false
+},
+"edgar/data/2030834/0001213900-24-114194.txt": {
+"ipo": true,
+"price": 4.0,
+"spac": false
+},
+"edgar/data/2030954/0001493152-25-006531.txt": {
+"ipo": true,
+"price": 6.0,
+"spac": false
+},
+"edgar/data/2031009/0001213900-25-006549.txt": {
+"ipo": true,
+"price": 4.0,
+"spac": false
+},
+"edgar/data/2031688/0001213900-25-062147.txt": {
+"ipo": true,
+"price": null,
+"spac": false
+},
+"edgar/data/2032341/0001213900-26-035233.txt": {
+"ipo": true,
+"price": null,
+"spac": false
+},
+"edgar/data/2032545/0001493152-25-005135.txt": {
+"ipo": true,
+"price": 4.0,
+"spac": false
+},
+"edgar/data/2032755/0001213900-25-033838.txt": {
+"ipo": true,
+"price": null,
+"spac": false
+},
+"edgar/data/2033122/0001829126-25-003237.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2033377/0001213900-25-064701.txt": {
+"ipo": true,
+"price": 4.0,
+"spac": false
+},
+"edgar/data/2033515/0001213900-25-028000.txt": {
+"ipo": true,
+"price": null,
+"spac": false
+},
+"edgar/data/2033593/0001213900-25-008302.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2033991/0001213900-25-034703.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2034037/0001213900-25-027276.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2034266/0001213900-25-106079.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2034267/0001213900-25-079372.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2034268/0001213900-25-058422.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2034269/0001213900-25-039125.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2034313/0001213900-25-057459.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2034334/0001140361-25-004482.txt": {
+"ipo": true,
+"price": 9.09,
+"spac": true
+},
+"edgar/data/2034723/0001213900-25-097758.txt": {
+"ipo": true,
+"price": 5.0,
+"spac": false
+},
+"edgar/data/2035016/0001213900-25-003970.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2035149/0001193125-25-007794.txt": {
+"ipo": true,
+"price": 24.0,
+"spac": false
+},
+"edgar/data/2035173/0001140361-25-019435.txt": {
+"ipo": true,
+"price": null,
+"spac": true
+},
+"edgar/data/2035304/0001193125-25-022729.txt": {
+"ipo": true,
+"price": 16.0,
+"spac": false
+},
+"edgar/data/2035709/0001641172-25-006131.txt": {
+"ipo": true,
+"price": 4.0,
+"spac": false
+},
+"edgar/data/2035832/0001193125-26-009078.txt": {
+"ipo": true,
+"price": 18.0,
+"spac": false
+},
+"edgar/data/2035992/0001213900-25-100671.txt": {
+"ipo": true,
+"price": null,
+"spac": false
+},
+"edgar/data/2036042/0001193125-25-022709.txt": {
+"ipo": true,
+"price": 18.0,
+"spac": false
+},
+"edgar/data/2036307/0001641172-25-011844.txt": {
+"ipo": true,
+"price": 4.0,
+"spac": false
+},
+"edgar/data/2036973/0001829126-25-002263.txt": {
+"ipo": true,
+"price": null,
+"spac": true
+},
+"edgar/data/2037431/0001829126-25-003907.txt": {
+"ipo": true,
+"price": null,
+"spac": true
+},
+"edgar/data/2038378/0001213900-25-099963.txt": {
+"ipo": true,
+"price": 4.0,
+"spac": false
+},
+"edgar/data/2039072/0001683168-26-007775.txt": {
+"ipo": false,
+"price": null,
+"spac": false
+},
+"edgar/data/2039273/0001213900-26-014610.txt": {
+"ipo": true,
+"price": 4.0,
+"spac": false
+},
+"edgar/data/2039972/0001104659-26-032881.txt": {
+"ipo": true,
+"price": null,
+"spac": false
+},
+"edgar/data/2040127/0001193125-25-026168.txt": {
+"ipo": true,
+"price": 22.0,
+"spac": false
+},
+"edgar/data/2040290/0001641172-25-000557.txt": {
+"ipo": true,
+"price": 5.0,
+"spac": false
+},
+"edgar/data/2040381/0001829126-25-004601.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2040475/0001213900-25-091724.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2040491/0001104659-25-058563.txt": {
+"ipo": true,
+"price": 17.0,
+"spac": false
+},
+"edgar/data/2040807/0001193125-25-018405.txt": {
+"ipo": true,
+"price": 18.0,
+"spac": false
+},
+"edgar/data/2041047/0001213900-25-040894.txt": {
+"ipo": true,
+"price": null,
+"spac": true
+},
+"edgar/data/2041338/0001641172-25-020588.txt": {
+"ipo": true,
+"price": 4.0,
+"spac": false
+},
+"edgar/data/2041493/0001213900-25-109483.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2041829/0001493152-25-013607.txt": {
+"ipo": true,
+"price": 4.0,
+"spac": false
+},
+"edgar/data/2042022/0001213900-25-073279.txt": {
+"ipo": true,
+"price": 17.0,
+"spac": false
+},
+"edgar/data/2042182/0001213900-25-046913.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2042292/0001213900-25-093940.txt": {
+"ipo": true,
+"price": null,
+"spac": true
+},
+"edgar/data/2042347/0001193125-26-201758.txt": {
+"ipo": true,
+"price": 18.0,
+"spac": false
+},
+"edgar/data/2042460/0001213900-25-101309.txt": {
+"ipo": true,
+"price": null,
+"spac": true
+},
+"edgar/data/2042902/0001213900-25-061180.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2043508/0001477932-25-007409.txt": {
+"ipo": true,
+"price": null,
+"spac": true
+},
+"edgar/data/2043630/0001829126-25-007803.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2043699/0001213900-25-019042.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2043766/0001140361-25-025356.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2044009/0001193125-25-123668.txt": {
+"ipo": true,
+"price": null,
+"spac": true
+},
+"edgar/data/2044241/0001493152-25-012451.txt": {
+"ipo": true,
+"price": 4.0,
+"spac": false
+},
+"edgar/data/2044255/0001193125-25-120412.txt": {
+"ipo": true,
+"price": 12.8,
+"spac": false
+},
+"edgar/data/2044523/0001641172-25-017649.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2044635/0001013762-25-001004.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2044725/0001193125-25-270066.txt": {
+"ipo": true,
+"price": 16.0,
+"spac": false
+},
+"edgar/data/2044817/0001193125-26-202944.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2044950/0001628280-26-068563.txt": {
+"ipo": true,
+"price": 16.0,
+"spac": false
+},
+"edgar/data/2045473/0001829126-25-003240.txt": {
+"ipo": true,
+"price": null,
+"spac": true
+},
+"edgar/data/2046042/0001104659-25-063231.txt": {
+"ipo": true,
+"price": 15.0,
+"spac": false
+},
+"edgar/data/2046117/0001641172-25-023166.txt": {
+"ipo": true,
+"price": 4.0,
+"spac": false
+},
+"edgar/data/2046386/0001193125-25-323742.txt": {
+"ipo": true,
+"price": 29.0,
+"spac": false
+},
+"edgar/data/2046573/0001641172-25-012990.txt": {
+"ipo": true,
+"price": 4.0,
+"spac": false
+},
+"edgar/data/2046656/0001213900-25-056693.txt": {
+"ipo": true,
+"price": 5.0,
+"spac": false
+},
+"edgar/data/2047148/0001213900-25-072850.txt": {
+"ipo": true,
+"price": 5.0,
+"spac": false
+},
+"edgar/data/2047177/0001213900-25-088319.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2047190/0001493152-25-018140.txt": {
+"ipo": true,
+"price": 4.0,
+"spac": false
+},
+"edgar/data/2047273/0001213900-25-076323.txt": {
+"ipo": true,
+"price": 4.0,
+"spac": false
+},
+"edgar/data/2047455/0001829126-25-001881.txt": {
+"ipo": true,
+"price": null,
+"spac": true
+},
+"edgar/data/2047497/0001104659-25-018260.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2048271/0001493152-25-023668.txt": {
+"ipo": true,
+"price": null,
+"spac": false
+},
+"edgar/data/2048948/0001213900-25-035003.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2048951/0001213900-25-018448.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2049187/0001213900-25-064537.txt": {
+"ipo": true,
+"price": null,
+"spac": false
+},
+"edgar/data/2049248/0001929980-25-000348.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2049662/0001104659-25-044283.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2049717/0001213900-25-120247.txt": {
+"ipo": true,
+"price": 4.0,
+"spac": false
+},
+"edgar/data/2050501/0001641172-25-014598.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2051587/0001213900-25-054193.txt": {
+"ipo": true,
+"price": null,
+"spac": true
+},
+"edgar/data/2051820/0001628280-26-002468.txt": {
+"ipo": true,
+"price": 25.0,
+"spac": false
+},
+"edgar/data/2051985/0001213900-25-122936.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2052161/0001213900-25-037749.txt": {
+"ipo": true,
+"price": null,
+"spac": true
+},
+"edgar/data/2052162/0001213900-25-037755.txt": {
+"ipo": true,
+"price": null,
+"spac": true
+},
+"edgar/data/2052243/0001213900-25-121108.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2052547/0001104659-25-046721.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2052568/0001193125-25-202469.txt": {
+"ipo": true,
+"price": 28.0,
+"spac": false
+},
+"edgar/data/2052959/0001193125-25-173603.txt": {
+"ipo": false,
+"price": null,
+"spac": false
+},
+"edgar/data/2053033/0001493152-25-014278.txt": {
+"ipo": true,
+"price": 4.0,
+"spac": false
+},
+"edgar/data/2053641/0001104659-25-081662.txt": {
+"ipo": true,
+"price": null,
+"spac": false
+},
+"edgar/data/2053799/0001213900-25-048305.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2053927/0001829126-25-004031.txt": {
+"ipo": true,
+"price": null,
+"spac": true
+},
+"edgar/data/2054174/0001213900-25-035533.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2054272/0001213900-25-060748.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2054696/0001193125-25-163597.txt": {
+"ipo": true,
+"price": 21.0,
+"spac": false
+},
+"edgar/data/2054876/0001213900-25-060721.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2055459/0001213900-25-038473.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2055592/0001104659-25-089710.txt": {
+"ipo": true,
+"price": 28.0,
+"spac": false
+},
+"edgar/data/2055879/0001140361-25-024650.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2056263/0001213900-25-044982.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2056611/0001193125-26-340329.txt": {
+"ipo": true,
+"price": 18.0,
+"spac": false
+},
+"edgar/data/2056634/0001213900-25-046578.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2057030/0001213900-25-055682.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2057043/0001213900-25-044744.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2057463/0001104659-25-064936.txt": {
+"ipo": false,
+"price": null,
+"spac": false
+},
+"edgar/data/2057463/0001104659-25-116243.txt": {
+"ipo": false,
+"price": null,
+"spac": false
+},
+"edgar/data/2058349/0001213900-25-073244.txt": {
+"ipo": true,
+"price": 4.0,
+"spac": false
+},
+"edgar/data/2058359/0001213900-25-047444.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2058584/0001641172-25-022921.txt": {
+"ipo": true,
+"price": 4.0,
+"spac": false
+},
+"edgar/data/2058707/0001193125-26-334997.txt": {
+"ipo": true,
+"price": 17.0,
+"spac": false
+},
+"edgar/data/2059033/0001213900-25-059165.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2059165/0001829126-25-006005.txt": {
+"ipo": true,
+"price": 8.57,
+"spac": true
+},
+"edgar/data/2059654/0001185185-25-000641.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2060016/0001213900-25-101076.txt": {
+"ipo": true,
+"price": 4.0,
+"spac": false
+},
+"edgar/data/2060083/0001213900-25-087229.txt": {
+"ipo": true,
+"price": 4.0,
+"spac": false
+},
+"edgar/data/2060337/0001213900-25-048902.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2061379/0001213900-25-058108.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2061473/0001641172-25-010061.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2062440/0001213900-26-009883.txt": {
+"ipo": true,
+"price": null,
+"spac": false
+},
+"edgar/data/2062583/0001628280-26-015648.txt": {
+"ipo": true,
+"price": 20.0,
+"spac": false
+},
+"edgar/data/2063196/0001193125-25-207534.txt": {
+"ipo": true,
+"price": 19.0,
+"spac": false
+},
+"edgar/data/2063816/0001213900-25-059946.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2063863/0001104659-25-106442.txt": {
+"ipo": true,
+"price": 9.0,
+"spac": false
+},
+"edgar/data/2064124/0002064124-25-000013.txt": {
+"ipo": true,
+"price": 25.0,
+"spac": false
+},
+"edgar/data/2064177/0001185185-25-001681.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2064355/0001193125-25-225161.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2064658/0001213900-25-059356.txt": {
+"ipo": true,
+"price": null,
+"spac": true
+},
+"edgar/data/2064683/0001213900-25-060463.txt": {
+"ipo": true,
+"price": null,
+"spac": true
+},
+"edgar/data/2064947/0001193125-25-206805.txt": {
+"ipo": true,
+"price": 20.0,
+"spac": false
+},
+"edgar/data/2065601/0001104659-25-114684.txt": {
+"ipo": true,
+"price": 21.0,
+"spac": false
+},
+"edgar/data/2065636/0001193125-26-046879.txt": {
+"ipo": true,
+"price": 25.0,
+"spac": false
+},
+"edgar/data/2065661/0001477932-26-002617.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2065708/0001193125-25-322948.txt": {
+"ipo": true,
+"price": 16.0,
+"spac": false
+},
+"edgar/data/2065779/0001829126-25-005671.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2065948/0001185185-25-000791.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2066836/0001062993-26-002473.txt": {
+"ipo": true,
+"price": null,
+"spac": false
+},
+"edgar/data/2067129/0001213900-25-094759.txt": {
+"ipo": true,
+"price": 20.0,
+"spac": false
+},
+"edgar/data/2067592/0001213900-25-074987.txt": {
+"ipo": true,
+"price": null,
+"spac": true
+},
+"edgar/data/2067674/0001539497-26-001250.txt": {
+"ipo": true,
+"price": 11.5,
+"spac": false
+},
+"edgar/data/2067767/0001493152-25-022642.txt": {
+"ipo": true,
+"price": 4.0,
+"spac": false
+},
+"edgar/data/2068385/0001829126-26-001448.txt": {
+"ipo": true,
+"price": 30.0,
+"spac": true
+},
+"edgar/data/2068454/0001829126-25-006758.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2068577/0002068577-25-000031.txt": {
+"ipo": true,
+"price": 20.0,
+"spac": false
+},
+"edgar/data/2069238/0001213900-25-065197.txt": {
+"ipo": true,
+"price": null,
+"spac": true
+},
+"edgar/data/2069604/0001104659-25-118023.txt": {
+"ipo": true,
+"price": null,
+"spac": false
+},
+"edgar/data/2069785/0001193125-25-288305.txt": {
+"ipo": true,
+"price": 8.0,
+"spac": false
+},
+"edgar/data/2069856/0001213900-25-070835.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2070542/0001213900-26-065972.txt": {
+"ipo": false,
+"price": 1.65,
+"spac": false
+},
+"edgar/data/2070602/0001185185-25-000940.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2070849/0001193125-25-270155.txt": {
+"ipo": true,
+"price": 60.0,
+"spac": false
+},
+"edgar/data/2070887/0001213900-25-107267.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2070900/0001829126-25-005885.txt": {
+"ipo": true,
+"price": null,
+"spac": true
+},
+"edgar/data/2070954/0001213900-25-118072.txt": {
+"ipo": true,
+"price": 4.0,
+"spac": false
+},
+"edgar/data/2071288/0001193125-25-316455.txt": {
+"ipo": true,
+"price": null,
+"spac": false
+},
+"edgar/data/2071778/0001213900-25-094424.txt": {
+"ipo": true,
+"price": 21.0,
+"spac": false
+},
+"edgar/data/2072404/0001213900-25-084652.txt": {
+"ipo": true,
+"price": null,
+"spac": true
+},
+"edgar/data/2073340/0001213900-25-086134.txt": {
+"ipo": true,
+"price": null,
+"spac": true
+},
+"edgar/data/2073515/0001493152-26-019705.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2073553/0001493152-25-017033.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2073928/0001213900-25-081199.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2074123/0001213900-25-096312.txt": {
+"ipo": true,
+"price": 4.0,
+"spac": false
+},
+"edgar/data/2074697/0001213900-25-092098.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2074850/0001104659-25-087188.txt": {
+"ipo": true,
+"price": null,
+"spac": true
+},
+"edgar/data/2074872/0001213900-25-094900.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2074878/0001493152-25-026183.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2074973/0001213900-25-122808.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2075068/0001213900-25-114854.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2075310/0001213900-25-086656.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2075320/0001213900-26-010761.txt": {
+"ipo": true,
+"price": null,
+"spac": false
+},
+"edgar/data/2075335/0001213900-26-104150.txt": {
+"ipo": true,
+"price": null,
+"spac": false
+},
+"edgar/data/2075336/0001213900-25-094970.txt": {
+"ipo": true,
+"price": null,
+"spac": true
+},
+"edgar/data/2075816/0001213900-25-091808.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2076192/0001213900-25-106546.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2076427/0001213900-25-089531.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2076561/0001477932-26-006063.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2076616/0001213900-25-107669.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2076739/0001213900-25-115025.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2076975/0001493152-26-004786.txt": {
+"ipo": true,
+"price": null,
+"spac": false
+},
+"edgar/data/2077010/0001493152-25-013283.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2077033/0001493152-25-018946.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2077345/0001213900-26-105605.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": false
+},
+"edgar/data/2077709/0001213900-26-018551.txt": {
+"ipo": true,
+"price": 6.0,
+"spac": false
+},
+"edgar/data/2077785/0001185185-26-000390.txt": {
+"ipo": true,
+"price": null,
+"spac": true
+},
+"edgar/data/2077954/0001213900-25-108902.txt": {
+"ipo": true,
+"price": null,
+"spac": true
+},
+"edgar/data/2078653/0001193125-25-230644.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2078856/0001493152-25-025876.txt": {
+"ipo": false,
+"price": 1000.0,
+"spac": false
+},
+"edgar/data/2079013/0001829126-25-009359.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2079106/0001213900-25-101929.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2079173/0001193125-25-221814.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2079253/0001213900-25-103160.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2079272/0001213900-26-047113.txt": {
+"ipo": true,
+"price": null,
+"spac": false
+},
+"edgar/data/2079292/0001213900-25-103579.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2079720/0001493152-26-001005.txt": {
+"ipo": true,
+"price": 7.5,
+"spac": false
+},
+"edgar/data/2079933/0001213900-25-123488.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2079999/0001213900-25-120076.txt": {
+"ipo": true,
+"price": 21.0,
+"spac": false
+},
+"edgar/data/2080019/0001193125-25-230859.txt": {
+"ipo": true,
+"price": null,
+"spac": true
+},
+"edgar/data/2080023/0001213900-25-104771.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2080087/0001477932-26-002206.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2080126/0001193125-26-040029.txt": {
+"ipo": true,
+"price": 27.0,
+"spac": false
+},
+"edgar/data/2080216/0001193125-26-333135.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2080845/0002080845-26-000001.txt": {
+"ipo": true,
+"price": 16.0,
+"spac": false
+},
+"edgar/data/2080921/0001193125-26-049767.txt": {
+"ipo": true,
+"price": 18.0,
+"spac": false
+},
+"edgar/data/2080985/0001104659-25-120777.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2081125/0001213900-25-104187.txt": {
+"ipo": true,
+"price": null,
+"spac": true
+},
+"edgar/data/2081206/0001753926-26-000308.txt": {
+"ipo": true,
+"price": 12.0,
+"spac": false
+},
+"edgar/data/2081300/0001829126-26-001006.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2081358/0001213900-25-122299.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2081468/0001213900-25-120264.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2081515/0001829126-26-005386.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2081532/0001213900-25-120856.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2081536/0001213900-26-010324.txt": {
+"ipo": true,
+"price": null,
+"spac": true
+},
+"edgar/data/2081690/0001213900-26-053081.txt": {
+"ipo": true,
+"price": null,
+"spac": true
+},
+"edgar/data/2081909/0001104659-25-118125.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2082119/0001140361-26-002712.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2082149/0001213900-25-119810.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2082526/0001493152-26-027037.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2082542/0001829126-25-009591.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2082844/0001213900-25-118381.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2082847/0001493152-26-011903.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2083002/0001104659-25-122671.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2083143/0001213900-25-124627.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2083217/0001213900-26-035612.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2083452/0001829126-26-004652.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2083493/0001493152-26-003090.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2083526/0001829126-26-005249.txt": {
+"ipo": true,
+"price": 8.0,
+"spac": false
+},
+"edgar/data/2083689/0001213900-25-118488.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2083728/0001213900-25-123362.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2083910/0001437749-26-001985.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2083946/0001213900-26-016574.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2083989/0001104659-26-005826.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2084026/0001437749-26-023622.txt": {
+"ipo": true,
+"price": null,
+"spac": false
+},
+"edgar/data/2084227/0001493152-26-037407.txt": {
+"ipo": true,
+"price": null,
+"spac": false
+},
+"edgar/data/2084396/0001213900-26-005159.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2084563/0001185185-25-001946.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2085177/0001829126-26-003546.txt": {
+"ipo": true,
+"price": null,
+"spac": true
+},
+"edgar/data/2085187/0001628280-26-005868.txt": {
+"ipo": true,
+"price": 17.0,
+"spac": false
+},
+"edgar/data/2085408/0001140361-25-044114.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2085485/0001477932-26-001078.txt": {
+"ipo": true,
+"price": 8.0,
+"spac": true
+},
+"edgar/data/2085659/0001213900-25-125489.txt": {
+"ipo": true,
+"price": null,
+"spac": true
+},
+"edgar/data/2085932/0001213900-26-057807.txt": {
+"ipo": true,
+"price": null,
+"spac": true
+},
+"edgar/data/2086263/0001213900-26-002346.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2086264/0001213900-25-123758.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2086438/0001193125-26-279710.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2086524/0001213900-26-009810.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2086545/0001213900-26-001875.txt": {
+"ipo": true,
+"price": null,
+"spac": true
+},
+"edgar/data/2086587/0001193125-26-030469.txt": {
+"ipo": true,
+"price": 34.0,
+"spac": false
+},
+"edgar/data/2086716/0001213900-26-078747.txt": {
+"ipo": true,
+"price": 15.0,
+"spac": false
+},
+"edgar/data/2087087/0001104659-26-001667.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2087361/0001213900-26-010600.txt": {
+"ipo": true,
+"price": null,
+"spac": true
+},
+"edgar/data/2087398/0001104659-26-040599.txt": {
+"ipo": true,
+"price": null,
+"spac": false
+},
+"edgar/data/2087446/0001213900-26-015712.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2087447/0001213900-26-003163.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2087450/0001829126-26-000531.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2087965/0001213900-26-069612.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2088082/0001193125-26-395670.txt": {
+"ipo": true,
+"price": 15.0,
+"spac": false
+},
+"edgar/data/2088103/0001185185-26-000538.txt": {
+"ipo": true,
+"price": null,
+"spac": true
+},
+"edgar/data/2088295/0001213900-26-002472.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2088325/0001213900-26-004168.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2088626/0001493152-26-024922.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2088749/0001193125-25-316558.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2088805/0001213900-26-014729.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2088807/0001213900-26-009645.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2088896/0001104659-26-049515.txt": {
+"ipo": true,
+"price": 23.0,
+"spac": false
+},
+"edgar/data/2089536/0001213900-26-012881.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2089982/0001213900-26-015513.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2090441/0001213900-26-057787.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2090452/0001104659-26-004766.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2090787/0001213900-26-060247.txt": {
+"ipo": true,
+"price": null,
+"spac": true
+},
+"edgar/data/2091017/0001140361-26-024037.txt": {
+"ipo": true,
+"price": 13.5,
+"spac": false
+},
+"edgar/data/2091024/0001213900-26-011772.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2091176/0001104659-26-013482.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2091222/0001213900-26-008891.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2091484/0001829126-26-001986.txt": {
+"ipo": true,
+"price": null,
+"spac": true
+},
+"edgar/data/2091712/0001829126-26-001285.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2092574/0001104659-26-029590.txt": {
+"ipo": true,
+"price": 5.0,
+"spac": false
+},
+"edgar/data/2092897/0001193125-26-056363.txt": {
+"ipo": true,
+"price": null,
+"spac": true
+},
+"edgar/data/2093484/0001213900-26-010463.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2093507/0001829126-26-004054.txt": {
+"ipo": true,
+"price": 4.0,
+"spac": false
+},
+"edgar/data/2093524/0001213900-26-060082.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2093536/0001193125-26-159369.txt": {
+"ipo": true,
+"price": 28.0,
+"spac": false
+},
+"edgar/data/2093912/0001213900-26-007398.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2094073/0001493152-26-007998.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2094076/0001493152-26-021885.txt": {
+"ipo": true,
+"price": null,
+"spac": true
+},
+"edgar/data/2094265/0001213900-26-008487.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2094712/0001493152-26-036100.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2094919/0001213900-26-063058.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2095161/0001213900-26-015252.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2095297/0001213900-26-038033.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2095443/0001213900-26-056033.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2095743/0001193125-26-209799.txt": {
+"ipo": true,
+"price": 19.0,
+"spac": false
+},
+"edgar/data/2096300/0001193125-26-162601.txt": {
+"ipo": true,
+"price": 20.0,
+"spac": false
+},
+"edgar/data/2096362/0001493152-26-022855.txt": {
+"ipo": true,
+"price": null,
+"spac": false
+},
+"edgar/data/2096755/0001213900-26-070224.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2096861/0001140361-26-026625.txt": {
+"ipo": true,
+"price": 12.0,
+"spac": false
+},
+"edgar/data/2096900/0001213900-26-017987.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2096997/0001193125-26-161521.txt": {
+"ipo": true,
+"price": 16.0,
+"spac": false
+},
+"edgar/data/2097288/0001213900-26-032071.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2097364/0001213900-26-014740.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2097376/0001213900-26-020595.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2097986/0001213900-26-050604.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2098242/0001104659-26-012742.txt": {
+"ipo": true,
+"price": null,
+"spac": true
+},
+"edgar/data/2098395/0001493152-26-035207.txt": {
+"ipo": true,
+"price": 5.0,
+"spac": false
+},
+"edgar/data/2098410/0001104659-26-111049.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2098430/0001193125-26-160250.txt": {
+"ipo": true,
+"price": 27.0,
+"spac": false
+},
+"edgar/data/2098669/0001493152-26-004195.txt": {
+"ipo": true,
+"price": null,
+"spac": true
+},
+"edgar/data/2098707/0001213900-26-060733.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2098712/0001193125-26-025318.txt": {
+"ipo": true,
+"price": null,
+"spac": true
+},
+"edgar/data/2098780/0001213900-26-020576.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2099093/0001493152-26-005394.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2099095/0001213900-26-058156.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2099232/0001493152-26-013158.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2099656/0001213900-26-007252.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2099767/0001213900-26-044337.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2099906/0001213900-26-018112.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2100125/0001104659-26-011571.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2100704/0001493152-26-035717.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2100782/0001193125-26-083190.txt": {
+"ipo": true,
+"price": 16.0,
+"spac": false
+},
+"edgar/data/2100805/0001104659-26-032901.txt": {
+"ipo": true,
+"price": 20.0,
+"spac": false
+},
+"edgar/data/2101135/0001206774-26-000106.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2101240/0001213900-26-088617.txt": {
+"ipo": true,
+"price": 5.0,
+"spac": false
+},
+"edgar/data/2101393/0001185185-26-002324.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2101470/0001213900-26-070283.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2101562/0001104659-26-017592.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2101698/0001213900-26-047144.txt": {
+"ipo": true,
+"price": 14.0,
+"spac": false
+},
+"edgar/data/2102041/0001213900-26-035878.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": false
+},
+"edgar/data/2102123/0001213900-26-041183.txt": {
+"ipo": true,
+"price": null,
+"spac": true
+},
+"edgar/data/2102155/0001213900-26-051097.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2102713/0001193125-26-092146.txt": {
+"ipo": true,
+"price": null,
+"spac": true
+},
+"edgar/data/2102771/0001213900-26-064746.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2104177/0001213900-26-065344.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2104204/0001193125-26-161647.txt": {
+"ipo": true,
+"price": 17.0,
+"spac": false
+},
+"edgar/data/2104260/0001193125-26-194920.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2104296/0001213900-26-086641.txt": {
+"ipo": true,
+"price": 8.0,
+"spac": false
+},
+"edgar/data/2104391/0001213900-26-081980.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2104879/0001213900-26-067558.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2104882/0001193125-26-224302.txt": {
+"ipo": true,
+"price": 18.5,
+"spac": false
+},
+"edgar/data/2105274/0001213900-26-065230.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2105398/0001104659-26-084293.txt": {
+"ipo": true,
+"price": 21.0,
+"spac": false
+},
+"edgar/data/2105838/0001213900-26-026225.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2106436/0001213900-26-076921.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2107018/0001104659-26-077968.txt": {
+"ipo": true,
+"price": 33.0,
+"spac": false
+},
+"edgar/data/2107724/0001213900-26-027035.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2108164/0001213900-26-027596.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2108962/0001213900-26-050441.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2109150/0001193125-26-256992.txt": {
+"ipo": true,
+"price": 27.0,
+"spac": false
+},
+"edgar/data/2109823/0001213900-26-101599.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2109876/0001829126-26-004283.txt": {
+"ipo": true,
+"price": null,
+"spac": true
+},
+"edgar/data/2110029/0001193125-26-265898.txt": {
+"ipo": true,
+"price": 21.5,
+"spac": false
+},
+"edgar/data/2110105/0001628280-26-041003.txt": {
+"ipo": true,
+"price": 60.0,
+"spac": false
+},
+"edgar/data/2110117/0001193125-26-292853.txt": {
+"ipo": true,
+"price": 16.0,
+"spac": false
+},
+"edgar/data/2110119/0001213900-26-079231.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2111038/0001185185-26-002141.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2111542/0001213900-26-041121.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2111762/0001213900-26-056703.txt": {
+"ipo": true,
+"price": null,
+"spac": true
+},
+"edgar/data/2111838/0001193125-26-395319.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2111846/0001213900-26-082494.txt": {
+"ipo": true,
+"price": null,
+"spac": false
+},
+"edgar/data/2112446/0001213900-26-044954.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2112457/0001213900-26-059197.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2113481/0001213900-26-074446.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2113605/0001213900-26-106090.txt": {
+"ipo": true,
+"price": 5.6,
+"spac": false
+},
+"edgar/data/2114044/0001193125-26-201458.txt": {
+"ipo": true,
+"price": 18.0,
+"spac": false
+},
+"edgar/data/2114227/0001213900-26-048413.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2114229/0001213900-26-083832.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2115191/0001213900-26-102498.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2115404/0001213900-26-049306.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2116105/0001829126-26-006890.txt": {
+"ipo": true,
+"price": null,
+"spac": true
+},
+"edgar/data/2116230/0001929980-26-000373.txt": {
+"ipo": true,
+"price": null,
+"spac": true
+},
+"edgar/data/2118032/0001193125-26-232525.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2118195/0001193125-26-256356.txt": {
+"ipo": true,
+"price": 20.0,
+"spac": false
+},
+"edgar/data/2120882/0001193125-26-299963.txt": {
+"ipo": true,
+"price": 149.0,
+"spac": false
+},
+"edgar/data/2121703/0001829126-26-005633.txt": {
+"ipo": true,
+"price": null,
+"spac": true
+},
+"edgar/data/2122392/0001829126-26-007833.txt": {
+"ipo": true,
+"price": null,
+"spac": true
+},
+"edgar/data/2122505/0001104659-26-050295.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2123471/0001185185-26-002862.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2123475/0001213900-26-066805.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2123613/0001193125-26-276096.txt": {
+"ipo": true,
+"price": 16.0,
+"spac": false
+},
+"edgar/data/2123955/0001213900-26-086694.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2123969/0001193125-26-199374.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2124080/0001193125-26-441782.txt": {
+"ipo": true,
+"price": 15.0,
+"spac": false
+},
+"edgar/data/2124472/0001628280-26-062794.txt": {
+"ipo": true,
+"price": 12.0,
+"spac": false
+},
+"edgar/data/2125551/0001213900-26-072089.txt": {
+"ipo": true,
+"price": null,
+"spac": true
+},
+"edgar/data/2125567/0001213900-26-077683.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2126043/0001185185-26-002653.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2127043/0001193125-26-326453.txt": {
+"ipo": true,
+"price": 23.0,
+"spac": false
+},
+"edgar/data/2128045/0001213900-26-075753.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2128115/0001104659-26-079331.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2128462/0001193125-26-378248.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2128739/0001213900-26-067360.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2129056/0001213900-26-078062.txt": {
+"ipo": true,
+"price": null,
+"spac": true
+},
+"edgar/data/2129659/0001213900-26-076386.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2130357/0001628280-26-074944.txt": {
+"ipo": true,
+"price": 83.0,
+"spac": false
+},
+"edgar/data/2130386/0001104659-26-074584.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2131303/0001185185-26-005030.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2131350/0001193125-26-310471.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2131524/0001628280-26-054354.txt": {
+"ipo": true,
+"price": 18.0,
+"spac": false
+},
+"edgar/data/2131853/0001213900-26-065927.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2132582/0001193125-26-356916.txt": {
+"ipo": false,
+"price": null,
+"spac": false
+},
+"edgar/data/2133136/0001213900-26-081597.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2133239/0001929980-26-000507.txt": {
+"ipo": true,
+"price": null,
+"spac": true
+},
+"edgar/data/2133719/0001213900-26-091457.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2134856/0001829126-26-009017.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2136530/0001104659-26-080405.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2137679/0001829126-26-008478.txt": {
+"ipo": true,
+"price": null,
+"spac": true
+},
+"edgar/data/2137777/0001193125-26-301373.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2137965/0001193125-26-336098.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2139097/0001193125-26-419203.txt": {
+"ipo": true,
+"price": 14.0,
+"spac": false
+},
+"edgar/data/2139246/0001213900-26-075135.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2140030/0001213900-26-089123.txt": {
+"ipo": true,
+"price": null,
+"spac": true
+},
+"edgar/data/2141406/0001628280-26-064097.txt": {
+"ipo": true,
+"price": 18.0,
+"spac": false
+},
+"edgar/data/2141616/0001193125-26-422334.txt": {
+"ipo": true,
+"price": 4.25,
+"spac": false
+},
+"edgar/data/2142627/0001213900-26-114072.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2143850/0001104659-26-116636.txt": {
+"ipo": true,
+"price": 18.0,
+"spac": false
+},
+"edgar/data/2145089/0001193125-26-461203.txt": {
+"ipo": true,
+"price": 17.0,
+"spac": false
+},
+"edgar/data/2145659/0001213900-26-093949.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2146310/0001213900-26-095396.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": false
+},
+"edgar/data/2147219/0001104659-26-102498.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2148436/0001185185-26-004535.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2149916/0001193125-26-424217.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/2153598/0001193125-26-421735.txt": {
+"ipo": true,
+"price": 10.0,
+"spac": true
+},
+"edgar/data/61004/0001437749-26-019661.txt": {
+"ipo": true,
+"price": null,
+"spac": false
+},
+"edgar/data/728385/0001104659-26-021168.txt": {
+"ipo": false,
+"price": 2.4,
+"spac": false
+},
+"edgar/data/797542/0001641172-25-021782.txt": {
+"ipo": false,
+"price": 4.86,
+"spac": false
+},
+"edgar/data/887151/0001213900-25-021464.txt": {
+"ipo": false,
+"price": 4.0,
+"spac": false
+},
+"edgar/data/894556/0001683168-26-008017.txt": {
+"ipo": false,
+"price": 2.5,
+"spac": false
+},
+"edgar/data/91388/0001628280-25-002907.txt": {
+"ipo": true,
+"price": 20.0,
+"spac": false
+}
+}

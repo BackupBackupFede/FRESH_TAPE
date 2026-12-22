@@ -1,18 +1,22 @@
 """Fresh Tape v2 (local) : IPO et spin-offs US de plus de N mois qui performent encore.
 
 Sources :
-  - IPO : calendrier public Nasdaq (api.nasdaq.com/api/ipo/calendar), section "priced",
-    toutes bourses US (Nasdaq, NYSE, NYSE American).
+  - IPO : calendrier Nasdaq conservé dans cache/ jusqu'à NASDAQ_IMAGE_END (api.nasdaq.com ne répond plus
+    aux serveurs de GitHub depuis le 17/12/2026), puis EDGAR : société inscrite en bourse (8-A12B) et
+    prospectus définitif (424B4, 424B1 ou 424B3) qui annonce une introduction ; prix lu sur sa couverture.
+    `--verif-edgar` mesure cette détection contre le calendrier Nasdaq conservé (verif_edgar.md).
   - Spin-offs : formulaires 10-12B déposés sur EDGAR (index trimestriels de la SEC), complétés
     par les 18 spin-offs de la v1. Prix de référence = première clôture.
   - Cours, secteur, capitalisation : yfinance (Yahoo Finance).
 
 EDGAR exige une adresse de contact : variable d'environnement SEC_CONTACT (secret GitHub),
-sinon sec_contact.txt (une ligne). Sans elle, les spin-offs sont limitées à la liste de la v1.
+sinon sec_contact.txt (une ligne). Sans elle, les spin-offs sont limitées à la liste de la v1 et le script
+s'arrête s'il doit lire des IPO postérieures au calendrier Nasdaq conservé.
 
 Usage :
   python freshtape.py                 # 6 mois mini, depuis 2025-01
   python freshtape.py --months 7 --start 2025-07 --min-price 2
+  python freshtape.py --verif-edgar   # compare EDGAR et le calendrier Nasdaq conservé, puis s'arrête
 
 Sorties :
   fresh_tape.md    rapport lisible sur GitHub (candidats, entrées depuis le dernier passage, backtest)
@@ -21,6 +25,8 @@ Sorties :
 Ce n'est pas un conseil d'investissement.
 """
 import argparse
+import functools
+import html
 import json
 import os
 import re
@@ -43,23 +49,40 @@ V1_SNAPSHOT = date(2026, 9, 24)
 V1_START = date(2025, 7, 1)
 SEC_CONTACT = ROOT / "sec_contact.txt"
 SPIN_OVERRIDES = ROOT / "spinoff_overrides.json"
-NASDAQ_FETCHED = CACHE / "nasdaq_fetched.json"
 REPORT_MD = ROOT / "fresh_tape.md"
 REPORT_CSV = ROOT / "fresh_tape.csv"
 REPORT_HTML = ROOT / "index.html"
 PAGE_TEMPLATE = ROOT / "page_template.html"
+VERIF_MD = ROOT / "verif_edgar.md"
 
-NASDAQ_URL = "https://api.nasdaq.com/api/ipo/calendar?date={ym}"
+# Dernier mois complet du calendrier Nasdaq conservé dans cache/ ; EDGAR prend le relais ensuite.
+NASDAQ_IMAGE_END = "2026-11"
 SEC_INDEX_URL = "https://www.sec.gov/Archives/edgar/full-index/{y}/QTR{q}/form.idx"
 SEC_TICKERS_URL = "https://www.sec.gov/files/company_tickers_exchange.json"
 SEC_SUBMISSIONS_URL = "https://data.sec.gov/submissions/CIK{cik:010d}.json"
-HEADERS = {"User-Agent": "Mozilla/5.0", "Accept": "application/json"}
+SEC_DOC_URL = "https://www.sec.gov/Archives/{path}"
 US_EXCHANGES = ("NASDAQ", "NYSE")
 
 SPAC_NAME = re.compile(r"\b(acquisition|acquisitions|blank check|spac)\b", re.I)
 BANK_NAME = re.compile(r"\b(bancorp|bancshares|bankshares|bank|savings|federal|financial|mhc)\b", re.I)
 FORM10 = re.compile(r"^(10-12B(?:/A)?)\s+(.+?)\s{2,}(\d+)\s+(\d{4}-\d{2}-\d{2})")
 SAVINGS_SIC = {6035, 6036}  # caisses d'épargne : presque toujours d'anciennes mutualistes
+# IPO dans EDGAR : formulaires utiles de l'index trimestriel, depuis EDGAR_HISTORY_START.
+EDGAR_HISTORY_START = date(2024, 1, 1)
+IPO_FORMS = {"8-A12B", "424B1", "424B3", "424B4", "S-1", "F-1", "S-11"}
+INDEX_LINE = re.compile(r"^(\S+)\s+(.+?)\s{2,}(\d+)\s+(\d{4}-\d{2}-\d{2})\s+(\S+)")
+FUND_NAME = re.compile(r"\b(etf|etp|fund|trust|bdc)\b", re.I)
+BLANK_CHECK = re.compile(r"blank[ -]check compan", re.I)
+IPO_WINDOW_DAYS = 365  # écart maximal entre l'inscription en bourse (8-A12B) et le prospectus
+IPO_TEXT = re.compile(r"initial public offering|no (?:established )?public (?:trading )?market"
+                      r"|not been a public market", re.I)
+_NUM = r"(?:US)?\$ ?(\d{1,4}(?:,\d{3})*(?:\.\d+)?)"
+IPO_PRICE = [re.compile(p) for p in (  # du plus précis au plus large
+    r"(?:initial )?public offering price (?:per [\w ]{2,60}? )?(?:is|of|will be) " + _NUM,
+    r"offering price of " + _NUM + r" per",
+    r"(?:Initial )?[Pp]ublic [Oo]ffering [Pp]rice\W{0,20}(?:\(\d\)\s*)?" + _NUM,
+    r"[Pp]rice to (?:the )?[Pp]ublic\W{0,20}(?:\(\d\)\s*)?" + _NUM,
+    r"[Oo]ffering [Pp]rice\W{0,20}(?:\(\d\)\s*)?" + _NUM)]
 
 
 # ---------------------------------------------------------------- collecte IPO
@@ -71,45 +94,17 @@ def month_range(start: str, end: date):
         y, m = (y + 1, 1) if m == 12 else (y, m + 1)
 
 
-def nasdaq_get(ym: str, tries: int = 3) -> list[dict]:
-    """Télécharge un mois du calendrier Nasdaq ; arrête le script si Nasdaq reste injoignable."""
-    for i in range(tries):
-        if i:
-            time.sleep(5 * i)
-        try:
-            r = requests.get(NASDAQ_URL.format(ym=ym), headers=HEADERS, timeout=30)
-            r.raise_for_status()
-            # Un mois sans IPO contient quand même la section "priced" : son absence est une erreur.
-            return r.json()["data"]["priced"]["rows"] or []
-        except (requests.RequestException, KeyError, TypeError, ValueError) as e:
-            err = e
-            print(f"    {ym} : essai {i + 1}/{tries} en échec ({type(e).__name__})", flush=True)
-    # "::error::" s'affiche en annotation sur la page du run GitHub.
-    sys.exit(("::error::" if os.environ.get("GITHUB_ACTIONS") else "ERREUR : ")
-             + f"Calendrier IPO Nasdaq inaccessible pour {ym} après {tries} essais ({type(err).__name__}). "
-             + "Rapport non mis à jour.")
-
-
-def fetch_calendar(start: str, today: date) -> list[dict]:
-    """Lignes du calendrier Nasdaq. Un mois n'est figé que s'il a été téléchargé plus de 40 jours
-    après sa clôture : sinon, après une longue panne, il resterait incomplet en cache."""
-    # Dates de téléchargement ; un mois en cache sans date est antérieur à ce suivi et déjà figé.
-    fetched = json.loads(NASDAQ_FETCHED.read_text(encoding="utf-8")) if NASDAQ_FETCHED.exists() else {}
-    rows = []
+def nasdaq_image(start: str, today: date) -> tuple[list[dict], set]:
+    """Lignes du calendrier Nasdaq conservées dans cache/ (plus de téléchargement : api.nasdaq.com
+    ne répond plus à GitHub) et mois qu'elles couvrent entièrement."""
+    rows, complete = [], set()
     for ym in month_range(start, today):
         path = CACHE / f"nasdaq_{ym}.json"
-        y, m = map(int, ym.split("-"))
-        freeze_day = date(y + (m == 12), m % 12 + 1, 1) + timedelta(days=40)
-        if path.exists() and (ym not in fetched or date.fromisoformat(fetched[ym]) > freeze_day):
+        if path.exists():
             rows += json.loads(path.read_text(encoding="utf-8"))
-            continue
-        month = nasdaq_get(ym)
-        path.write_text(json.dumps(month, ensure_ascii=False, indent=1), encoding="utf-8")
-        fetched[ym] = today.isoformat()
-        NASDAQ_FETCHED.write_text(json.dumps(fetched, indent=1), encoding="utf-8")
-        rows += month
-        time.sleep(0.5)
-    return rows
+            if ym <= NASDAQ_IMAGE_END:
+                complete.add(ym)
+    return rows, complete
 
 
 def to_float(s):
@@ -120,8 +115,10 @@ def to_float(s):
 
 
 def load_ipos(start: str, today: date) -> pd.DataFrame:
+    """Calendrier Nasdaq conservé, complété par EDGAR pour les mois qu'il ne couvre pas."""
+    nasdaq, complete = nasdaq_image(start, today)
     rows = []
-    for r in fetch_calendar(start, today):
+    for r in nasdaq:
         tk = (r.get("proposedTickerSymbol") or "").strip().upper()
         exch = (r.get("proposedExchange") or "").strip()
         if not tk or not exch.upper().startswith(US_EXCHANGES):
@@ -136,6 +133,14 @@ def load_ipos(start: str, today: date) -> pd.DataFrame:
             "type": "ipo",
         })
     df = pd.DataFrame(rows).drop_duplicates("ticker", keep="last")
+    start_day = date.fromisoformat(start + "-01")
+    if any(ym not in complete for ym in month_range(start, today)):
+        found = [e for e in edgar_ipos(start_day, today, today) if e["date"].strftime("%Y-%m") not in complete]
+        new = pd.DataFrame([e for e in found if e["ticker"] not in set(df["ticker"])])
+        print(f"    {len(df)} IPO au calendrier Nasdaq conservé (jusqu'à {NASDAQ_IMAGE_END}), "
+              f"{len(new)} de plus d'après EDGAR")
+        if not new.empty:
+            df = pd.concat([df, new[df.columns]], ignore_index=True)
     return df.sort_values("date", ascending=False).reset_index(drop=True)
 
 
@@ -150,17 +155,29 @@ def is_spac_by_name(row) -> bool:
 
 # ---------------------------------------------------------------- collecte EDGAR / spin-offs
 
-def sec_get(url: str):
-    """GET sur sec.gov avec l'adresse de contact exigée par la SEC ; None si elle manque."""
+def sec_contact():
     contact = os.environ.get("SEC_CONTACT", "").strip()
     if not contact and SEC_CONTACT.exists():
         contact = SEC_CONTACT.read_text(encoding="utf-8").strip()
-    if "@" not in contact:
+    return contact if "@" in contact else None
+
+
+def sec_get(url: str):
+    """GET sur sec.gov avec l'adresse de contact exigée par la SEC ; None si elle manque."""
+    contact = sec_contact()
+    if contact is None:
         return None
     r = requests.get(url, headers={"User-Agent": f"FreshTape {contact}"}, timeout=60)
     r.raise_for_status()
     time.sleep(0.15)  # la SEC tolère 10 requêtes/s
     return r
+
+
+@functools.lru_cache(maxsize=None)
+def edgar_index(y: int, q: int):
+    """Texte de l'index trimestriel EDGAR (form.idx), lu une seule fois par passage ; None sans contact."""
+    r = sec_get(SEC_INDEX_URL.format(y=y, q=q))
+    return None if r is None else r.text
 
 
 def fetch_form10_quarter(y: int, q: int, today: date):
@@ -169,20 +186,228 @@ def fetch_form10_quarter(y: int, q: int, today: date):
     q_end = date(y + (q == 4), (q * 3) % 12 + 1, 1)
     if q_end < today - timedelta(days=5) and path.exists():
         return json.loads(path.read_text(encoding="utf-8"))
-    r = sec_get(SEC_INDEX_URL.format(y=y, q=q))
-    if r is None:
+    text = edgar_index(y, q)
+    if text is None:
         return None
-    rows = [m.groups() for m in map(FORM10.match, r.text.splitlines()) if m]
+    rows = [m.groups() for m in map(FORM10.match, text.splitlines()) if m]
     path.write_text(json.dumps(rows, ensure_ascii=False), encoding="utf-8")
     return rows
 
 
+@functools.lru_cache(maxsize=None)
+def sec_tickers_raw() -> tuple:
+    """Lignes (cik, nom, ticker, bourse) du fichier de tickers courant de la SEC ; vide sans contact."""
+    r = sec_get(SEC_TICKERS_URL)
+    return () if r is None else tuple(tuple(x) for x in r.json()["data"])
+
+
 def load_sec_tickers() -> dict:
     """CIK -> (ticker, nom, bourse), d'après le fichier de tickers courant de la SEC."""
-    r = sec_get(SEC_TICKERS_URL)
-    if r is None:
-        return {}
-    return {cik: (tk, name, exch) for cik, name, tk, exch in r.json()["data"]}
+    return {cik: (tk, name, exch) for cik, name, tk, exch in sec_tickers_raw()}
+
+
+# ---------------------------------------------------------------- IPO d'après EDGAR
+
+def edgar_fail(msg: str):
+    sys.exit(("::error::" if os.environ.get("GITHUB_ACTIONS") else "ERREUR : ") + msg)
+
+
+def fetch_ipo_forms_quarter(y: int, q: int, today: date) -> list:
+    """Lignes (formulaire, nom, cik, date, fichier) utiles aux IPO. Les trimestres clos sont mis en cache."""
+    path = CACHE / f"edgar_ipo_{y}Q{q}.json"
+    q_end = date(y + (q == 4), (q * 3) % 12 + 1, 1)
+    if q_end < today - timedelta(days=5) and path.exists():
+        return json.loads(path.read_text(encoding="utf-8"))
+    text = edgar_index(y, q)
+    if text is None:
+        edgar_fail("EDGAR exige une adresse de contact (secret SEC_CONTACT ou sec_contact.txt) "
+                   f"pour lire les IPO postérieures à {NASDAQ_IMAGE_END}.")
+    rows = [m.groups() for m in map(INDEX_LINE.match, text.splitlines()) if m and m.group(1) in IPO_FORMS]
+    path.write_text(json.dumps(rows, ensure_ascii=False), encoding="utf-8")
+    return rows
+
+
+def edgar_ipo_events(start_day: date, end_day: date, today: date) -> list[tuple]:
+    """(cik, nom, date, fichier) des introductions repérées dans EDGAR entre deux dates.
+
+    Une introduction = première inscription en bourse (8-A12B) de la société depuis EDGAR_HISTORY_START,
+    suivie de son prospectus définitif : 424B4 ou 424B1 entre 10 jours avant et IPO_WINDOW_DAYS après, ou à
+    défaut 424B3 si un S-1/F-1/S-11 précède. La date retenue est celle du prospectus."""
+    filings, names = {}, {}
+    y, q = EDGAR_HISTORY_START.year, (EDGAR_HISTORY_START.month - 1) // 3 + 1
+    while date(y, 3 * q - 2, 1) <= today:
+        for form, name, cik, filed, path in fetch_ipo_forms_quarter(y, q, today):
+            filings.setdefault(int(cik), []).append((date.fromisoformat(filed), form, path))
+            names[int(cik)] = name
+        y, q = (y + 1, 1) if q == 4 else (y, q + 1)
+    events = []
+    for cik, fl in filings.items():
+        fl.sort()
+        a8 = [d for d, f, _ in fl if f == "8-A12B"]
+        if not a8 or FUND_NAME.search(names[cik]):
+            continue
+        first = a8[0]
+        if first < EDGAR_HISTORY_START + timedelta(days=240):
+            continue  # inscrite trop tôt dans l'historique : peut-être déjà cotée avant
+        win = [x for x in fl if first - timedelta(days=10) <= x[0] <= first + timedelta(days=IPO_WINDOW_DAYS)]
+        pros = [x for x in win if x[1] in ("424B4", "424B1")]
+        if not pros and any(f in ("S-1", "F-1", "S-11") and first - timedelta(days=400) <= d <= first
+                            for d, f, _ in fl):
+            pros = [x for x in win if x[1] == "424B3"]
+        if pros and start_day <= pros[0][0] <= end_day:
+            events.append((cik, names[cik], pros[0][0], pros[0][2]))
+    return events
+
+
+def prospectus_info(path: str, memo: dict) -> dict:
+    """{"ipo": couverture qui annonce une introduction, "spac": société « blank check »,
+    "price": prix d'introduction ou None}.
+    Seul le début du dépôt est lu (couverture) ; le résultat est mis en cache par fichier."""
+    if "spac" in memo.get(path, {}):
+        return memo[path]
+    r = requests.get(SEC_DOC_URL.format(path=path), headers={"User-Agent": f"FreshTape {sec_contact()}"},
+                     timeout=60, stream=True)
+    r.raise_for_status()
+    buf = b""
+    for chunk in r.iter_content(65536):
+        buf += chunk
+        if len(buf) > 600_000:
+            break
+    r.close()
+    time.sleep(0.15)
+    t = buf.decode("utf-8", errors="ignore")
+    t = re.sub(r"<[^>]+>", " ", t[t.find("<DOCUMENT>"):])
+    t = re.sub(r"[\u00a0\u200b\u2009\u202f]", " ", html.unescape(t))
+    cover = re.sub(r"\s+", " ", t)[:40000]
+    price = None
+    for pat in IPO_PRICE:
+        vals = [float(m.group(1).replace(",", "")) for m in pat.finditer(cover)]
+        vals = [v for v in vals if 0.5 <= v <= 1000]
+        if vals:
+            price = vals[0]
+            break
+    memo[path] = {"ipo": bool(IPO_TEXT.search(cover)), "spac": bool(BLANK_CHECK.search(cover)), "price": price}
+    return memo[path]
+
+
+def ipo_ticker(cik: int):
+    """Ticker et bourse US d'une société d'après la SEC : action ordinaire de préférence (sans tiret,
+    le plus court), plutôt que ses bons de souscription ou unités."""
+    opts = [(tk, exch) for c, _, tk, exch in sec_tickers_raw()
+            if c == cik and tk and exch and exch.upper().startswith(US_EXCHANGES)]
+    opts.sort(key=lambda o: ("-" in o[0], len(o[0])))
+    return opts[0] if opts else (None, None)
+
+
+def edgar_ipos(start_day: date, end_day: date, today: date, verif: bool = False) -> list[dict]:
+    """Introductions EDGAR au format des lignes IPO. Sans ticker US courant (pas encore cotée, ou radiée)
+    une société est écartée, comme une SPAC ; la vérification (verif) garde les deux, marquées."""
+    if sec_contact() is None:
+        edgar_fail("EDGAR exige une adresse de contact (secret SEC_CONTACT ou sec_contact.txt) "
+                   f"pour lire les IPO postérieures à {NASDAQ_IMAGE_END}.")
+    memo_path = CACHE / "edgar_prospectus.json"
+    memo = json.loads(memo_path.read_text(encoding="utf-8")) if memo_path.exists() else {}
+    out = []
+    try:
+        for cik, name, filed, path in edgar_ipo_events(start_day, end_day, today):
+            tk, exch = ipo_ticker(cik)
+            if not tk and not verif:
+                continue
+            info = prospectus_info(path, memo)
+            if not info["ipo"] or (info["spac"] and not verif):
+                continue  # société déjà cotée (bons, actions de préférence, transfert), ou SPAC
+            rec = {"ticker": tk, "name": name, "date": filed, "refPrice": info["price"],
+                   "dealSize": None, "exch": exch, "type": "ipo"}
+            out.append({**rec, "blankCheck": info["spac"]} if verif else rec)
+    finally:
+        memo_path.write_text(json.dumps(memo, indent=0, sort_keys=True), encoding="utf-8")
+    return out
+
+
+def norm_name(s: str) -> str:
+    s = re.sub(r"/[a-z]{2,}/?", "", s.lower().replace("&", "and"))
+    s = re.sub(r"\b(inc|corp|corporation|co|company|ltd|limited|plc|holdings?|group|the|n ?v|s ?a|ag|llc"
+               r"|lp|l ?p|incorporated|pbc|cayman)\b", " ", re.sub(r"[^a-z0-9 ]", " ", s))
+    return " ".join(s.split())
+
+
+def verify_edgar(today: date):
+    """Compare la détection EDGAR au calendrier Nasdaq conservé (2025-01 → NASDAQ_IMAGE_END), hors SPAC."""
+    y, m = map(int, NASDAQ_IMAGE_END.split("-"))
+    start_day, end_day = date(2025, 1, 1), date(y + (m == 12), m % 12 + 1, 1) - timedelta(days=1)
+    rows, _ = nasdaq_image("2025-01", end_day)
+    nq = []
+    for r in rows:
+        exch = (r.get("proposedExchange") or "").strip()
+        tk = (r.get("proposedTickerSymbol") or "").strip().upper()
+        rec = {"ticker": tk, "name": (r.get("companyName") or "").strip(), "type": "ipo",
+               "date": datetime.strptime(r["pricedDate"], "%m/%d/%Y").date(),
+               "refPrice": to_float(r.get("proposedSharePrice"))}
+        if tk and exch.upper().startswith(US_EXCHANGES) and not is_spac_by_name(rec):
+            nq.append(rec)
+    print(f"Vérification EDGAR sur {start_day:%m/%Y} → {end_day:%m/%Y} (prospectus mis en cache au premier passage)…")
+    found = edgar_ipos(start_day, end_day, today, verif=True)
+    # SPAC : nom, unités à 10 $ (déjà écartées de nq) ou « blank check company » sur le prospectus EDGAR.
+    blank = {norm_name(e["name"]) for e in found if e["blankCheck"]} | {e["ticker"] for e in found if e["blankCheck"]}
+    nq = [r for r in nq if norm_name(r["name"]) not in blank and r["ticker"] not in blank]
+    ed = [e for e in found if not e["blankCheck"] and not SPAC_NAME.search(e["name"])]
+    by_tk = {e["ticker"]: e for e in ed if e["ticker"]}
+    by_name = {}
+    for e in ed:
+        by_name.setdefault(norm_name(e["name"]), []).append(e)
+    pairs, missed = [], []
+    for r in nq:
+        e = by_tk.get(r["ticker"])
+        if e is None or abs((e["date"] - r["date"]).days) > 30:
+            e = next((x for x in by_name.get(norm_name(r["name"]), []) if abs((x["date"] - r["date"]).days) <= 30), None)
+        (pairs.append((r, e)) if e else missed.append(r))
+    used = {id(e) for _, e in pairs}
+    extra = [e for e in ed if id(e) not in used]
+    priced = [(r, e) for r, e in pairs if r["refPrice"]]
+    same = sum(1 for r, e in priced if e["refPrice"] is not None and abs(e["refPrice"] - r["refPrice"]) < 0.006)
+    unread = sum(1 for r, e in priced if e["refPrice"] is None)
+    wrong = [(r, e) for r, e in priced if e["refPrice"] is not None and abs(e["refPrice"] - r["refPrice"]) >= 0.006]
+    lag = sorted((e["date"] - r["date"]).days for r, e in pairs)
+    pct = lambda a, b: f"{100 * a / b:.0f} %" if b else "n/d"
+    def lst(items, fmt):
+        return "\n".join(fmt(x) for x in items) or "_Aucune._"
+    VERIF_MD.write_text(f"""# Vérification de la source EDGAR — {today:%d/%m/%Y}
+
+Détection des IPO dans EDGAR comparée au calendrier Nasdaq conservé, du {start_day:%d/%m/%Y} au
+{end_day:%d/%m/%Y}, hors SPAC. Après ce mois, les IPO du rapport viennent d'EDGAR seul.
+
+| Mesure | Résultat |
+|---|---|
+| IPO au calendrier Nasdaq | {len(nq)} |
+| Retrouvées dans EDGAR | {len(pairs)} ({pct(len(pairs), len(nq))}) |
+| Manquées | {len(missed)} |
+| Repérées par EDGAR seul | {len(extra)} |
+| Prix d'introduction identique | {same} sur {len(priced)} ({pct(same, len(priced))}) |
+| Prix différent | {len(wrong)} |
+| Prix non lu (le rapport prend alors la 1re clôture) | {unread} |
+| Écart de date médian (prospectus − Nasdaq) | {lag[len(lag) // 2] if lag else "n/d"} jour(s) |
+
+## Manquées
+
+{lst(missed, lambda r: f"- {r['ticker']} — {r['name']} ({r['date']:%d/%m/%Y}, {r['refPrice']} $)")}
+
+## Repérées par EDGAR seul
+
+Souvent la même société sous un autre nom chez Nasdaq, ou une cotation absente du calendrier Nasdaq.
+
+{lst(extra, lambda e: f"- {e['ticker'] or 'sans ticker'} — {e['name']} ({e['date']:%d/%m/%Y}, {e['refPrice']} $)")}
+
+## Prix différents
+
+{lst(wrong, lambda p: f"- {p[0]['ticker']} : Nasdaq {p[0]['refPrice']} $, EDGAR {p[1]['refPrice']} $")}
+
+Les SPAC (« blank check company » sur le prospectus) sont écartées d'office par EDGAR.
+Limites connues : les conversions mutualistes (banques à 10 $), les introductions « Reg A » et les cotations
+directes sans prospectus 424B n'apparaissent pas dans EDGAR sous cette forme.
+""", encoding="utf-8")
+    print(f"    {len(pairs)}/{len(nq)} retrouvées, {len(missed)} manquées, {len(extra)} en plus ; "
+          f"prix identiques {same}/{len(priced)}, différents {len(wrong)}, non lus {unread}")
+    print(f"    Détail : {VERIF_MD}")
 
 
 def load_spinoffs(start: str, today: date, sec_tickers: dict) -> pd.DataFrame:
@@ -521,13 +746,17 @@ def main():
     ap.add_argument("--min-price", type=float, default=1.0, help="cours minimal en $ (défaut 1)")
     ap.add_argument("--hold", type=int, default=63, help="séances de détention pour le backtest (défaut 63 ≈ 3 mois)")
     ap.add_argument("--no-info", action="store_true", help="ne pas lire secteur/capitalisation (plus rapide)")
+    ap.add_argument("--verif-edgar", action="store_true",
+                    help="comparer EDGAR au calendrier Nasdaq conservé (verif_edgar.md), puis s'arrêter")
     args = ap.parse_args()
 
     today = date.today()
     start_day = date.fromisoformat(args.start + "-01")
     CACHE.mkdir(exist_ok=True)
+    if args.verif_edgar:
+        return verify_edgar(today)
 
-    print(f"1/5 Calendrier Nasdaq depuis {args.start}…")
+    print(f"1/5 IPO depuis {args.start} (calendrier Nasdaq conservé, puis EDGAR)…")
     ipos = load_ipos(args.start, today)
     print(f"    {len(ipos)} IPO")
 

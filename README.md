@@ -21,7 +21,11 @@ fiche par titre ; les filtres se retrouvent dans l'adresse, à mettre en favori)
 
 ## Sources
 
-- IPO : calendrier public Nasdaq, toutes bourses US. SPAC écartées (nom, unités à 10 $, « Shell Companies » sur Yahoo).
+- IPO : calendrier Nasdaq conservé dans `cache/` jusqu'à novembre 2026, puis EDGAR (Nasdaq ne répond plus aux
+  serveurs de GitHub depuis le 17/12/2026). Une IPO EDGAR = première inscription en bourse (8-A12B) suivie d'un
+  prospectus définitif qui annonce l'introduction ; le prix est lu sur sa couverture. Contrôle :
+  `python freshtape.py --verif-edgar` compare EDGAR au calendrier conservé → [`verif_edgar.md`](verif_edgar.md).
+  SPAC écartées (nom, unités à 10 $, « blank check company », « Shell Companies » sur Yahoo).
 - Spin-offs : formulaires 10-12B d'EDGAR + liste de la v1. Référence = première clôture.
 - Cours, secteurs, capitalisations : Yahoo Finance (yfinance).
 - EDGAR exige une adresse de contact : secret `SEC_CONTACT` (ou `sec_contact.txt` en local, non versionné).
@@ -33,6 +37,8 @@ En local : `pip install -r requirements.txt` puis `python freshtape.py` (options
 
 - Backtest sur petit échantillon, biais du survivant : indicatif.
 - Liste des spin-offs incomplète (seulement celles enregistrées par 10-12B).
+- Depuis décembre 2026 (EDGAR), échappent aux IPO : conversions mutualistes, offres « Reg A », cotations
+  directes, passages de l'OTC à Nasdaq/NYSE. Prix non lu sur le prospectus = référence à la 1re clôture.
 - Petites capitalisations peu liquides en tête de liste : vérifier les volumes.
 
 *Travail d'analyse quantitative, sans valeur de conseil en investissement.*

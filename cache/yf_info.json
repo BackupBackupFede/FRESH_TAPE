@@ -588,5 +588,15 @@
   "sector": "Industrials",
   "industry": "Building Products & Equipment",
   "longName": "Madison Air Solutions Corporation"
+ },
+ "BMHL": {
+  "sector": "Consumer Cyclical",
+  "industry": "Luxury Goods",
+  "longName": "Bluemount Holdings Limited"
+ },
+ "VSNT": {
+  "sector": "Communication Services",
+  "industry": "Entertainment",
+  "longName": "Versant Media Group, Inc."
  }
 }

@@ -598,5 +598,10 @@
   "sector": "Communication Services",
   "industry": "Entertainment",
   "longName": "Versant Media Group, Inc."
+ },
+ "DPC": {
+  "sector": "Industrials",
+  "industry": "Aerospace & Defense",
+  "longName": "DPC Holdings PLC"
  }
 }

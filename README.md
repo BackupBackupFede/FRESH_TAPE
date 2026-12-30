@@ -1,5 +1,7 @@
 # FRESH TAPE — IPO et spin-offs US qui tiennent après 6 mois
 
+[Tous les projets](https://github.com/BackupBackupFede)
+
 Repère les IPO et spin-offs américaines qui ont passé 6 mois de cotation (fin habituelle du lock-up et des
 ventes forcées) et qui restent au-dessus de leur prix de référence.
 
@@ -17,7 +19,6 @@ fiche par titre ; les filtres se retrouvent dans l'adresse, à mettre en favori)
 | [`fresh_tape.csv`](fresh_tape.csv) | Tout l'univers (séparateur `;`, décimale `,`) |
 | [`freshtape.py`](freshtape.py) | Le script |
 | [`spinoff_overrides.json`](spinoff_overrides.json) | Corrections à la main : maisons mères, faux spin-offs |
-| [`REPRISE.md`](REPRISE.md) | Historique du projet (v1 figée au 24/09/2026, reprise du 30/10/2026) |
 
 ## Sources
 
@@ -42,3 +43,7 @@ En local : `pip install -r requirements.txt` puis `python freshtape.py` (options
 - Petites capitalisations peu liquides en tête de liste : vérifier les volumes.
 
 *Travail d'analyse quantitative, sans valeur de conseil en investissement.*
+
+---
+
+Voir aussi : [ROTATION](https://github.com/BackupBackupFede/ROTATION) · [TCG_PREORDER](https://github.com/BackupBackupFede/TCG_PREORDER)

@@ -603,5 +603,15 @@
   "sector": "Industrials",
   "industry": "Aerospace & Defense",
   "longName": "DPC Holdings PLC"
+ },
+ "BSP": {
+  "sector": "Technology",
+  "industry": "Software - Application",
+  "longName": "Bending Spoons S.p.A."
+ },
+ "MBGL": {
+  "sector": "Technology",
+  "industry": "Software - Infrastructure",
+  "longName": "Mobility Global, Inc."
  }
 }
